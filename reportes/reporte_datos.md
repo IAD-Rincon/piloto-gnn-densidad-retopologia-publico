@@ -15,6 +15,8 @@
 
 - **Commit C2 (componente principal, E-004):** `a918295`
 
+- **Commit C3 (calibración del proxy, E-005):** `6bea326`. Desde C3, Blender se invoca con `--factory-startup` (sin complementos del usuario).
+
 <!-- fin:entorno -->
 
 ## 1. Bitácora cronológica
@@ -138,6 +140,17 @@
 - **Resultados crudos:** Área relativa de la principal (50): mín 0.012, q25 0.382, mediana 0.617, q75 0.952, máx 1.000; no scanned (43): mediana 0.521. Mallas con alguna reparación: 25/50; reparación aceptada: 44/50; rechazadas por 'la reparación cambia la forma': 6. Reparaciones (suma / mallas afectadas): degeneradas 89/6, duplicadas 9582/16, caras por arista no manifold 1518/13, vértices separados 399/15, fragmentos descartados 108/13 → `metricas/fase1_lote50_v2.csv`, `metricas/fase1_sensibilidad_componentes.csv`
 - **Fallos y exclusiones:** 0 errores de lectura. Ninguna exclusión definitiva (umbral sin fijar)
 - **Duración:** ≈ 1 min
+- **Operador:** Claude Code (sesión)
+
+### [2026-10-06 16:58-06:00] Fase 1 (C3): Calibración del proxy de quads
+- **Acción:** Blender: `src/blender/generar_quads_sinteticos.py` (grupo P); `python scripts/fase1_calibracion_proxy.py` con `config/fase1_proxy.yaml` (log: `ejecuciones/fase1_proxy/log.txt`); `pytest -q` (25 pruebas pasan)
+- **Unidades/tratamientos:** P: 20 mallas quad sintéticas (semilla 11; bases cubo/cilindro/toro/esfera UV/cono, 0–6 extrusiones, Catmull-Clark 1–3, deformaciones aleatorias), trianguladas por ida y vuelta GLB. N1: 20 objetos `scanned` (7 del lote 1 + 13 nuevos, semilla 3). N2: las 20 formas de P remalladas con `remesh_sizing` (h uniforme, 5 iteraciones) al mismo número de triángulos ±5 %. Factor secundario: 3 configuraciones angulares (40°/40° primaria, 25°/25°, 60°/60°). 60 mallas × 3 configuraciones = 180 mediciones
+- **Equipo y calibración:** CPU; Blender 5.2.0 LTS; remesh_sizing 1.0 (CGAL 6.2.1); métricas v1.0 (N = 100,000)
+- **Condiciones:** 13 GLB descargados (los únicos nuevos)
+- **Procedimiento y desviaciones:** ⚠️ Por instrucción de Iván (2026-10-06) el grupo P se formó solo con mallas sintéticas (P2); `referencias/control_quads/` está vacía y P1 queda para una revisión posterior con otro dataset. ⚠️ La generación de P2 se ejecutó SIN `--factory-startup` y Blender cargó complementos del usuario (daz, mhx, auto-rig), que escribieron errores en `ejecuciones/fase1_proxy/p2_blender.log`; las 20 mallas se generaron (100 % quads en origen, `derivados/fase1/proxy/P2/manifiesto.json`). La medición del proxy sí usó `--factory-startup`. ⚠️ La primera ejecución del script terminó con un error al armar el resumen (columna `error` inexistente porque no hubo errores); las mediciones ya estaban guardadas en el CSV y solo se repitió el análisis (`... analizar`). ⚠️ A N1 no se le aplicó filtro de tamaño: en 6 de 20 la componente principal tiene menos de 1,000 triángulos (mínimo 2) y en 1 la reparación no fue aceptada; se midieron igual. ⚠️ `style == scanned` es una etiqueta predicha por el clasificador de Objaverse++, no verificada.
+- **Resultados crudos:** Config. primaria (40°/40°): proxy medio P 0.768, N1 0.601, N2 0.731; AUC P vs N1 0.696, P vs N2 0.593, P vs N1∪N2 0.644; umbral de Youden 0.789 → sensibilidad 0.600, especificidad 0.725. Criterio prefijado (AUC ≥ 0.90 y especificidad ≥ 0.85): NO se cumple en ninguna de las 3 configuraciones. N2: error de caras máx. 4.7 %, E95 vs P máx. 0.0051, 20/20 manifold → `metricas/fase1_calibracion_proxy.csv`, `metricas/fase1_calibracion_proxy_resumen.json`, `analisis/figuras/fase1_proxy_distribuciones.png`, `analisis/figuras/fase1_proxy_roc.png`
+- **Fallos y exclusiones:** 0 fallos de descarga, lectura, remallado o medición; 0 exclusiones. Criterio de aceptación del proxy no cumplido → parada (no se propuso otro proxy)
+- **Duración:** ≈ 3 min
 - **Operador:** Claude Code (sesión)
 
 <!-- fin:bitacora -->
@@ -324,6 +337,42 @@ Sensibilidad del umbral de área (`metricas/fase1_sensibilidad_componentes.csv`)
 
 Área relativa de la componente principal, cuantiles (mín / q25 / mediana / q75 / máx): las 50 = 0.012 / 0.382 / 0.617 / 0.952 / 1.000; no scanned (43) = 0.012 / 0.369 / 0.521 / 0.864 / 1.000.
 
+**[2026-10-06T16:58-06:00] Entrada nueva (C3): calibración del proxy de quads (E-005)** (`metricas/fase1_calibracion_proxy.csv`, 180 filas; `metricas/fase1_calibracion_proxy_resumen.json`). n = 20 por grupo. P = sintéticas (P2). Regla: positivo si proxy ≥ umbral. IC al 95 % por bootstrap percentil (2,000 remuestreos por modelo; P y su N2 se remuestrean juntos).
+
+Descriptivos del proxy por grupo y configuración:
+
+| config    | grupo   |   n |   media |     s |   min |   q25 |   mediana |   q75 |   max |
+|:----------|:--------|----:|--------:|------:|------:|------:|----------:|------:|------:|
+| defecto   | P       |  20 |   0.768 | 0.175 | 0.471 | 0.611 |     0.806 | 0.895 | 1.000 |
+| defecto   | N1      |  20 |   0.601 | 0.249 | 0.266 | 0.375 |     0.535 | 0.827 | 1.000 |
+| defecto   | N2      |  20 |   0.731 | 0.080 | 0.651 | 0.668 |     0.697 | 0.794 | 0.915 |
+| estricta  | P       |  20 |   0.620 | 0.226 | 0.236 | 0.437 |     0.647 | 0.802 | 0.963 |
+| estricta  | N1      |  20 |   0.438 | 0.322 | 0.089 | 0.139 |     0.369 | 0.775 | 1.000 |
+| estricta  | N2      |  20 |   0.317 | 0.171 | 0.129 | 0.193 |     0.257 | 0.433 | 0.724 |
+| permisiva | P       |  20 |   0.891 | 0.094 | 0.661 | 0.870 |     0.905 | 0.946 | 1.000 |
+| permisiva | N1      |  20 |   0.713 | 0.177 | 0.444 | 0.586 |     0.675 | 0.900 | 1.000 |
+| permisiva | N2      |  20 |   0.812 | 0.054 | 0.744 | 0.776 |     0.789 | 0.847 | 0.942 |
+
+AUC, umbral de Youden, sensibilidad y especificidad:
+
+| config    |   AUC P vs N1 |   AUC P vs N2 |   AUC P vs N1∪N2 | IC95 AUC       |   umbral Youden |   sens. | IC95 sens.     |   espec. | IC95 espec.    |   espec. N1 |   espec. N2 | cumple criterio   |
+|:----------|--------------:|--------------:|-----------------:|:---------------|----------------:|--------:|:---------------|---------:|:---------------|------------:|------------:|:------------------|
+| defecto   |         0.696 |         0.593 |            0.644 | [0.504, 0.780] |           0.789 |   0.600 | [0.400, 0.800] |    0.725 | [0.575, 0.850] |       0.700 |       0.750 | False             |
+| estricta  |         0.690 |         0.853 |            0.771 | [0.670, 0.869] |           0.430 |   0.800 | [0.600, 0.950] |    0.675 | [0.525, 0.825] |       0.600 |       0.750 | False             |
+| permisiva |         0.765 |         0.797 |            0.781 | [0.671, 0.882] |           0.854 |   0.800 | [0.600, 0.950] |    0.725 | [0.575, 0.850] |       0.700 |       0.750 | False             |
+
+Wilcoxon de rangos con signo, P vs N2 (pares de la misma forma; `dif` = P − N2):
+
+| config    |   n_pares |   estadistico |         p |   dif_mediana |   dif_min |   dif_max |   pares_con_P_mayor |
+|:----------|----------:|--------------:|----------:|--------------:|----------:|----------:|--------------------:|
+| defecto   |        20 |            73 | 0.2455    |       0.05859 |   -0.2288 |    0.2195 |                  14 |
+| estricta  |        20 |             4 | 1.335e-05 |       0.3394  |   -0.179  |    0.59   |                  18 |
+| permisiva |        20 |            23 | 0.001209  |       0.0992  |   -0.1281 |    0.1742 |                  18 |
+
+Criterio prefijado: AUC ≥ 0.9 en P vs (N1 ∪ N2) y especificidad ≥ 0.85 en el umbral de Youden, configuración `defecto`.
+
+Figuras: `analisis/figuras/fase1_proxy_distribuciones.png` (puntos y cajas), `analisis/figuras/fase1_proxy_roc.png`.
+
 <!-- fin:fase1 -->
 
 ### Fase 2: Etiquetas y mapas
@@ -387,6 +436,15 @@ Sensibilidad del umbral de área (`metricas/fase1_sensibilidad_componentes.csv`)
 | `src/blender/quads_proxy_malla.py` | Python (Blender) | 1 (C2) | proxy sobre mallas limpias | `94c9e9073e85c88f03db67d3d2491bf008a027908d5657abb0bd7e7ad754f37f` |
 | `scripts/fase1_sensibilidad_componentes.py` | Python | 1 (C2) | corrida C2 | `8121ed6948b3de3cc8544cd8b630c64774d3b01ad3c5139d00f598858167837f` |
 | `referencias/control_quads/metadatos.yaml` | YAML | 1 (C2) | plantilla del control positivo P1 | `4393f93a6b9bdc521280a1acaff209a9d41e91738a5280535e7065a3e808251d` |
+| `config/fase1_proxy.yaml` | YAML | 1 (C3) | parámetros de la calibración | `d67b7ceb9f0ed8c9bfbe3eaa217a657f40e27f8e9f07a60aaab777e698abaa9a` |
+| `metricas/fase1_calibracion_proxy.csv` | CSV | 1 (C3) | proxy por malla × configuración | `fed4fd8d724da62969ace922079921288d8e264a59486e98472080474bcc0010` |
+| `metricas/fase1_calibracion_proxy_resumen.json` | JSON | 1 (C3) | AUC, Youden, IC, Wilcoxon | `45e66730b0fa8266ccb4e4693666d3f5a089e71f155caaac00cc237468fb171e` |
+| `analisis/figuras/fase1_proxy_distribuciones.png` | figura | 1 (C3) | distribuciones por grupo | `f0126fb7dd3e1c1356863c1a615a54ead2f7745fd506129b740c20cec8cb4dad` |
+| `analisis/figuras/fase1_proxy_roc.png` | figura | 1 (C3) | curvas ROC | `2f75bab6eb69261dca1fc4d14f89cb1be6daeb2ef866360ea1fe201f540c2f1e` |
+| `scripts/fase1_calibracion_proxy.py` | Python | 1 (C3) | corrida C3 | `57038de55a4030e45f6d60c802dbbab41a8355412fc71e78e33f88d809b66190` |
+| `src/blender/generar_quads_sinteticos.py` | Python (Blender) | 1 (C3) | generador del grupo P2 | `db686dff53d01d68245a9a0108c4966c6c5833aced4d3410c726d6de7e016653` |
+| `src/piloto/estadistica.py` | Python | 1 (C3) | AUC, Youden, bootstrap, Wilson | `0aab118c5fef953ed0c6169459bf258139a5deacb916212479159dab3871b8c2` |
+| `derivados/fase1/proxy/P2/manifiesto.json` | JSON | 1 (C3) | recetas y conteos de las 20 sintéticas (no versionado) | `be3255559edd5b8b94fcb4c6af98afb24cf81774686f02771e46abc7d5333428` |
 <!-- fin:inventario -->
 
 ## 4. Pendientes y preguntas abiertas
@@ -405,5 +463,10 @@ Sensibilidad del umbral de área (`metricas/fase1_sensibilidad_componentes.csv`)
 - [2026-10-06T16:05-06:00] **Nuevo: cómo contar "caras entre 1k y 30k"** con mallas trianguladas: triángulos de la componente principal o caras poligonales tras tris-to-quads. Requiere decisión de Iván.
 - [2026-10-06T16:05-06:00] **Nuevo: control positivo P1** — Iván debe colocar de 20 a 30 mallas quad en `referencias/control_quads/` antes de C3; si hay menos de 20 se completará con sintéticas (P2).
 - [2026-10-06T16:05-06:00] **Sigue abierto (E-005):** calibración del proxy de quads (C3).
+
+- [2026-10-06T16:58-06:00] **E-005 no adoptada:** el proxy de quads no cumplió el criterio prefijado con positivas sintéticas (AUC 0.644 < 0.90). El filtro de quads del protocolo queda sin sustituto. Requiere decisión de Iván/directores. C5 y C6 en espera.
+- [2026-10-06T16:58-06:00] **Pendiente: repetir la calibración con mallas quad reales** (P1 en `referencias/control_quads/`, u otro dataset que conserve quads), anunciado por Iván.
+- [2026-10-06T16:58-06:00] **Sigue abierto:** `umbral_area_principal` (tentativo 0.75) y cómo contar "caras entre 1k y 30k".
+- [2026-10-06T16:58-06:00] **Nota de Iván (2026-10-06):** el objetivo de la retopología es un resultado final en quads. El remallador del piloto (`remesh_sizing`) produce triángulos; cómo y dónde entra la etapa de quads en el piloto está sin decidir.
 
 <!-- fin:pendientes -->
