@@ -90,6 +90,17 @@
 - **Duración:** ≈ 2 min
 - **Operador:** Claude Code (sesión)
 
+### [2026-10-06 15:57-06:00] Fase 1: Reubicación de reportes (E-002)
+- **Acción:** `git mv` de `analisis/reporte_datos.md` y `analisis/fase0_reporte.md` a `reportes/`
+- **Unidades/tratamientos:** n/a
+- **Equipo y calibración:** n/a
+- **Condiciones:** n/a
+- **Procedimiento y desviaciones:** ⚠️ Cambio de estructura respecto al protocolo, por instrucción de Iván (`documentacion/enmiendas.md`, E-002). Las entradas anteriores que citan `analisis/reporte_datos.md` o `analisis/fase0_reporte.md` se refieren a estos mismos archivos, ahora en `reportes/`. En `fase0_reporte.md` solo cambiaron las rutas de las 3 figuras (`../analisis/figuras/`), por lo que su hash difiere del inventariado antes.
+- **Resultados crudos:** `reportes/reporte_datos.md`, `reportes/fase0_reporte.md`
+- **Fallos y exclusiones:** ninguno
+- **Duración:** n/a
+- **Operador:** Iván (decisión) / Claude Code
+
 <!-- fin:bitacora -->
 
 ## 2. Datos por fase
@@ -278,6 +289,7 @@ Reporte de fase: `analisis/fase0_reporte.md`.
 | `scripts/fase1_lote50.py` | Python | 1 | embudo y lote | `952b3111309b6a0186109fe96d3fbce108560b2c63741d9e36b42a319155cab0` |
 | `src/blender/quads_proxy.py` | Python (Blender) | 1 | proxy de quads | `1dca2cbac21bfc5ad41a41fb203805c00816622c4d348c905e6f44753a4b1630` |
 | `ejecuciones/fase1_lote50_log.txt` | log | 1 | salida de la corrida | `a3f67dd00bdd8b3ae71686a53c14e9cf6ae1110eb04d1f598712b3e6220b7376` |
+| `reportes/fase0_reporte.md` | Markdown | 0 | reporte de la fase (reubicado; sustituye a `analisis/fase0_reporte.md`) | `1b03565a39f71828ddcc14484f4c0c7457139616b837837e6b9d68f3a9454300` |
 <!-- fin:inventario -->
 
 ## 4. Pendientes y preguntas abiertas

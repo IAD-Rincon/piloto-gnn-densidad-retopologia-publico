@@ -63,7 +63,7 @@ Regresión lineal E95 ~ d (mínimos cuadrados ordinarios):
 
 Residuo máximo en valor absoluto (ajuste global): 5.50e-06.
 
-![Calibración](figuras/fase0_calibracion.png)
+![Calibración](../analisis/figuras/fase0_calibracion.png)
 
 Fuentes: `metricas/fase0_calibracion.csv`, `metricas/fase0_calibracion_regresion.json`.
 
@@ -99,7 +99,7 @@ CV máximo entre los 3 modelos y tiempo medio por evaluación, por N:
 
 Criterio prefijado: mínimo N con CV(E95) < 1.0 % en los 3 modelos. **N que cumple el criterio: 10000.**
 
-![Repetibilidad](figuras/fase0_repetibilidad.png)
+![Repetibilidad](../analisis/figuras/fase0_repetibilidad.png)
 
 Fuentes: `metricas/fase0_repetibilidad.csv`, `metricas/fase0_repetibilidad_resumen.csv`, `metricas/fase0_repetibilidad_seleccion.json`.
 
@@ -133,7 +133,7 @@ Fuentes: `metricas/fase0_repetibilidad.csv`, `metricas/fase0_repetibilidad_resum
 
 Correlación de Pearson entre E95 propio y p95 de pymeshlab: 0.9999999805.
 
-![Reproducibilidad](figuras/fase0_reproducibilidad.png)
+![Reproducibilidad](../analisis/figuras/fase0_reproducibilidad.png)
 
 Fuentes: `metricas/fase0_reproducibilidad.csv`, `metricas/fase0_reproducibilidad_resumen.json`.
 

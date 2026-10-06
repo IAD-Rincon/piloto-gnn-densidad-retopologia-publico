@@ -1,4 +1,4 @@
-"""Genera analisis/fase0_reporte.md y anexa la Fase 0 a analisis/reporte_datos.md.
+"""Genera reportes/fase0_reporte.md y anexa la Fase 0 a reportes/reporte_datos.md.
 
 Ejecutar UNA sola vez tras scripts/fase0.py (el reporte de datos solo se anexa).
 """
@@ -52,7 +52,7 @@ t_humo = md(humo[["malla", "campo", "caras", "arista_mediana", "arista_mediana_z
 g = reg["global"]
 
 # ---------------------------------------------------------------- fase0_reporte.md
-(RAIZ / "analisis/fase0_reporte.md").write_text(f"""# Fase 0: instrumentos y calibración
+(RAIZ / "reportes/fase0_reporte.md").write_text(f"""# Fase 0: instrumentos y calibración
 
 Generado: {R.ahora()} · commit del código: `{commit}` · configuración: `config/fase0.yaml`
 Todas las distancias están normalizadas por la diagonal de la caja envolvente de la malla original.
@@ -89,7 +89,7 @@ Regresión lineal E95 ~ d (mínimos cuadrados ordinarios):
 
 Residuo máximo en valor absoluto (ajuste global): {cal['residuo'].abs().max():.2e}.
 
-![Calibración](figuras/fase0_calibracion.png)
+![Calibración](../analisis/figuras/fase0_calibracion.png)
 
 Fuentes: `metricas/fase0_calibracion.csv`, `metricas/fase0_calibracion_regresion.json`.
 
@@ -107,7 +107,7 @@ CV máximo entre los 3 modelos y tiempo medio por evaluación, por N:
 
 Criterio prefijado: {sel['criterio']}. **N que cumple el criterio: {sel['n_seleccionado']}.**
 
-![Repetibilidad](figuras/fase0_repetibilidad.png)
+![Repetibilidad](../analisis/figuras/fase0_repetibilidad.png)
 
 Fuentes: `metricas/fase0_repetibilidad.csv`, `metricas/fase0_repetibilidad_resumen.csv`, `metricas/fase0_repetibilidad_seleccion.json`.
 
@@ -125,7 +125,7 @@ Fuentes: `metricas/fase0_repetibilidad.csv`, `metricas/fase0_repetibilidad_resum
 
 Correlación de Pearson entre E95 propio y p95 de pymeshlab: {repro_res['pearson_e95']:.10f}.
 
-![Reproducibilidad](figuras/fase0_reproducibilidad.png)
+![Reproducibilidad](../analisis/figuras/fase0_reproducibilidad.png)
 
 Fuentes: `metricas/fase0_reproducibilidad.csv`, `metricas/fase0_reproducibilidad_resumen.json`.
 
@@ -143,7 +143,7 @@ Ver `environment.lock` y `pip_freeze.txt`. PyG en MPS: GCNConv, SAGEConv, GATCon
 
 ## 8. Desviaciones y decisiones pendientes
 
-Ver las entradas ⚠️ de la bitácora y la sección 4 de `analisis/reporte_datos.md`.
+Ver las entradas ⚠️ de la bitácora y la sección 4 de `reportes/reporte_datos.md`.
 """)
 
 # ---------------------------------------------------------------- reporte_datos.md
@@ -207,7 +207,7 @@ Resumen (`metricas/fase0_reproducibilidad_resumen.json`): diferencia relativa de
 
 {t_humo}
 
-Reporte de fase: `analisis/fase0_reporte.md`.""")
+Reporte de fase: `reportes/fase0_reporte.md`.""")
 
 inv = [("environment.lock", "YAML", 0, "versiones del entorno y prueba MPS"),
        ("pip_freeze.txt", "texto", 0, "pip freeze del venv"),
@@ -231,7 +231,7 @@ inv = [("environment.lock", "YAML", 0, "versiones del entorno y prueba MPS"),
        ("analisis/figuras/fase0_calibracion.png", "figura", 0, "ajuste y residuos"),
        ("analisis/figuras/fase0_repetibilidad.png", "figura", 0, "CV y tiempo vs. N"),
        ("analisis/figuras/fase0_reproducibilidad.png", "figura", 0, "propio vs. pymeshlab"),
-       ("analisis/fase0_reporte.md", "Markdown", 0, "reporte de la fase")]
+       ("reportes/fase0_reporte.md", "Markdown", 0, "reporte de la fase")]
 R.agregar_inventario([(r, t, f, d, sha256(RAIZ / r)) for r, t, f, d in inv])
 
 R.agregar("pendientes", f"""- [{R.ahora()}] **N de muestras para E95 en las fases siguientes.** El criterio prefijado (CV < 1 %) lo cumple N = {sel['n_seleccionado']} (CV máx. {sel['cv_max_por_n'][0]['cv_max_pct']:.3f} %); con N = 100,000 el CV máx. es {sel['cv_max_por_n'][2]['cv_max_pct']:.3f} % y el tiempo medio {sel['cv_max_por_n'][2]['segundos_media']:.3f} s por evaluación en mallas de 20k caras. Requiere decisión de Iván: qué N fijar antes de la Fase 1.

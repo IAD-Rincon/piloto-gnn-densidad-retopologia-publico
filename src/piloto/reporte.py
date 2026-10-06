@@ -1,4 +1,4 @@
-"""Reporte de datos (`analisis/reporte_datos.md`): solo se anexa, nunca se reescribe.
+"""Reporte de datos (`reportes/reporte_datos.md`): solo se anexa, nunca se reescribe.
 
 Cada sección termina con un marcador `<!-- fin:<clave> -->`; el contenido nuevo
 se inserta justo antes del marcador, de modo que las entradas anteriores quedan intactas.
@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 
 from .io_mallas import RAIZ, entorno
 
-RUTA = RAIZ / "analisis" / "reporte_datos.md"
+RUTA = RAIZ / "reportes" / "reporte_datos.md"
 
 SECCIONES = {
     "entorno": "## 0. Ficha del entorno",
