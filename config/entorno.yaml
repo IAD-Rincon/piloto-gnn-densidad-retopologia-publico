@@ -1,0 +1,5 @@
+# Rutas y herramientas del piloto. No contiene parámetros experimentales.
+zona_horaria: America/Mexico_City
+python: .venv/bin/python
+blender: /Applications/Blender.app/Contents/MacOS/Blender   # 5.2.0 LTS
+remesh_sizing: cpp/remesh_sizing/build/remesh_sizing        # CGAL 6.2.1

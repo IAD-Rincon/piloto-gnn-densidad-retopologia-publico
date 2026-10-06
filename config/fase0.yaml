@@ -1,0 +1,23 @@
+# Fase 0: instrumentos y calibración. Fijado antes de ejecutar.
+semilla_global: 20261006
+mallas_prueba:
+  dir: derivados/fase0/mallas_prueba
+  esfera: {subdivisiones: 5}
+  toro: {radio_mayor: 1.0, radio_menor: 0.35, secciones_mayor: 160, secciones_menor: 64}
+  blob: {subdivisiones: 5, amplitud: 0.18, n_ondas: 6, semilla: 7}
+calibracion:
+  d_fracciones: [0.0, 0.001, 0.002, 0.005, 0.01]   # x diagonal
+  n_muestras: 100000
+  semillas: [0, 1, 2]
+repetibilidad:
+  n_muestras: [10000, 50000, 100000, 500000]
+  semillas: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  fraccion_caras_decimada: 0.10     # par malla vs. su decimación QEM
+  criterio_cv_pct: 1.0
+reproducibilidad:
+  n_muestras: 100000
+  semilla: 0
+humo_remesh:
+  n_iter: 5
+  h_uniforme: 0.05          # x diagonal
+  h_gradiente: [0.02, 0.08] # x diagonal, lineal en z

@@ -1,0 +1,43 @@
+registrado: 2026-10-06T15:37-06:00
+equipo:
+  chip: Apple M4 Max
+  ram_gb: 128
+  so: macOS 27.0.1 (26A434)
+  arquitectura: arm64
+python: 3.11.15
+paquetes:
+  numpy: 2.4.6
+  scipy: 1.17.1
+  trimesh: 5.1.1
+  pymeshlab: 2025.7.post1
+  libigl: 2.6.3
+  potpourri3d: 1.4.0
+  torch: 2.14.1
+  torch_geometric: 2.8.0.post1
+  pandas: 3.0.6
+  statsmodels: 0.15.0
+  pingouin: 0.7.0
+  matplotlib: 3.11.2
+  pyyaml: 6.0.3
+  objaverse: 0.1.7
+  pytest: 9.1.1
+homebrew:
+  boost: 1.92.0
+  cgal: 6.2.1
+  cmake: 4.4.0
+  eigen: 5.0.1
+  gmp: 6.3.0
+  mpfr: 4.2.2
+compilador: Apple clang version 21.0.0 (clang-2100.3.34.2)
+remesh_sizing: remesh_sizing 1.0 CGAL 6.2.1
+blender:
+  ruta: /Applications/Blender.app/Contents/MacOS/Blender
+  version: Blender 5.2.0 LTS
+mps:
+  mps_disponible: true
+  GCNConv: ok en MPS (forward+backward)
+  SAGEConv: ok en MPS (forward+backward)
+  GATConv: ok en MPS (forward+backward)
+  scatter_sum: ok en MPS
+  scatter_mean: ok en MPS
+  scatter_max: ok en MPS

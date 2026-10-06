@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+cpp/remesh_sizing/build/
+# binarios pesados: sus hashes SHA-256 quedan en CSV versionados
+originales/**/*.glb
+derivados/
+salidas/
+ejecuciones/**/*.pt
+ejecuciones/**/tmp/
+.DS_Store
+*.egg-info/

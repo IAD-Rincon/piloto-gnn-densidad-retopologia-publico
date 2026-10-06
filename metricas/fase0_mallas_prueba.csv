@@ -1,0 +1,7 @@
+malla,ruta,vertices,caras,diagonal,aristas_no_manifold,aristas_borde,caras_degeneradas,componentes,autointersecciones,valida,sha256
+esfera,derivados/fase0/mallas_prueba/esfera.ply,10242,20480,3.4641016151377544,0,0,0,1,0,True,41604de86bd7dd7880c65f7ce6f2a2673e7a435528c90e8a91802e9e9b1417ab
+esfera_qem,derivados/fase0/mallas_prueba/esfera_qem.ply,1026,2048,3.466705037339928,0,0,0,1,0,True,4d6873327cdc038a9fe7d0a7d01e9677c549335cb319466133048268c661340e
+toro,derivados/fase0/mallas_prueba/toro.ply,10240,20480,3.8820097887563345,0,0,0,1,0,True,300f62537d3cb60fe5c76b4cba0a277618649c98ac0007f048b6fd6b1cd9e61a
+toro_qem,derivados/fase0/mallas_prueba/toro_qem.ply,1024,2048,3.8845085567278694,0,0,0,1,0,True,3236678394b42f7a3472df374568fafd365c2a30ef99806ac08a0699fc8e4949
+blob,derivados/fase0/mallas_prueba/blob.ply,10242,20480,3.4385648987044366,0,0,0,1,0,True,fac717d3a997abb731e67d1259057e3fbdd7b96b58aaad16cf932792785a1c73
+blob_qem,derivados/fase0/mallas_prueba/blob_qem.ply,1026,2048,3.4402958662407874,0,0,0,1,0,True,746f19304e813b15821ed84b68ef01c15ca3ed562c5d4b5e1b3e81bac12934a5

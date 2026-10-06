@@ -1,0 +1,10 @@
+{
+  "segundos_por_paso": {
+    "mallas": 1.0915750000276603,
+    "calibracion": 3.09484541695565,
+    "repetibilidad": 7.822974000009708,
+    "reproducibilidad": 4.531160874990746,
+    "humo": 7.365827333997004
+  },
+  "carga_1min_final": 3.61083984375
+}

@@ -1,0 +1,26 @@
+{
+  "criterio": "mínimo N con CV(E95) < 1.0 % en los 3 modelos",
+  "n_seleccionado": 10000,
+  "cv_max_por_n": [
+    {
+      "n_muestras": 10000,
+      "cv_max_pct": 0.9072029750853288,
+      "segundos_media": 0.013303591733953605
+    },
+    {
+      "n_muestras": 50000,
+      "cv_max_pct": 0.3568839460882777,
+      "segundos_media": 0.02645687773086441
+    },
+    {
+      "n_muestras": 100000,
+      "cv_max_pct": 0.27048526180519106,
+      "segundos_media": 0.04294042913049149
+    },
+    {
+      "n_muestras": 500000,
+      "cv_max_pct": 0.1711746344134848,
+      "segundos_media": 0.16922919729840943
+    }
+  ]
+}
