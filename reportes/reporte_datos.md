@@ -11,6 +11,8 @@
 
 - **Commit C0 (sesgo por N, adenda E-001):** `94ab919`
 
+- **Commit C1+C4 (embudo v2, E-003):** `7f4eaee`
+
 <!-- fin:entorno -->
 
 ## 1. Bitácora cronológica
@@ -112,6 +114,17 @@
 - **Resultados crudos:** `metricas/fase0_sesgo_n.csv`
 - **Fallos y exclusiones:** ninguno
 - **Duración:** < 1 s
+- **Operador:** Claude Code (sesión)
+
+### [2026-10-06 16:03-06:00] Fase 1 (C1, C4): Embudo previo v2
+- **Acción:** `python scripts/fase1_embudo_v2.py` con el bloque `filtros_anotacion_v2` de `config/fase1.yaml`
+- **Unidades/tratamientos:** 789,195 objetos anotados
+- **Equipo y calibración:** n/a
+- **Condiciones:** n/a
+- **Procedimiento y desviaciones:** ⚠️ Enmienda E-003: se excluye `style == "scanned"` después de `sin is_transparent`. C4: el filtro de calidad sigue en `score >= 2`; la columna `n_si_score_3` es solo informativa. Los archivos v1 (`metricas/fase1_embudo_previo.csv`, `grupos/candidatos_anotacion.csv.gz`) no se modificaron (hashes verificados). Las filas anteriores al filtro de estilo coinciden con el v1.
+- **Resultados crudos:** 155,549 candidatos (v1: 178,219); con `score == 3` serían 110,478. Estilos de los candidatos v2: realistic 130,472; anime 13,553; other 8,242; cartoon 1,999; arcade 718; sci-fi 565 → `metricas/fase1_embudo_previo_v2.csv`, `grupos/candidatos_anotacion_v2.csv.gz`
+- **Fallos y exclusiones:** ninguno
+- **Duración:** ≈ 20 s
 - **Operador:** Claude Code (sesión)
 
 <!-- fin:bitacora -->
@@ -268,6 +281,21 @@ Reporte de fase: `analisis/fase0_reporte.md`.
 | Estilo (Objaverse++) | {'realistic': 36, 'scanned': 7, 'anime': 4, 'other': 3} |
 | `is_figure` | 6 |
 
+**[2026-10-06T16:03-06:00] Entrada nueva (C1, C4): embudo previo v2** (`metricas/fase1_embudo_previo_v2.csv`; candidatos: `grupos/candidatos_anotacion_v2.csv.gz`). Añade el filtro de estilo (E-003). `n_si_score_3` = cuántos quedarían en ese paso si la calidad fuera `score == 3` (informativo; el filtro es `score >= 2`). El embudo v1 anterior se conserva.
+
+| filtro                                |      n |   n_si_score_3 |
+|:--------------------------------------|-------:|---------------:|
+| Objaverse 1.0 (anotaciones)           | 798759 |            nan |
+| Objaverse++ (anotados)                | 789195 |         284634 |
+| en ambas tablas                       | 789195 |         284634 |
+| calidad: score >= 2                   | 636827 |         284634 |
+| sin is_scene                          | 401420 |         237692 |
+| sin is_multi_object                   | 384330 |         227994 |
+| sin is_transparent                    | 383397 |         227255 |
+| estilo no en ['scanned']              | 296657 |         204454 |
+| licencia en ['by', 'cc0']             | 275207 |         190247 |
+| prefiltro caras_meta en [1000, 60000] | 155549 |         110478 |
+
 <!-- fin:fase1 -->
 
 ### Fase 2: Etiquetas y mapas
@@ -322,6 +350,9 @@ Reporte de fase: `analisis/fase0_reporte.md`.
 | `reportes/fase0_reporte.md` | Markdown | 0 | reporte de la fase (reubicado; sustituye a `analisis/fase0_reporte.md`) | `1b03565a39f71828ddcc14484f4c0c7457139616b837837e6b9d68f3a9454300` |
 | `metricas/fase0_sesgo_n.csv` | CSV | 0 (C0) | sesgo de E95 por N | `461f32a6af5a9b61ca68cc7a18761f64d4c1b18fdcb4b6658e87766f43154dad` |
 | `scripts/fase0_sesgo_n.py` | Python | 0 (C0) | cálculo del sesgo | `c8001b39e57660b608750ce0b322cea6c78787739e823f710c293e52c77ab60e` |
+| `metricas/fase1_embudo_previo_v2.csv` | CSV | 1 (C1) | embudo v2 con columna score==3 | `8616c2a50a43652105a478dd5bc3db6c5f34d854c3f3a3c229023d8b45005c76` |
+| `grupos/candidatos_anotacion_v2.csv.gz` | CSV | 1 (C1) | 155,549 candidatos v2 | `51768cbcf8cc9ab8c44c598db33e06ae619ba03cd0cf2027afb47d3cc9055dc6` |
+| `scripts/fase1_embudo_v2.py` | Python | 1 (C1) | embudo v2 | `a7d9f9b7f86e6a1089bdff4b101701e79361d9c22cbd0c0425dcf39297439b12` |
 <!-- fin:inventario -->
 
 ## 4. Pendientes y preguntas abiertas

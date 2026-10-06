@@ -38,3 +38,11 @@ Con N = 10,000 el sesgo llega a +1.05 % (toro), del mismo orden que el CV; con N
 - **Nota:** los 7 "scanned" del lote de 50 se conservan como control negativo de la calibración del proxy (E-005).
 - **Calidad (C4, sin enmienda):** se mantiene `score >= 2`; con `score == 3` quedarían 110,478 candidatos (columna informativa `n_si_score_3` del embudo v2).
 - **Decisión:** Iván Rincón, correcciones del 2026-10-06, antes de definir particiones.
+
+## E-004 · "Componente principal" en lugar de "una sola componente" (2026-10-06)
+
+- **Protocolo:** "una sola componente conectada, manifold o reparable sin cambiar la forma".
+- **Cambio:** una malla pasa si su componente conexa de mayor área, tras fusionar vértices y quitar caras duplicadas/degeneradas, cubre al menos `umbral_area_principal` del área total. Solo esa componente sigue en el flujo (malla densa, etiqueta, grafo); las demás se descartan y se cuentan. La componente principal debe ser manifold o reparable con E95(antes, después) ≤ `tol_e95_reparacion` = 1e-4 (`src/piloto/componentes.py`, `config/fase1.yaml`).
+- **Justificación (Iván Rincón):** en el lote de 50 solo 8 mallas tenían una sola componente (mediana: 13 componentes).
+- **Umbral:** `umbral_area_principal` = 0.75 es TENTATIVO. Lo fija Iván con la sensibilidad de `metricas/fase1_sensibilidad_componentes.csv`; la decisión se anexará aquí.
+- **Decisión:** Iván Rincón, correcciones del 2026-10-06, antes de definir particiones.

@@ -1,0 +1,2032 @@
+ ╔═╡ RetopoFlow ╞══════════════════════╗ 
+ ║ Blender is running in background    ║ 
+ ║ Skipping any further initialization ║ 
+ ╚═════════════════════════════════════╝ 
+Reloading external rigs...
+Reloading external metarigs...
+Add-on not loaded: "fspy_blender", cause: No module named 'fspy_blender'
+Add-on not loaded: "FluidLab", cause: No module named 'FluidLab'
+
+Loading DAZ Importer v 4.5.0
+Loading Simple IK Tools
+Loading MHX Tools
+Loading Rigify Tools
+Loading Rig Tools
+Loading Pose Tools
+Loading FACS Tools
+Loading Object Tools
+Loading Material Tools
+Loading Mesh Tools
+Loading Morph Tools
+Loading Hair Tools
+Loading Visibility Tools
+Loading HD Tools
+Loading Simulation Tools
+Loading Export Tools
+Loading Shell Tools
+DAZ loaded
+Register DAZ Importer
+Register MHX Tools
+Register Rigify Tools
+Register Hair Tools
+Register Visibility Tools
+Register Export Tools
+Settings directory: ~/DAZ Importer
+File does not exist:
+"~/DAZ Importer/import_daz_settings.json"
+File does not exist:
+"~/import-daz-settings-28x.json"
+~/Library/Application Support/Blender/5.2/extensions/user_default/auto_eye/auto_eye.blend
+ℹ️  blendkit: Verbose is enabled [16:05:23.535, addon_updater.py:150]
+ℹ️  blendkit: Read in JSON settings from file [16:05:23.535, addon_updater.py:150]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [16:05:23.536, client_lib.py:163]
+SIMPLEBAKE: -- There is a newer version of SimpleBake available
+animation_layers_updater addon: Verbose is enabled
+animation_layers_updater addon: Read in JSON settings from file
+Update armature presets...
+{'Default': ['Default', 'Default+'], 'Bathroom': ['Foam', 'Soap', 'Soap+'], 'Food': ['Biscuit', 'Chocolate Brown', 'Chocolate White', 'Donut', 'Glaze', 'Glaze+', 'Gummy', 'Honey', 'Honey+', 'Ketchup', 'Maple Syrup', 'Maple Syrup+', 'Mayo', 'Milk', 'Milk+', 'Mustard', 'Oil Crude+'], 'Human': ['Blood+'], 'Metal': ['Glitter', 'Metal Gold', 'Metal Silver'], 'Misc': ['Lube', 'Mud+', 'Oil+', 'Wax'], 'Slime': ['Slime', 'Slime Glowing'], 'Water': ['Water Drops', 'Water Drops Anim', 'Water+']}
+Registered Fluid Painter Class FixImportType
+Registered Fluid Painter Class FluidPainterSettingsPanel
+Registered Fluid Painter Class FluidPainterPreferences
+Registered Fluid Painter Class FluidPainterProperties
+Registered Fluid Painter Class AppendOperator
+Registered Fluid Painter Class FluidPainterAppendPanel
+Registered Fluid Painter Class StartDrawingOperator
+Registered Fluid Painter Class StopDrawingOperator
+Registered Fluid Painter Class MergedFluidDrawingOperator
+Registered Fluid Painter Class MergedFluidSelectOperator
+Registered Fluid Painter Class ToggleFluidVisibilityOperator
+Registered Fluid Painter Class ToggleResolutionRenderOperator
+Registered Fluid Painter Class FluidPainterEditingPanelMain
+Registered Fluid Painter Class FluidPainterEditingPanelProperties
+Registered Fluid Painter Class FluidPainterEditingPanelMaterial
+Registered Fluid Painter Class FluidPainterEditingPanelDrop
+Registered Fluid Painter Class FluidPainterEditingPanelLayerA
+Registered Fluid Painter Class FluidPainterEditingPanelLayerB
+Registered Fluid Painter Class FluidPainterEditingPanelString
+Registered Fluid Painter Class SwitchRestPose
+Registered Fluid Painter Class VexterGroupsTransfer
+Registered Fluid Painter Class BindToMesh
+Registered Fluid Painter Class UnstickFluid
+Registered Fluid Painter Class MergeFluids
+Registered Fluid Painter Class UnmergeFluids
+Registered Fluid Painter Class ConvertToFluidOperator
+Registered Fluid Painter Class ToggleDropAnimateOperator
+Registered Fluid Painter Class SetMaxTension
+Registered Fluid Painter Class ConvertToMeshOperator
+Registered Fluid Painter Class SetOriginOperator
+Registered Fluid Painter Class SetDrawingObjectsOperator
+Registered Fluid Painter Class SetFrameDriverOperator
+Registered Fluid Painter Class SetSingleStreamOperator
+Registered Fluid Painter Class FluidPainterToolsPanelMain
+Registered Fluid Painter Class FluidPainterToolsPanelSetOrigin
+Registered Fluid Painter Class FluidPainterToolsPanelConvertToMesh
+Registered Fluid Painter Class FluidPainterToolsPanelConvertToFluid
+Registered Fluid Painter Class FluidPainterToolsPanelStickToMesh
+Registered Fluid Painter Class FluidPainterToolsPanelMergeFluids
+Registered Fluid Painter Class FluidPainterUpdatePanel
+Registered Fluid Painter Class UpdateCurveOperator
+Fluid Painter installed, Classes won't be registered
+Loading MHX RTS v 4.5.0
+MHX RTS loaded
+
+Loading DAZ
+DAZ loaded
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SetSilentMode', bl_idname 'daz.set_silent_mode' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_AddContentDir', bl_idname 'daz.add_content_dir' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_AddMDLDir', bl_idname 'daz.add_mdl_dir' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_AddCloudDir', bl_idname 'daz.add_cloud_dir' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_LoadFactorySettings', bl_idname 'daz.load_factory_settings' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_LoadRootPaths', bl_idname 'daz.load_root_paths' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SaveSettingsFile', bl_idname 'daz.save_settings_file' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_LoadSettingsFile', bl_idname 'daz.load_settings_file' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_GlobalSettings', bl_idname 'daz.global_settings' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ErrorOperator', bl_idname 'daz.error' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_UpdateAll', bl_idname 'daz.update_all' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_DisableDrivers', bl_idname 'daz.disable_drivers' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_EnableDrivers', bl_idname 'daz.enable_drivers' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_InspectWorldMatrix', bl_idname 'daz.inspect_world_matrix' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_EnableAllLayers', bl_idname 'daz.enable_all_layers' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_GetFingerPrint', bl_idname 'daz.get_finger_print' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ChangeArmature', bl_idname 'daz.change_armature' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_PruneUvMaps', bl_idname 'daz.prune_uv_maps' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_MakeMultires', bl_idname 'daz.make_multires' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_FinalizeMeshes', bl_idname 'daz.finalize_meshes' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ChangeColors', bl_idname 'daz.change_colors' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ChangeSkinColor', bl_idname 'daz.change_skin_color' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_AddVisibility', bl_idname 'daz.add_visibility_drivers' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_RemoveVisibility', bl_idname 'daz.remove_visibility_drivers' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ShowAllVis', bl_idname 'daz.show_all_vis' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_HideAllVis', bl_idname 'daz.hide_all_vis' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_CreateMasks', bl_idname 'daz.create_masks' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_AddShrinkwrap', bl_idname 'daz.add_shrinkwrap' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ToggleVis', bl_idname 'daz.toggle_vis' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'EasyImportDAZ', bl_idname 'daz.easy_import_daz' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_DecodeFile', bl_idname 'daz.decode_file' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_Quote', bl_idname 'daz.quote' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_Unquote', bl_idname 'daz.unquote' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_QuoteUnquote', bl_idname 'daz.quote_unquote' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SaveLocalTextures', bl_idname 'daz.save_local_textures' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_MergeMaterials', bl_idname 'daz.merge_materials' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_CopyMaterials', bl_idname 'daz.copy_materials' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_PruneNodeTrees', bl_idname 'daz.prune_node_trees' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ChangeResolution', bl_idname 'daz.change_resolution' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ResizeTextures', bl_idname 'daz.resize_textures' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_UpdateSettings', bl_idname 'daz.update_settings' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_MergeGeografts', bl_idname 'daz.merge_geografts' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_MergeRigs', bl_idname 'daz.merge_rigs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_EliminateEmpties', bl_idname 'daz.eliminate_empties' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_CopyPose', bl_idname 'daz.copy_pose' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ApplyRestPoses', bl_idname 'daz.apply_rest_pose' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_MergeToes', bl_idname 'daz.merge_toes' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SelectAll', bl_idname 'daz.select_all' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SelectNone', bl_idname 'daz.select_none' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SelectMhxCompatible', bl_idname 'daz.select_mhx_compatible' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_Update', bl_idname 'daz.update_morph_paths' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportUnits', bl_idname 'daz.import_units' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportExpressions', bl_idname 'daz.import_expressions' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportVisemes', bl_idname 'daz.import_visemes' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportFacs', bl_idname 'daz.import_facs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportFacsExpressions', bl_idname 'daz.import_facs_expressions' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportBodyMorphs', bl_idname 'daz.import_body_morphs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportFlexions', bl_idname 'daz.import_flexions' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportStandardMorphs', bl_idname 'daz.import_standard_morphs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportCustomMorphs', bl_idname 'daz.import_custom_morphs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportJCMs', bl_idname 'daz.import_jcms' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ActivateAll', bl_idname 'daz.activate_all' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_DeactivateAll', bl_idname 'daz.deactivate_all' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ClearMorphs', bl_idname 'daz.clear_morphs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ClearShapes', bl_idname 'daz.clear_shapes' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_AddKeysets', bl_idname 'daz.add_keyset' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_KeyMorphs', bl_idname 'daz.key_morphs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_UnkeyMorphs', bl_idname 'daz.unkey_morphs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_KeyShapes', bl_idname 'daz.key_shapes' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_UnkeyShapes', bl_idname 'daz.unkey_shapes' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ToggleAllCats', bl_idname 'daz.toggle_all_cats' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_PinProp', bl_idname 'daz.pin_prop' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_PinShape', bl_idname 'daz.pin_shape' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SaveFavoMorphs', bl_idname 'daz.save_favo_morphs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_LoadFavoMorphs', bl_idname 'daz.load_favo_morphs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportAction', bl_idname 'daz.import_action' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportPose', bl_idname 'daz.import_pose' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportNodePose', bl_idname 'daz.import_node_pose' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ClearPose', bl_idname 'daz.clear_pose' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_PruneAction', bl_idname 'daz.prune_action' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SavePosePreset', bl_idname 'daz.save_pose_preset' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SelectAllMaterials', bl_idname 'daz.select_all_materials' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SelectNoMaterial', bl_idname 'daz.select_no_material' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SelectSkinMaterials', bl_idname 'daz.select_skin_materials' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SelectSkinRedMaterials', bl_idname 'daz.select_skin_red_materials' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_UpdateMaterials', bl_idname 'daz.update_materials' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_MakeShaderGroups', bl_idname 'daz.make_shader_groups' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_MakeHair', bl_idname 'daz.make_hair' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_MeshAddPinning', bl_idname 'daz.mesh_add_pinning' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ConvertToMhx', bl_idname 'daz.convert_to_mhx' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportDBZ', bl_idname 'daz.import_dbz' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SelectRandomStrands', bl_idname 'daz.select_random_strands' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SelectStrandsByWidth', bl_idname 'daz.select_strands_by_width' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SelectStrandsBySize', bl_idname 'daz.select_strands_by_size' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_PrintStatistics', bl_idname 'daz.print_statistics' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ConvertWidgets', bl_idname 'daz.convert_widgets' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ConvertToRigify', bl_idname 'daz.convert_to_rigify' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_CreateMeta', bl_idname 'daz.create_meta' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_RigifyMetaRig', bl_idname 'daz.rigify_meta' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_TransferShapekeys', bl_idname 'daz.transfer_shapekeys' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_Posing', bl_idname 'DAZ_PT_Posing' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_MorphGroup', bl_idname 'DAZ_PT_MorphGroup' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_Standard', bl_idname 'DAZ_PT_Standard' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_Units', bl_idname 'DAZ_PT_Units' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_Head', bl_idname 'DAZ_PT_Head' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_Expressions', bl_idname 'DAZ_PT_Expressions' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_Visemes', bl_idname 'DAZ_PT_Visemes' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_FacsExpressions', bl_idname 'DAZ_PT_FacsExpressions' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_JCMs', bl_idname 'DAZ_PT_JCMs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_Flexions', bl_idname 'DAZ_PT_Flexions' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_CustomMorphs', bl_idname 'DAZ_PT_CustomMorphs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_CustomMeshMorphs', bl_idname 'DAZ_PT_CustomMeshMorphs' has been registered before, unregistering previous
+Could not open ~/import-daz-settings-28x.json
+Loading MHX RTS
+MHX RTS loaded
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxSnapFkLeftArm', bl_idname 'mhx.snap_fk_left_arm' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxSnapFkRightArm', bl_idname 'mhx.snap_fk_right_arm' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxSnapFkLeftLeg', bl_idname 'mhx.snap_fk_left_leg' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxSnapFkRightLeg', bl_idname 'mhx.snap_fk_right_leg' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxSnapIkLeftArm', bl_idname 'mhx.snap_ik_left_arm' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxSnapIkRightArm', bl_idname 'mhx.snap_ik_right_arm' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxSnapIkLeftLeg', bl_idname 'mhx.snap_ik_left_leg' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxSnapIkRightLeg', bl_idname 'mhx.snap_ik_right_leg' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxToggleFkIkLeftArm', bl_idname 'mhx.toggle_fkik_left_arm' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxToggleFkIkRightArm', bl_idname 'mhx.toggle_fkik_right_arm' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxToggleFkIkLeftLeg', bl_idname 'mhx.toggle_fkik_left_leg' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxToggleFkIkRightLeg', bl_idname 'mhx.toggle_fkik_right_leg' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_EnableAllLayers', bl_idname 'mhx.enable_all_layers' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_DisableAllLayers', bl_idname 'mhx.disable_all_layers' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_ConvertMhxActions', bl_idname 'mhx.convert_mhx_actions' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_UpdateMhx', bl_idname 'mhx.update_mhx' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_RemoveUnusedFcurves', bl_idname 'mhx.remove_unused_fcurves' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_LimbsBendPositive', bl_idname 'mhx.limbs_bend_positive' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_ShiftBoneFCurves', bl_idname 'mhx.shift_animation' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_TransferToFk', bl_idname 'mhx.transfer_to_fk' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_TransferToIk', bl_idname 'mhx.transfer_to_ik' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_ClearAnimation', bl_idname 'mhx.clear_animation' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_FloorFkFoot', bl_idname 'mhx.floor_fk_feet' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_FloorIkFoot', bl_idname 'mhx.floor_ik_feet' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'MHX_PT_Main', bl_idname 'MHX_PT_Main' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'MHX_PT_Layers', bl_idname 'MHX_PT_Layers' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'MHX_PT_Properties', bl_idname 'MHX_PT_Properties' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'MHX_PT_Animation', bl_idname 'MHX_PT_Animation' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ErrorOperator', bl_idname 'mhx.error' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MessageOperator', bl_idname 'mhx.message' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'ARP_PT_RigProps', bl_idname 'ARP_PT_RigProps' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'ARP_PT_RigProps_LayerSets', bl_idname 'ARP_PT_RigProps_LayerSets' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'ARP_PT_BoneCustomProps', bl_idname 'ARP_PT_BoneCustomProps' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'ARP_PT_RigProps_Settings', bl_idname 'ARP_PT_RigProps_Settings' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'ARP_PT_RigProps_SetPickerCam', bl_idname 'ARP_PT_RigProps_SetPickerCam' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'ARP_PT_RigProps_Utils', bl_idname 'ARP_PT_RigProps_Utils' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_snap_head', bl_idname 'arp.snap_head' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_set_picker_camera_func', bl_idname 'id.set_picker_camera_func' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_toggle_multi', bl_idname 'id.toggle_multi' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_arp_snap_pole', bl_idname 'pose.arp_snap_pole' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_arm_bake_fk_to_ik', bl_idname 'pose.arp_bake_arm_fk_to_ik' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_arm_fk_to_ik', bl_idname 'pose.arp_arm_fk_to_ik_' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_arm_bake_ik_to_fk', bl_idname 'pose.arp_bake_arm_ik_to_fk' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_arm_ik_to_fk', bl_idname 'pose.arp_arm_ik_to_fk_' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_switch_snap', bl_idname 'pose.arp_switch_snap' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_leg_fk_to_ik', bl_idname 'pose.arp_leg_fk_to_ik_' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_leg_bake_fk_to_ik', bl_idname 'pose.arp_bake_leg_fk_to_ik' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_leg_ik_to_fk', bl_idname 'pose.arp_leg_ik_to_fk_' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_leg_bake_ik_to_fk', bl_idname 'pose.arp_bake_leg_ik_to_fk' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_snap_pin', bl_idname 'pose.arp_snap_pin' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_reset_script', bl_idname 'arp.reset_pose' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_free_parent_ik_fingers', bl_idname 'arp.free_lock_ik_fingers' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_switch_all_fingers', bl_idname 'arp.switch_all_fingers' has been registered before, unregistering previous
+register_class(...):
+Info: Registering uilist class: 'ARP_UL_layers_sets_list', bl_idname 'ARP_UL_layers_sets_list' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_sets_add', bl_idname 'arp.layers_sets_add' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_sets_remove', bl_idname 'arp.layers_sets_remove' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_sets_move', bl_idname 'arp.layers_sets_move' has been registered before, unregistering previous
+register_class(...):
+Info: Registering menu class: 'ARP_MT_layers_sets_menu', bl_idname 'ARP_MT_layers_sets_menu' has been registered before, unregistering previous
+register_class(...):
+Info: Registering menu class: 'ARP_MT_layers_sets_menu_import', bl_idname 'ARP_MT_layers_sets_menu_import' has been registered before, unregistering previous
+register_class(...):
+Info: Registering menu class: 'ARP_MT_layers_sets_menu_export', bl_idname 'ARP_MT_layers_sets_menu_export' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_set_import', bl_idname 'arp.layers_set_import' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_set_import_preset', bl_idname 'arp.layers_set_import_preset' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_set_export', bl_idname 'arp.layers_set_export' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_set_export_preset', bl_idname 'arp.layers_set_export_preset' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_sets_all_toggle', bl_idname 'arp.layers_sets_all_toggle' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_add_defaults', bl_idname 'arp.layers_add_defaults' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_PT_layers_sets_edit', bl_idname 'arp.layers_sets_edit' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_sets_add_object', bl_idname 'arp.layers_sets_add_object' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_sets_add_collection', bl_idname 'arp.layers_sets_add_collection' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_sets_remove_collection', bl_idname 'arp.delete_bone_collec' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_sets_clear_objects', bl_idname 'arp.layers_sets_clear_objects' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_sets_add_bones', bl_idname 'arp.layers_sets_add_bones' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_sets_remove_bones', bl_idname 'arp.layers_sets_remove_bones' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_rotation_mode_convert', bl_idname 'arp.convert_rot_mode' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_property_pin', bl_idname 'arp.property_pin' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_childof_switcher', bl_idname 'arp.childof_switcher' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_childof_keyer', bl_idname 'arp.childof_keyer' has been registered before, unregistering previous
+register_class(...):
+Warning: 'forests2523wd_infopanel' does not contain '_PT_' with prefix and suffix
+register_class(...):
+Warning: 'forests2523wd_VIEW3D_PT_asset_library' does not have upper case alphanumeric prefix
+register_class(...):
+Warning: 'forests2523wd_VIEW3D_PT_vertex_groups' does not have upper case alphanumeric prefix
+register_class(...):
+Warning: 'forests2523wd_VIEW3D_PT_effects' does not have upper case alphanumeric prefix
+Created history step f81e86bb-adf5-4ebb-bf86-90f5ab3c29a9
+ℹ️  blendkit: Created new search history step [16:05:24.193, search.py:2741]
+ℹ️  blendkit: No temporarily enabled addons to clean up [16:05:24.193, download.py:431]
+Image preview updated by Load Handler
+Exception in module unregister(): '~/Library/Application Support/Blender/5.2/extensions/user_default/import_daz/__init__.py'
+ℹ️  blendkit: Unregistering Blendkit add-on [16:05:24.198, __init__.py:3029]
+ℹ️  blendkit: No temporarily enabled addons to clean up [16:05:24.199, download.py:431]
+Unregistered Fluid Painter Class FixImportType
+Unregistered Fluid Painter Class FluidPainterSettingsPanel
+Unregistered Fluid Painter Class FluidPainterPreferences
+Unregistered Fluid Painter Class FluidPainterProperties
+Unregistered Fluid Painter Class AppendOperator
+Unregistered Fluid Painter Class FluidPainterAppendPanel
+Unregistered Fluid Painter Class StartDrawingOperator
+Unregistered Fluid Painter Class StopDrawingOperator
+Unregistered Fluid Painter Class MergedFluidDrawingOperator
+Unregistered Fluid Painter Class MergedFluidSelectOperator
+Unregistered Fluid Painter Class ToggleFluidVisibilityOperator
+Unregistered Fluid Painter Class ToggleResolutionRenderOperator
+Unregistered Fluid Painter Class FluidPainterEditingPanelMain
+Unregistered Fluid Painter Class FluidPainterEditingPanelProperties
+Unregistered Fluid Painter Class FluidPainterEditingPanelMaterial
+Unregistered Fluid Painter Class FluidPainterEditingPanelDrop
+Unregistered Fluid Painter Class FluidPainterEditingPanelLayerA
+Unregistered Fluid Painter Class FluidPainterEditingPanelLayerB
+Unregistered Fluid Painter Class FluidPainterEditingPanelString
+Unregistered Fluid Painter Class SwitchRestPose
+Unregistered Fluid Painter Class VexterGroupsTransfer
+Unregistered Fluid Painter Class BindToMesh
+Unregistered Fluid Painter Class UnstickFluid
+Unregistered Fluid Painter Class MergeFluids
+Unregistered Fluid Painter Class UnmergeFluids
+Unregistered Fluid Painter Class ConvertToFluidOperator
+Unregistered Fluid Painter Class ToggleDropAnimateOperator
+Unregistered Fluid Painter Class SetMaxTension
+Unregistered Fluid Painter Class ConvertToMeshOperator
+Unregistered Fluid Painter Class SetOriginOperator
+Unregistered Fluid Painter Class SetDrawingObjectsOperator
+Unregistered Fluid Painter Class SetFrameDriverOperator
+Unregistered Fluid Painter Class SetSingleStreamOperator
+Unregistered Fluid Painter Class FluidPainterToolsPanelMain
+Unregistered Fluid Painter Class FluidPainterToolsPanelSetOrigin
+Unregistered Fluid Painter Class FluidPainterToolsPanelConvertToMesh
+Unregistered Fluid Painter Class FluidPainterToolsPanelConvertToFluid
+Unregistered Fluid Painter Class FluidPainterToolsPanelStickToMesh
+Unregistered Fluid Painter Class FluidPainterToolsPanelMergeFluids
+Unregistered Fluid Painter Class FluidPainterUpdatePanel
+Unregistered Fluid Painter Class UpdateCurveOperator
+Preview removed
+Fluid Painter installed, Classes won't be unregistered
+{'Default': ['Default', 'Default+'], 'Bathroom': ['Foam', 'Soap', 'Soap+'], 'Food': ['Biscuit', 'Chocolate Brown', 'Chocolate White', 'Donut', 'Glaze', 'Glaze+', 'Gummy', 'Honey', 'Honey+', 'Ketchup', 'Maple Syrup', 'Maple Syrup+', 'Mayo', 'Milk', 'Milk+', 'Mustard', 'Oil Crude+'], 'Human': ['Blood+'], 'Metal': ['Glitter', 'Metal Gold', 'Metal Silver'], 'Misc': ['Lube', 'Mud+', 'Oil+', 'Wax'], 'Slime': ['Slime', 'Slime Glowing'], 'Water': ['Water Drops', 'Water Drops Anim', 'Water+']}
+Exception in module unregister(): '~/Library/Application Support/Blender/5.2/extensions/user_default/mhx_rts/__init__.py'
+addon_utils.disable: bl_ext.lab_blender_org.mcp not enabled
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:31:22)
+PLY import of 'ecbebab7693a4c0e911f270b2c860ae5.ply' took 0.18 ms
+PLY import of 'dd500cfa7b0e4e67bb2c5be466b8047b.ply' took 0.30 ms
+PLY import of '5a50a79c821b4ae195c4d1bfd4be5a94.ply' took 0.25 ms
+PLY import of '877608e0b94443fa8779fef2f62bead9.ply' took 0.13 ms
+PLY import of 'a8a355812d9749bbbbdd01d686ad79f3.ply' took 0.63 ms
+PLY import of 'f38abcf8e3724535bf06a64f7d001bcc.ply' took 0.36 ms
+PLY import of '23419133971b4940a7cd42f1d06925c2.ply' took 0.15 ms
+PLY import of '4a74ece328744690bb0fad5d32ae6e42.ply' took 0.99 ms
+PLY import of 'b70aa08a483843179f30b23aa6f451c6.ply' took 0.11 ms
+PLY import of '8fc0dd3a3bb34607b8f0340edce043e6.ply' took 89125 ns
+PLY import of 'f5af3e12367244b996c48308c9112440.ply' took 0.69 ms
+PLY import of 'c9b434b6574b4aa4bc1716465197b9c0.ply' took 0.17 ms
+PLY import of '248b9d5746dc4f17ba9a57eaf72352d0.ply' took 93833 ns
+PLY import of '459f5e2469cb4bda9d28d324fd36f0e3.ply' took 1.99 ms
+PLY import of '8ccfd3bd1afa45a3af6f0738743e972b.ply' took 0.45 ms
+PLY import of '7da1aac99e02483d8fe97d0824c6d5a6.ply' took 99708 ns
+PLY import of 'efb6685b3a4441368b14642b7c948ba2.ply' took 0.47 ms
+PLY import of 'dd58fd16e2084cb0861695b4c25264b4.ply' took 0.56 ms
+PLY import of '94b1a33c64fa40998273fc2bbcb06569.ply' took 88292 ns
+PLY import of 'b49373a22fa4444b81662626a705a063.ply' took 0.27 ms
+PLY import of '61c5678fbd3f406da92c1d0e82247dbf.ply' took 1.30 ms
+PLY import of '3da012e9cdbf4cafa4259d54f2344832.ply' took 0.37 ms
+PLY import of 'd0be1a7dd54143fab579d63e4f7cd4db.ply' took 0.70 ms
+PLY import of 'd2f6bd0b036f462aaa2206b02d4031b7.ply' took 0.32 ms
+PLY import of '300dc2598fe1457dbbac3e6677705e98.ply' took 79208 ns
+PLY import of '052e1ff17663402ba70d3c8f66f97546.ply' took 0.11 ms
+PLY import of '09d83f8158014b2198d62b670d5cf55b.ply' took 0.46 ms
+PLY import of '2de7bacccdc8432eb555d7c093ad86a5.ply' took 0.12 ms
+PLY import of 'f7b6c52f9ac5455993a7c4ddc76711b4.ply' took 0.23 ms
+PLY import of '88cbd31fd0ec4fb7a27c45eeaa2af596.ply' took 0.38 ms
+PLY import of '4cfcef5d26834657a0e1204d2ff32523.ply' took 0.27 ms
+PLY import of '5a0c9e77a109446599b472d0d209fac2.ply' took 1.27 ms
+PLY import of 'c38d1fcffedc4aaf873cacd8518f270b.ply' took 0.14 ms
+PLY import of '3bcab2b4d4074060916aa9f97e8e5bd0.ply' took 0.11 ms
+PLY import of 'ca98dee765b34907b1c167e2b1ca03ac.ply' took 1.46 ms
+PLY import of '3b589877f47e444383bad0db243946d9.ply' took 0.11 ms
+PLY import of '2077f9a543994928ada2dac1a823a08e.ply' took 0.31 ms
+PLY import of '73a4bafe17884029add069e7e1788e79.ply' took 78208 ns
+PLY import of '1ed56ff667694e8fae2963e210962b76.ply' took 2.68 ms
+PLY import of '4a8a9bceb784414f94c20a9b375fa158.ply' took 0.76 ms
+PLY import of 'bfda6b3f951f4c938bb1124d9862b6ea.ply' took 0.60 ms
+PLY import of '36443c0fd59a4b98b3312401c6b9d50c.ply' took 2.57 ms
+PLY import of '05bc01fa6b3f47f78920ec5d80439617.ply' took 0.22 ms
+PLY import of 'e396d633e5334953bcf12fbd70650097.ply' took 0.13 ms
+PLY import of 'f587d97259f44d98aab667b99e8be37d.ply' took 0.17 ms
+PLY import of '043ed42b0dbd4e50930b055574327500.ply' took 0.18 ms
+PLY import of 'f2b3da272b3048cea74ba8a5995e8711.ply' took 0.20 ms
+PLY import of 'e486375f2e3a4cf09eedf4c169d575f7.ply' took 0.89 ms
+PLY import of '65457918591c43b39245908a54823729.ply' took 1.56 ms
+PLY import of 'dca2758ef53e424c976a6854e06b2ebd.ply' took 0.55 ms
+
+Blender quit
+Exception ignored in: <function ImagePreviewCollection.__del__ at 0x152bf6480>
+Traceback (most recent call last):
+  File "/Applications/Blender.app/Contents/Resources/5.2/scripts/modules/bpy/utils/previews.py", line 63, in __del__
+    raise ResourceWarning(
+ResourceWarning: <ImagePreviewCollection id=0x152d376b0[40], <super: <class 'ImagePreviewCollection'>, <ImagePreviewCollection object>>>: left open, remove with 'bpy.utils.previews.remove()'
+Exception ignored in: <function ImagePreviewCollection.__del__ at 0x152bf6480>
+Traceback (most recent call last):
+  File "/Applications/Blender.app/Contents/Resources/5.2/scripts/modules/bpy/utils/previews.py", line 63, in __del__
+    raise ResourceWarning(
+ResourceWarning: <ImagePreviewCollection id=0x152d377a0[14], <super: <class 'ImagePreviewCollection'>, <ImagePreviewCollection object>>>: left open, remove with 'bpy.utils.previews.remove()'
+Exception ignored in: <function ImagePreviewCollection.__del__ at 0x152bf6480>
+Traceback (most recent call last):
+  File "/Applications/Blender.app/Contents/Resources/5.2/scripts/modules/bpy/utils/previews.py", line 63, in __del__
+    raise ResourceWarning(
+ResourceWarning: <ImagePreviewCollection id=0x152d37750[39], <super: <class 'ImagePreviewCollection'>, <ImagePreviewCollection object>>>: left open, remove with 'bpy.utils.previews.remove()'
+Exception ignored in: <function ImagePreviewCollection.__del__ at 0x152bf6480>
+Traceback (most recent call last):
+  File "/Applications/Blender.app/Contents/Resources/5.2/scripts/modules/bpy/utils/previews.py", line 63, in __del__
+    raise ResourceWarning(
+ResourceWarning: <ImagePreviewCollection id=0x152d37700[3], <super: <class 'ImagePreviewCollection'>, <ImagePreviewCollection object>>>: left open, remove with 'bpy.utils.previews.remove()'
+Traceback (most recent call last):
+  File "/Applications/Blender.app/Contents/Resources/5.2/scripts/modules/addon_utils.py", line 594, in disable
+    mod.unregister()
+    ~~~~~~~~~~~~~~^^
+  File "~/Library/Application Support/Blender/5.2/extensions/user_default/import_daz/__init__.py", line 437, in unregister
+    exec("%s.unregister()" % modname)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 1, in <module>
+  File "~/Library/Application Support/Blender/5.2/extensions/user_default/import_daz/main.py", line 1383, in unregister
+    bpy.utils.unregister_class(cls)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+RuntimeError: unregister_class(...):, missing bl_rna attribute from '_RNAMeta' instance (may not be registered)
+Traceback (most recent call last):
+  File "/Applications/Blender.app/Contents/Resources/5.2/scripts/modules/addon_utils.py", line 594, in disable
+    mod.unregister()
+    ~~~~~~~~~~~~~~^^
+  File "~/Library/Application Support/Blender/5.2/extensions/user_default/mhx_rts/__init__.py", line 61, in unregister
+    panel.unregister()
+    ~~~~~~~~~~~~~~~~^^
+  File "~/Library/Application Support/Blender/5.2/extensions/user_default/mhx_rts/panel.py", line 411, in unregister
+    bpy.utils.unregister_class(cls)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+RuntimeError: unregister_class(...):, missing bl_rna attribute from '_RNAMeta' instance (may not be registered)
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'

@@ -1,0 +1,7 @@
+subconjunto,n,umbral_area,pasan_area,+manifold_o_reparable,+caras_tri_1k_30k,+caras_tri_y_proxy,+caras_poli_1k_30k,+caras_poli_y_proxy
+las 50,50,0.6,26,24,19,7,18,6
+las 50,50,0.75,20,19,15,4,14,4
+las 50,50,0.9,14,14,12,3,11,3
+no scanned (43),43,0.6,20,18,14,6,13,5
+no scanned (43),43,0.75,16,15,12,4,11,4
+no scanned (43),43,0.9,10,10,9,3,8,3

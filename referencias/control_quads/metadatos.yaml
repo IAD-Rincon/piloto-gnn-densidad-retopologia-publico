@@ -1,0 +1,12 @@
+# Control positivo (P1) para la calibración del proxy de quads (enmienda E-005).
+# Pon aquí de 20 a 30 mallas quad propias (.obj, .fbx, .blend o .ply, SIN triangular)
+# y agrega una entrada por modelo. No se usan para entrenar ni para evaluar la GNN.
+modelos:
+  # - id: cq_001
+  #   archivo: cq_001.obj            # relativo a esta carpeta
+  #   procedencia: "retopología propia de <modelo>"
+  #   licencia: "propia"
+  #   software: "Blender 5.2"
+  #   n_quads: 0
+  #   n_tris: 0
+  #   notas: ""

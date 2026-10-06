@@ -1,0 +1,402 @@
+{
+ "ecbebab7693a4c0e911f270b2c860ae5": {
+  "defecto": {
+   "tri_entrada": 724,
+   "caras": 375,
+   "quads": 349,
+   "tris": 26
+  }
+ },
+ "dd500cfa7b0e4e67bb2c5be466b8047b": {
+  "defecto": {
+   "tri_entrada": 2340,
+   "caras": 1200,
+   "quads": 1140,
+   "tris": 60
+  }
+ },
+ "5a50a79c821b4ae195c4d1bfd4be5a94": {
+  "defecto": {
+   "tri_entrada": 1239,
+   "caras": 860,
+   "quads": 379,
+   "tris": 481
+  }
+ },
+ "877608e0b94443fa8779fef2f62bead9": {
+  "defecto": {
+   "tri_entrada": 423,
+   "caras": 275,
+   "quads": 148,
+   "tris": 127
+  }
+ },
+ "a8a355812d9749bbbbdd01d686ad79f3": {
+  "defecto": {
+   "tri_entrada": 8448,
+   "caras": 4416,
+   "quads": 4032,
+   "tris": 384
+  }
+ },
+ "f38abcf8e3724535bf06a64f7d001bcc": {
+  "defecto": {
+   "tri_entrada": 976,
+   "caras": 520,
+   "quads": 456,
+   "tris": 64
+  }
+ },
+ "23419133971b4940a7cd42f1d06925c2": {
+  "defecto": {
+   "tri_entrada": 562,
+   "caras": 393,
+   "quads": 169,
+   "tris": 224
+  }
+ },
+ "4a74ece328744690bb0fad5d32ae6e42": {
+  "defecto": {
+   "tri_entrada": 15190,
+   "caras": 9034,
+   "quads": 6156,
+   "tris": 2878
+  }
+ },
+ "b70aa08a483843179f30b23aa6f451c6": {
+  "defecto": {
+   "tri_entrada": 152,
+   "caras": 104,
+   "quads": 48,
+   "tris": 56
+  }
+ },
+ "8fc0dd3a3bb34607b8f0340edce043e6": {
+  "defecto": {
+   "tri_entrada": 12,
+   "caras": 6,
+   "quads": 6,
+   "tris": 0
+  }
+ },
+ "f5af3e12367244b996c48308c9112440": {
+  "defecto": {
+   "tri_entrada": 7808,
+   "caras": 4054,
+   "quads": 3754,
+   "tris": 300
+  }
+ },
+ "c9b434b6574b4aa4bc1716465197b9c0": {
+  "defecto": {
+   "tri_entrada": 830,
+   "caras": 524,
+   "quads": 306,
+   "tris": 218
+  }
+ },
+ "248b9d5746dc4f17ba9a57eaf72352d0": {
+  "defecto": {
+   "tri_entrada": 20,
+   "caras": 10,
+   "quads": 10,
+   "tris": 0
+  }
+ },
+ "459f5e2469cb4bda9d28d324fd36f0e3": {
+  "defecto": {
+   "tri_entrada": 37347,
+   "caras": 26171,
+   "quads": 11176,
+   "tris": 14995
+  }
+ },
+ "8ccfd3bd1afa45a3af6f0738743e972b": {
+  "defecto": {
+   "tri_entrada": 4234,
+   "caras": 2237,
+   "quads": 1997,
+   "tris": 240
+  }
+ },
+ "7da1aac99e02483d8fe97d0824c6d5a6": {
+  "defecto": {
+   "tri_entrada": 154,
+   "caras": 83,
+   "quads": 71,
+   "tris": 12
+  }
+ },
+ "efb6685b3a4441368b14642b7c948ba2": {
+  "defecto": {
+   "tri_entrada": 4672,
+   "caras": 2613,
+   "quads": 2059,
+   "tris": 554
+  }
+ },
+ "dd58fd16e2084cb0861695b4c25264b4": {
+  "defecto": {
+   "tri_entrada": 7452,
+   "caras": 3747,
+   "quads": 3705,
+   "tris": 42
+  }
+ },
+ "94b1a33c64fa40998273fc2bbcb06569": {
+  "defecto": {
+   "tri_entrada": 62,
+   "caras": 58,
+   "quads": 4,
+   "tris": 54
+  }
+ },
+ "b49373a22fa4444b81662626a705a063": {
+  "defecto": {
+   "tri_entrada": 2442,
+   "caras": 1602,
+   "quads": 840,
+   "tris": 762
+  }
+ },
+ "61c5678fbd3f406da92c1d0e82247dbf": {
+  "defecto": {
+   "tri_entrada": 21657,
+   "caras": 14853,
+   "quads": 6804,
+   "tris": 8049
+  }
+ },
+ "3da012e9cdbf4cafa4259d54f2344832": {
+  "defecto": {
+   "tri_entrada": 3072,
+   "caras": 1596,
+   "quads": 1476,
+   "tris": 120
+  }
+ },
+ "d0be1a7dd54143fab579d63e4f7cd4db": {
+  "defecto": {
+   "tri_entrada": 10088,
+   "caras": 5354,
+   "quads": 4734,
+   "tris": 620
+  }
+ },
+ "d2f6bd0b036f462aaa2206b02d4031b7": {
+  "defecto": {
+   "tri_entrada": 2679,
+   "caras": 1734,
+   "quads": 945,
+   "tris": 789
+  }
+ },
+ "300dc2598fe1457dbbac3e6677705e98": {
+  "defecto": {
+   "tri_entrada": 8,
+   "caras": 4,
+   "quads": 4,
+   "tris": 0
+  }
+ },
+ "052e1ff17663402ba70d3c8f66f97546": {
+  "defecto": {
+   "tri_entrada": 336,
+   "caras": 180,
+   "quads": 156,
+   "tris": 24
+  }
+ },
+ "09d83f8158014b2198d62b670d5cf55b": {
+  "defecto": {
+   "tri_entrada": 5840,
+   "caras": 3383,
+   "quads": 2457,
+   "tris": 926
+  }
+ },
+ "2de7bacccdc8432eb555d7c093ad86a5": {
+  "defecto": {
+   "tri_entrada": 371,
+   "caras": 293,
+   "quads": 78,
+   "tris": 215
+  }
+ },
+ "f7b6c52f9ac5455993a7c4ddc76711b4": {
+  "defecto": {
+   "tri_entrada": 1512,
+   "caras": 831,
+   "quads": 681,
+   "tris": 150
+  }
+ },
+ "88cbd31fd0ec4fb7a27c45eeaa2af596": {
+  "defecto": {
+   "tri_entrada": 4232,
+   "caras": 3016,
+   "quads": 1216,
+   "tris": 1800
+  }
+ },
+ "4cfcef5d26834657a0e1204d2ff32523": {
+  "defecto": {
+   "tri_entrada": 1920,
+   "caras": 1047,
+   "quads": 873,
+   "tris": 174
+  }
+ },
+ "5a0c9e77a109446599b472d0d209fac2": {
+  "defecto": {
+   "tri_entrada": 22080,
+   "caras": 15015,
+   "quads": 7065,
+   "tris": 7950
+  }
+ },
+ "c38d1fcffedc4aaf873cacd8518f270b": {
+  "defecto": {
+   "tri_entrada": 696,
+   "caras": 384,
+   "quads": 312,
+   "tris": 72
+  }
+ },
+ "3bcab2b4d4074060916aa9f97e8e5bd0": {
+  "defecto": {
+   "tri_entrada": 252,
+   "caras": 174,
+   "quads": 78,
+   "tris": 96
+  }
+ },
+ "ca98dee765b34907b1c167e2b1ca03ac": {
+  "defecto": {
+   "tri_entrada": 26353,
+   "caras": 19690,
+   "quads": 6663,
+   "tris": 13027
+  }
+ },
+ "3b589877f47e444383bad0db243946d9": {
+  "defecto": {
+   "tri_entrada": 320,
+   "caras": 200,
+   "quads": 120,
+   "tris": 80
+  }
+ },
+ "2077f9a543994928ada2dac1a823a08e": {
+  "defecto": {
+   "tri_entrada": 2730,
+   "caras": 1690,
+   "quads": 1040,
+   "tris": 650
+  }
+ },
+ "73a4bafe17884029add069e7e1788e79": {
+  "defecto": {
+   "tri_entrada": 28,
+   "caras": 14,
+   "quads": 14,
+   "tris": 0
+  }
+ },
+ "1ed56ff667694e8fae2963e210962b76": {
+  "defecto": {
+   "tri_entrada": 51848,
+   "caras": 39295,
+   "quads": 12553,
+   "tris": 26742
+  }
+ },
+ "4a8a9bceb784414f94c20a9b375fa158": {
+  "defecto": {
+   "tri_entrada": 10786,
+   "caras": 7833,
+   "quads": 2953,
+   "tris": 4880
+  }
+ },
+ "bfda6b3f951f4c938bb1124d9862b6ea": {
+  "defecto": {
+   "tri_entrada": 7784,
+   "caras": 4510,
+   "quads": 3274,
+   "tris": 1236
+  }
+ },
+ "36443c0fd59a4b98b3312401c6b9d50c": {
+  "defecto": {
+   "tri_entrada": 50000,
+   "caras": 35894,
+   "quads": 14106,
+   "tris": 21788
+  }
+ },
+ "05bc01fa6b3f47f78920ec5d80439617": {
+  "defecto": {
+   "tri_entrada": 1720,
+   "caras": 936,
+   "quads": 784,
+   "tris": 152
+  }
+ },
+ "e396d633e5334953bcf12fbd70650097": {
+  "defecto": {
+   "tri_entrada": 428,
+   "caras": 338,
+   "quads": 90,
+   "tris": 248
+  }
+ },
+ "f587d97259f44d98aab667b99e8be37d": {
+  "defecto": {
+   "tri_entrada": 864,
+   "caras": 569,
+   "quads": 295,
+   "tris": 274
+  }
+ },
+ "043ed42b0dbd4e50930b055574327500": {
+  "defecto": {
+   "tri_entrada": 1092,
+   "caras": 766,
+   "quads": 326,
+   "tris": 440
+  }
+ },
+ "f2b3da272b3048cea74ba8a5995e8711": {
+  "defecto": {
+   "tri_entrada": 1101,
+   "caras": 693,
+   "quads": 408,
+   "tris": 285
+  }
+ },
+ "e486375f2e3a4cf09eedf4c169d575f7": {
+  "defecto": {
+   "tri_entrada": 12704,
+   "caras": 7018,
+   "quads": 5686,
+   "tris": 1332
+  }
+ },
+ "65457918591c43b39245908a54823729": {
+  "defecto": {
+   "tri_entrada": 25429,
+   "caras": 18481,
+   "quads": 6948,
+   "tris": 11533
+  }
+ },
+ "dca2758ef53e424c976a6854e06b2ebd": {
+  "defecto": {
+   "tri_entrada": 9064,
+   "caras": 4951,
+   "quads": 4113,
+   "tris": 838
+  }
+ }
+}
