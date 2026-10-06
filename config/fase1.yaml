@@ -1,0 +1,18 @@
+# Fase 1: datos. Fijado antes de descargar mallas.
+semilla_global: 20261006
+filtros_anotacion:
+  score_min: 2                 # Objaverse++: 0 bajo, 1 medio, 2 alto, 3 superior
+  excluir: [is_scene, is_multi_object, is_transparent]
+  licencias: [by, cc0]         # CC-BY y CC0
+  # prefiltro con metadatos de Sketchfab (triángulos); el filtro definitivo se aplica a la malla descargada
+  caras_meta_min: 1000
+  caras_meta_max: 60000
+filtros_malla:
+  componentes: 1
+  proporcion_quads_min: 0.8
+  caras_min: 1000
+  caras_max: 30000
+lote_piloto:
+  n: 50
+  semilla: 1
+meta_mallas: [500, 1500]

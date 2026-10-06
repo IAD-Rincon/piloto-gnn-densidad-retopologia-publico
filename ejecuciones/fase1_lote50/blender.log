@@ -1,0 +1,3043 @@
+ ╔═╡ RetopoFlow ╞══════════════════════╗ 
+ ║ Blender is running in background    ║ 
+ ║ Skipping any further initialization ║ 
+ ╚═════════════════════════════════════╝ 
+Reloading external rigs...
+Reloading external metarigs...
+Add-on not loaded: "fspy_blender", cause: No module named 'fspy_blender'
+Add-on not loaded: "FluidLab", cause: No module named 'FluidLab'
+
+Loading DAZ Importer v 4.5.0
+Loading Simple IK Tools
+Loading MHX Tools
+Loading Rigify Tools
+Loading Rig Tools
+Loading Pose Tools
+Loading FACS Tools
+Loading Object Tools
+Loading Material Tools
+Loading Mesh Tools
+Loading Morph Tools
+Loading Hair Tools
+Loading Visibility Tools
+Loading HD Tools
+Loading Simulation Tools
+Loading Export Tools
+Loading Shell Tools
+DAZ loaded
+Register DAZ Importer
+Register MHX Tools
+Register Rigify Tools
+Register Hair Tools
+Register Visibility Tools
+Register Export Tools
+Settings directory: ~/DAZ Importer
+File does not exist:
+"~/DAZ Importer/import_daz_settings.json"
+File does not exist:
+"~/import-daz-settings-28x.json"
+~/Library/Application Support/Blender/5.2/extensions/user_default/auto_eye/auto_eye.blend
+ℹ️  blendkit: Verbose is enabled [15:53:02.872, addon_updater.py:150]
+ℹ️  blendkit: Read in JSON settings from file [15:53:02.872, addon_updater.py:150]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [15:53:02.873, client_lib.py:163]
+SIMPLEBAKE: -- There is a newer version of SimpleBake available
+animation_layers_updater addon: Verbose is enabled
+animation_layers_updater addon: Read in JSON settings from file
+Update armature presets...
+{'Default': ['Default', 'Default+'], 'Bathroom': ['Foam', 'Soap', 'Soap+'], 'Food': ['Biscuit', 'Chocolate Brown', 'Chocolate White', 'Donut', 'Glaze', 'Glaze+', 'Gummy', 'Honey', 'Honey+', 'Ketchup', 'Maple Syrup', 'Maple Syrup+', 'Mayo', 'Milk', 'Milk+', 'Mustard', 'Oil Crude+'], 'Human': ['Blood+'], 'Metal': ['Glitter', 'Metal Gold', 'Metal Silver'], 'Misc': ['Lube', 'Mud+', 'Oil+', 'Wax'], 'Slime': ['Slime', 'Slime Glowing'], 'Water': ['Water Drops', 'Water Drops Anim', 'Water+']}
+Registered Fluid Painter Class FixImportType
+Registered Fluid Painter Class FluidPainterSettingsPanel
+Registered Fluid Painter Class FluidPainterPreferences
+Registered Fluid Painter Class FluidPainterProperties
+Registered Fluid Painter Class AppendOperator
+Registered Fluid Painter Class FluidPainterAppendPanel
+Registered Fluid Painter Class StartDrawingOperator
+Registered Fluid Painter Class StopDrawingOperator
+Registered Fluid Painter Class MergedFluidDrawingOperator
+Registered Fluid Painter Class MergedFluidSelectOperator
+Registered Fluid Painter Class ToggleFluidVisibilityOperator
+Registered Fluid Painter Class ToggleResolutionRenderOperator
+Registered Fluid Painter Class FluidPainterEditingPanelMain
+Registered Fluid Painter Class FluidPainterEditingPanelProperties
+Registered Fluid Painter Class FluidPainterEditingPanelMaterial
+Registered Fluid Painter Class FluidPainterEditingPanelDrop
+Registered Fluid Painter Class FluidPainterEditingPanelLayerA
+Registered Fluid Painter Class FluidPainterEditingPanelLayerB
+Registered Fluid Painter Class FluidPainterEditingPanelString
+Registered Fluid Painter Class SwitchRestPose
+Registered Fluid Painter Class VexterGroupsTransfer
+Registered Fluid Painter Class BindToMesh
+Registered Fluid Painter Class UnstickFluid
+Registered Fluid Painter Class MergeFluids
+Registered Fluid Painter Class UnmergeFluids
+Registered Fluid Painter Class ConvertToFluidOperator
+Registered Fluid Painter Class ToggleDropAnimateOperator
+Registered Fluid Painter Class SetMaxTension
+Registered Fluid Painter Class ConvertToMeshOperator
+Registered Fluid Painter Class SetOriginOperator
+Registered Fluid Painter Class SetDrawingObjectsOperator
+Registered Fluid Painter Class SetFrameDriverOperator
+Registered Fluid Painter Class SetSingleStreamOperator
+Registered Fluid Painter Class FluidPainterToolsPanelMain
+Registered Fluid Painter Class FluidPainterToolsPanelSetOrigin
+Registered Fluid Painter Class FluidPainterToolsPanelConvertToMesh
+Registered Fluid Painter Class FluidPainterToolsPanelConvertToFluid
+Registered Fluid Painter Class FluidPainterToolsPanelStickToMesh
+Registered Fluid Painter Class FluidPainterToolsPanelMergeFluids
+Registered Fluid Painter Class FluidPainterUpdatePanel
+Registered Fluid Painter Class UpdateCurveOperator
+Fluid Painter installed, Classes won't be registered
+Loading MHX RTS v 4.5.0
+MHX RTS loaded
+
+Loading DAZ
+DAZ loaded
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SetSilentMode', bl_idname 'daz.set_silent_mode' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_AddContentDir', bl_idname 'daz.add_content_dir' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_AddMDLDir', bl_idname 'daz.add_mdl_dir' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_AddCloudDir', bl_idname 'daz.add_cloud_dir' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_LoadFactorySettings', bl_idname 'daz.load_factory_settings' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_LoadRootPaths', bl_idname 'daz.load_root_paths' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SaveSettingsFile', bl_idname 'daz.save_settings_file' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_LoadSettingsFile', bl_idname 'daz.load_settings_file' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_GlobalSettings', bl_idname 'daz.global_settings' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ErrorOperator', bl_idname 'daz.error' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_UpdateAll', bl_idname 'daz.update_all' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_DisableDrivers', bl_idname 'daz.disable_drivers' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_EnableDrivers', bl_idname 'daz.enable_drivers' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_InspectWorldMatrix', bl_idname 'daz.inspect_world_matrix' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_EnableAllLayers', bl_idname 'daz.enable_all_layers' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_GetFingerPrint', bl_idname 'daz.get_finger_print' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ChangeArmature', bl_idname 'daz.change_armature' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_PruneUvMaps', bl_idname 'daz.prune_uv_maps' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_MakeMultires', bl_idname 'daz.make_multires' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_FinalizeMeshes', bl_idname 'daz.finalize_meshes' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ChangeColors', bl_idname 'daz.change_colors' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ChangeSkinColor', bl_idname 'daz.change_skin_color' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_AddVisibility', bl_idname 'daz.add_visibility_drivers' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_RemoveVisibility', bl_idname 'daz.remove_visibility_drivers' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ShowAllVis', bl_idname 'daz.show_all_vis' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_HideAllVis', bl_idname 'daz.hide_all_vis' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_CreateMasks', bl_idname 'daz.create_masks' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_AddShrinkwrap', bl_idname 'daz.add_shrinkwrap' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ToggleVis', bl_idname 'daz.toggle_vis' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'EasyImportDAZ', bl_idname 'daz.easy_import_daz' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_DecodeFile', bl_idname 'daz.decode_file' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_Quote', bl_idname 'daz.quote' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_Unquote', bl_idname 'daz.unquote' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_QuoteUnquote', bl_idname 'daz.quote_unquote' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SaveLocalTextures', bl_idname 'daz.save_local_textures' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_MergeMaterials', bl_idname 'daz.merge_materials' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_CopyMaterials', bl_idname 'daz.copy_materials' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_PruneNodeTrees', bl_idname 'daz.prune_node_trees' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ChangeResolution', bl_idname 'daz.change_resolution' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ResizeTextures', bl_idname 'daz.resize_textures' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_UpdateSettings', bl_idname 'daz.update_settings' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_MergeGeografts', bl_idname 'daz.merge_geografts' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_MergeRigs', bl_idname 'daz.merge_rigs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_EliminateEmpties', bl_idname 'daz.eliminate_empties' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_CopyPose', bl_idname 'daz.copy_pose' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ApplyRestPoses', bl_idname 'daz.apply_rest_pose' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_MergeToes', bl_idname 'daz.merge_toes' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SelectAll', bl_idname 'daz.select_all' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SelectNone', bl_idname 'daz.select_none' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SelectMhxCompatible', bl_idname 'daz.select_mhx_compatible' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_Update', bl_idname 'daz.update_morph_paths' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportUnits', bl_idname 'daz.import_units' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportExpressions', bl_idname 'daz.import_expressions' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportVisemes', bl_idname 'daz.import_visemes' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportFacs', bl_idname 'daz.import_facs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportFacsExpressions', bl_idname 'daz.import_facs_expressions' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportBodyMorphs', bl_idname 'daz.import_body_morphs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportFlexions', bl_idname 'daz.import_flexions' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportStandardMorphs', bl_idname 'daz.import_standard_morphs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportCustomMorphs', bl_idname 'daz.import_custom_morphs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportJCMs', bl_idname 'daz.import_jcms' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ActivateAll', bl_idname 'daz.activate_all' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_DeactivateAll', bl_idname 'daz.deactivate_all' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ClearMorphs', bl_idname 'daz.clear_morphs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ClearShapes', bl_idname 'daz.clear_shapes' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_AddKeysets', bl_idname 'daz.add_keyset' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_KeyMorphs', bl_idname 'daz.key_morphs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_UnkeyMorphs', bl_idname 'daz.unkey_morphs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_KeyShapes', bl_idname 'daz.key_shapes' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_UnkeyShapes', bl_idname 'daz.unkey_shapes' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ToggleAllCats', bl_idname 'daz.toggle_all_cats' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_PinProp', bl_idname 'daz.pin_prop' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_PinShape', bl_idname 'daz.pin_shape' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SaveFavoMorphs', bl_idname 'daz.save_favo_morphs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_LoadFavoMorphs', bl_idname 'daz.load_favo_morphs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportAction', bl_idname 'daz.import_action' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportPose', bl_idname 'daz.import_pose' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportNodePose', bl_idname 'daz.import_node_pose' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ClearPose', bl_idname 'daz.clear_pose' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_PruneAction', bl_idname 'daz.prune_action' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SavePosePreset', bl_idname 'daz.save_pose_preset' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SelectAllMaterials', bl_idname 'daz.select_all_materials' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SelectNoMaterial', bl_idname 'daz.select_no_material' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SelectSkinMaterials', bl_idname 'daz.select_skin_materials' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SelectSkinRedMaterials', bl_idname 'daz.select_skin_red_materials' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_UpdateMaterials', bl_idname 'daz.update_materials' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_MakeShaderGroups', bl_idname 'daz.make_shader_groups' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_MakeHair', bl_idname 'daz.make_hair' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_MeshAddPinning', bl_idname 'daz.mesh_add_pinning' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ConvertToMhx', bl_idname 'daz.convert_to_mhx' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ImportDBZ', bl_idname 'daz.import_dbz' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SelectRandomStrands', bl_idname 'daz.select_random_strands' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SelectStrandsByWidth', bl_idname 'daz.select_strands_by_width' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_SelectStrandsBySize', bl_idname 'daz.select_strands_by_size' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_PrintStatistics', bl_idname 'daz.print_statistics' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ConvertWidgets', bl_idname 'daz.convert_widgets' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_ConvertToRigify', bl_idname 'daz.convert_to_rigify' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_CreateMeta', bl_idname 'daz.create_meta' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_RigifyMetaRig', bl_idname 'daz.rigify_meta' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'DAZ_OT_TransferShapekeys', bl_idname 'daz.transfer_shapekeys' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_Posing', bl_idname 'DAZ_PT_Posing' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_MorphGroup', bl_idname 'DAZ_PT_MorphGroup' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_Standard', bl_idname 'DAZ_PT_Standard' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_Units', bl_idname 'DAZ_PT_Units' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_Head', bl_idname 'DAZ_PT_Head' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_Expressions', bl_idname 'DAZ_PT_Expressions' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_Visemes', bl_idname 'DAZ_PT_Visemes' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_FacsExpressions', bl_idname 'DAZ_PT_FacsExpressions' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_JCMs', bl_idname 'DAZ_PT_JCMs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_Flexions', bl_idname 'DAZ_PT_Flexions' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_CustomMorphs', bl_idname 'DAZ_PT_CustomMorphs' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'DAZ_PT_CustomMeshMorphs', bl_idname 'DAZ_PT_CustomMeshMorphs' has been registered before, unregistering previous
+Could not open ~/import-daz-settings-28x.json
+Loading MHX RTS
+MHX RTS loaded
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxSnapFkLeftArm', bl_idname 'mhx.snap_fk_left_arm' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxSnapFkRightArm', bl_idname 'mhx.snap_fk_right_arm' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxSnapFkLeftLeg', bl_idname 'mhx.snap_fk_left_leg' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxSnapFkRightLeg', bl_idname 'mhx.snap_fk_right_leg' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxSnapIkLeftArm', bl_idname 'mhx.snap_ik_left_arm' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxSnapIkRightArm', bl_idname 'mhx.snap_ik_right_arm' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxSnapIkLeftLeg', bl_idname 'mhx.snap_ik_left_leg' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxSnapIkRightLeg', bl_idname 'mhx.snap_ik_right_leg' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxToggleFkIkLeftArm', bl_idname 'mhx.toggle_fkik_left_arm' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxToggleFkIkRightArm', bl_idname 'mhx.toggle_fkik_right_arm' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxToggleFkIkLeftLeg', bl_idname 'mhx.toggle_fkik_left_leg' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_MhxToggleFkIkRightLeg', bl_idname 'mhx.toggle_fkik_right_leg' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_EnableAllLayers', bl_idname 'mhx.enable_all_layers' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_DisableAllLayers', bl_idname 'mhx.disable_all_layers' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_ConvertMhxActions', bl_idname 'mhx.convert_mhx_actions' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_UpdateMhx', bl_idname 'mhx.update_mhx' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_RemoveUnusedFcurves', bl_idname 'mhx.remove_unused_fcurves' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_LimbsBendPositive', bl_idname 'mhx.limbs_bend_positive' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_ShiftBoneFCurves', bl_idname 'mhx.shift_animation' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_TransferToFk', bl_idname 'mhx.transfer_to_fk' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_TransferToIk', bl_idname 'mhx.transfer_to_ik' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_ClearAnimation', bl_idname 'mhx.clear_animation' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_FloorFkFoot', bl_idname 'mhx.floor_fk_feet' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MHX_OT_FloorIkFoot', bl_idname 'mhx.floor_ik_feet' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'MHX_PT_Main', bl_idname 'MHX_PT_Main' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'MHX_PT_Layers', bl_idname 'MHX_PT_Layers' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'MHX_PT_Properties', bl_idname 'MHX_PT_Properties' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'MHX_PT_Animation', bl_idname 'MHX_PT_Animation' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ErrorOperator', bl_idname 'mhx.error' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'MessageOperator', bl_idname 'mhx.message' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'ARP_PT_RigProps', bl_idname 'ARP_PT_RigProps' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'ARP_PT_RigProps_LayerSets', bl_idname 'ARP_PT_RigProps_LayerSets' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'ARP_PT_BoneCustomProps', bl_idname 'ARP_PT_BoneCustomProps' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'ARP_PT_RigProps_Settings', bl_idname 'ARP_PT_RigProps_Settings' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'ARP_PT_RigProps_SetPickerCam', bl_idname 'ARP_PT_RigProps_SetPickerCam' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'ARP_PT_RigProps_Utils', bl_idname 'ARP_PT_RigProps_Utils' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_snap_head', bl_idname 'arp.snap_head' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_set_picker_camera_func', bl_idname 'id.set_picker_camera_func' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_toggle_multi', bl_idname 'id.toggle_multi' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_arp_snap_pole', bl_idname 'pose.arp_snap_pole' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_arm_bake_fk_to_ik', bl_idname 'pose.arp_bake_arm_fk_to_ik' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_arm_fk_to_ik', bl_idname 'pose.arp_arm_fk_to_ik_' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_arm_bake_ik_to_fk', bl_idname 'pose.arp_bake_arm_ik_to_fk' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_arm_ik_to_fk', bl_idname 'pose.arp_arm_ik_to_fk_' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_switch_snap', bl_idname 'pose.arp_switch_snap' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_leg_fk_to_ik', bl_idname 'pose.arp_leg_fk_to_ik_' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_leg_bake_fk_to_ik', bl_idname 'pose.arp_bake_leg_fk_to_ik' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_leg_ik_to_fk', bl_idname 'pose.arp_leg_ik_to_fk_' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_leg_bake_ik_to_fk', bl_idname 'pose.arp_bake_leg_ik_to_fk' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_snap_pin', bl_idname 'pose.arp_snap_pin' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_reset_script', bl_idname 'arp.reset_pose' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_free_parent_ik_fingers', bl_idname 'arp.free_lock_ik_fingers' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_switch_all_fingers', bl_idname 'arp.switch_all_fingers' has been registered before, unregistering previous
+register_class(...):
+Info: Registering uilist class: 'ARP_UL_layers_sets_list', bl_idname 'ARP_UL_layers_sets_list' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_sets_add', bl_idname 'arp.layers_sets_add' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_sets_remove', bl_idname 'arp.layers_sets_remove' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_sets_move', bl_idname 'arp.layers_sets_move' has been registered before, unregistering previous
+register_class(...):
+Info: Registering menu class: 'ARP_MT_layers_sets_menu', bl_idname 'ARP_MT_layers_sets_menu' has been registered before, unregistering previous
+register_class(...):
+Info: Registering menu class: 'ARP_MT_layers_sets_menu_import', bl_idname 'ARP_MT_layers_sets_menu_import' has been registered before, unregistering previous
+register_class(...):
+Info: Registering menu class: 'ARP_MT_layers_sets_menu_export', bl_idname 'ARP_MT_layers_sets_menu_export' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_set_import', bl_idname 'arp.layers_set_import' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_set_import_preset', bl_idname 'arp.layers_set_import_preset' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_set_export', bl_idname 'arp.layers_set_export' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_set_export_preset', bl_idname 'arp.layers_set_export_preset' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_sets_all_toggle', bl_idname 'arp.layers_sets_all_toggle' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_add_defaults', bl_idname 'arp.layers_add_defaults' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_PT_layers_sets_edit', bl_idname 'arp.layers_sets_edit' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_sets_add_object', bl_idname 'arp.layers_sets_add_object' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_sets_add_collection', bl_idname 'arp.layers_sets_add_collection' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_sets_remove_collection', bl_idname 'arp.delete_bone_collec' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_sets_clear_objects', bl_idname 'arp.layers_sets_clear_objects' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_sets_add_bones', bl_idname 'arp.layers_sets_add_bones' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_layers_sets_remove_bones', bl_idname 'arp.layers_sets_remove_bones' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_rotation_mode_convert', bl_idname 'arp.convert_rot_mode' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_property_pin', bl_idname 'arp.property_pin' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_childof_switcher', bl_idname 'arp.childof_switcher' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'ARP_OT_childof_keyer', bl_idname 'arp.childof_keyer' has been registered before, unregistering previous
+register_class(...):
+Warning: 'forests2523wd_infopanel' does not contain '_PT_' with prefix and suffix
+register_class(...):
+Warning: 'forests2523wd_VIEW3D_PT_asset_library' does not have upper case alphanumeric prefix
+register_class(...):
+Warning: 'forests2523wd_VIEW3D_PT_vertex_groups' does not have upper case alphanumeric prefix
+register_class(...):
+Warning: 'forests2523wd_VIEW3D_PT_effects' does not have upper case alphanumeric prefix
+module changed on disk: '/Applications/Blender.app/Contents/Resources/5.2/scripts/addons_core/bl_pkg/__init__.py' reloading...
+Created history step 1f26a76f-bacf-47a3-86ff-511af3022ca4
+ℹ️  blendkit: Created new search history step [15:53:03.761, search.py:2741]
+ℹ️  blendkit: No temporarily enabled addons to clean up [15:53:03.761, download.py:431]
+Image preview updated by Load Handler
+Exception in module unregister(): '~/Library/Application Support/Blender/5.2/extensions/user_default/import_daz/__init__.py'
+ℹ️  blendkit: Unregistering Blendkit add-on [15:53:03.768, __init__.py:3029]
+ℹ️  blendkit: No temporarily enabled addons to clean up [15:53:03.768, download.py:431]
+Unregistered Fluid Painter Class FixImportType
+Unregistered Fluid Painter Class FluidPainterSettingsPanel
+Unregistered Fluid Painter Class FluidPainterPreferences
+Unregistered Fluid Painter Class FluidPainterProperties
+Unregistered Fluid Painter Class AppendOperator
+Unregistered Fluid Painter Class FluidPainterAppendPanel
+Unregistered Fluid Painter Class StartDrawingOperator
+Unregistered Fluid Painter Class StopDrawingOperator
+Unregistered Fluid Painter Class MergedFluidDrawingOperator
+Unregistered Fluid Painter Class MergedFluidSelectOperator
+Unregistered Fluid Painter Class ToggleFluidVisibilityOperator
+Unregistered Fluid Painter Class ToggleResolutionRenderOperator
+Unregistered Fluid Painter Class FluidPainterEditingPanelMain
+Unregistered Fluid Painter Class FluidPainterEditingPanelProperties
+Unregistered Fluid Painter Class FluidPainterEditingPanelMaterial
+Unregistered Fluid Painter Class FluidPainterEditingPanelDrop
+Unregistered Fluid Painter Class FluidPainterEditingPanelLayerA
+Unregistered Fluid Painter Class FluidPainterEditingPanelLayerB
+Unregistered Fluid Painter Class FluidPainterEditingPanelString
+Unregistered Fluid Painter Class SwitchRestPose
+Unregistered Fluid Painter Class VexterGroupsTransfer
+Unregistered Fluid Painter Class BindToMesh
+Unregistered Fluid Painter Class UnstickFluid
+Unregistered Fluid Painter Class MergeFluids
+Unregistered Fluid Painter Class UnmergeFluids
+Unregistered Fluid Painter Class ConvertToFluidOperator
+Unregistered Fluid Painter Class ToggleDropAnimateOperator
+Unregistered Fluid Painter Class SetMaxTension
+Unregistered Fluid Painter Class ConvertToMeshOperator
+Unregistered Fluid Painter Class SetOriginOperator
+Unregistered Fluid Painter Class SetDrawingObjectsOperator
+Unregistered Fluid Painter Class SetFrameDriverOperator
+Unregistered Fluid Painter Class SetSingleStreamOperator
+Unregistered Fluid Painter Class FluidPainterToolsPanelMain
+Unregistered Fluid Painter Class FluidPainterToolsPanelSetOrigin
+Unregistered Fluid Painter Class FluidPainterToolsPanelConvertToMesh
+Unregistered Fluid Painter Class FluidPainterToolsPanelConvertToFluid
+Unregistered Fluid Painter Class FluidPainterToolsPanelStickToMesh
+Unregistered Fluid Painter Class FluidPainterToolsPanelMergeFluids
+Unregistered Fluid Painter Class FluidPainterUpdatePanel
+Unregistered Fluid Painter Class UpdateCurveOperator
+Preview removed
+Fluid Painter installed, Classes won't be unregistered
+{'Default': ['Default', 'Default+'], 'Bathroom': ['Foam', 'Soap', 'Soap+'], 'Food': ['Biscuit', 'Chocolate Brown', 'Chocolate White', 'Donut', 'Glaze', 'Glaze+', 'Gummy', 'Honey', 'Honey+', 'Ketchup', 'Maple Syrup', 'Maple Syrup+', 'Mayo', 'Milk', 'Milk+', 'Mustard', 'Oil Crude+'], 'Human': ['Blood+'], 'Metal': ['Glitter', 'Metal Gold', 'Metal Silver'], 'Misc': ['Lube', 'Mud+', 'Oil+', 'Wax'], 'Slime': ['Slime', 'Slime Glowing'], 'Water': ['Water Drops', 'Water Drops Anim', 'Water+']}
+Exception in module unregister(): '~/Library/Application Support/Blender/5.2/extensions/user_default/mhx_rts/__init__.py'
+addon_utils.disable: bl_ext.lab_blender_org.mcp not enabled
+15:53:03 | INFO: Data are loaded, start creating Blender stuff
+15:53:03 | INFO: Blender create Mesh node SM_GuaranaAntarctica_GuaranaAntarctica_MT_0
+15:53:03 | INFO: glTF import finished in 0.01s
+Info: Removed 1106 vertices
+15:53:03 | INFO: Data are loaded, start creating Blender stuff
+15:53:03 | INFO: Blender create Mesh node Object_0
+15:53:03 | INFO: glTF import finished in 0.01s
+Info: Removed 5432 vertices
+15:53:03 | INFO: Data are loaded, start creating Blender stuff
+15:53:03 | INFO: Blender create Mesh node t3_wheel01_2_Mat.2_0
+15:53:03 | INFO: Blender create Mesh node t3_wheel01_1_Mat.1_0
+15:53:03 | INFO: Blender create Mesh node t3_wheel01_Mat_0
+15:53:03 | INFO: glTF import finished in 0.02s
+Info: Removed 3825 vertices
+15:53:03 | INFO: Data are loaded, start creating Blender stuff
+15:53:03 | INFO: Blender create Mesh node cybertruck-tesla-elon-musk-steel-electric-vehicle-car-truck-_de_0
+15:53:03 | INFO: Blender create Mesh node cybertruck-tesla-elon-musk-steel-electric-vehicle-car-truck-_de_1
+15:53:03 | INFO: Blender create Mesh node cybertruck-tesla-elon-musk-steel-electric-vehicle-car-truck-_de_2
+15:53:03 | INFO: Blender create Mesh node cybertruck-tesla-elon-musk-steel-electric-vehicle-car-truck-_de_3
+15:53:03 | INFO: Blender create Mesh node cybertruck-tesla-elon-musk-steel-electric-vehicle-car-truck-_de_4
+15:53:03 | INFO: Blender create Mesh node cybertruck-tesla-elon-musk-steel-electric-vehicle-car-truck-_de_5
+15:53:03 | INFO: Blender create Mesh node Cylinder_0
+15:53:03 | INFO: Blender create Mesh node Cylinder.001_0
+15:53:03 | INFO: Blender create Mesh node Cylinder.002_0
+15:53:03 | INFO: Blender create Mesh node Cylinder.003_0
+15:53:03 | INFO: glTF import finished in 0.01s
+Info: Removed 2463 vertices
+15:53:03 | INFO: Data are loaded, start creating Blender stuff
+15:53:03 | INFO: Blender create Mesh node Cylinder_Bronze_se4pcbbc_0
+15:53:04 | INFO: Blender create Mesh node Cylinder.001_Bronze_se4pcbbc_0
+15:53:04 | INFO: Blender create Mesh node Cylinder.003_Scratched_Painted_Metal_vbiiegp_0
+15:53:04 | INFO: Blender create Mesh node Cylinder.002_Scratched_Painted_Metal_vbiiegp_0
+15:53:04 | INFO: Blender create Mesh node Cylinder.008_Material.001_0
+15:53:04 | INFO: Blender create Mesh node Torus.004_Painted_Gun_shrcaefc_0
+15:53:04 | INFO: glTF import finished in 0.05s
+Info: Removed 2799 vertices
+15:53:04 | INFO: Data are loaded, start creating Blender stuff
+15:53:04 | INFO: Blender create Mesh node body
+15:53:04 | INFO: Blender create Mesh node body
+15:53:04 | INFO: Blender create Mesh node body
+15:53:04 | INFO: Blender create Mesh node body
+15:53:04 | INFO: glTF import finished in 0.05s
+Info: Removed 1404 vertices
+15:53:04 | INFO: Data are loaded, start creating Blender stuff
+15:53:04 | INFO: Blender create Mesh node Tank.001_Tank_0
+15:53:04 | INFO: glTF import finished in 0.01s
+Info: Removed 2930 vertices
+15:53:04 | INFO: Data are loaded, start creating Blender stuff
+15:53:04 | INFO: Blender create Mesh node SCP-096-NEW_V2_SCP096_eyesMAT_0
+15:53:04 | INFO: Blender create Mesh node SCP-096-NEW_V2_SCP096_bodyMAT_0
+15:53:04 | INFO: glTF import finished in 0.06s
+Info: Removed 12880 vertices
+15:53:04 | INFO: Data are loaded, start creating Blender stuff
+15:53:04 | INFO: Blender create Mesh node defaultMaterial
+15:53:04 | INFO: Blender create Mesh node defaultMaterial
+15:53:04 | INFO: Blender create Mesh node defaultMaterial
+15:53:04 | INFO: Blender create Mesh node defaultMaterial
+15:53:04 | INFO: Blender create Mesh node defaultMaterial
+15:53:04 | INFO: Blender create Mesh node defaultMaterial
+15:53:04 | INFO: Blender create Mesh node defaultMaterial
+15:53:04 | INFO: Blender create Mesh node defaultMaterial
+15:53:04 | INFO: Blender create Mesh node defaultMaterial
+15:53:04 | INFO: Blender create Mesh node defaultMaterial
+15:53:04 | INFO: Blender create Mesh node defaultMaterial
+15:53:04 | INFO: Blender create Mesh node defaultMaterial
+15:53:04 | INFO: Blender create Mesh node defaultMaterial
+15:53:04 | INFO: Blender create Mesh node defaultMaterial
+15:53:04 | INFO: Blender create Mesh node defaultMaterial
+15:53:04 | INFO: Blender create Mesh node defaultMaterial
+15:53:04 | INFO: glTF import finished in 0.01s
+Info: Removed 4340 vertices
+15:53:04 | INFO: Data are loaded, start creating Blender stuff
+15:53:04 | INFO: Blender create Mesh node Material3
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material6
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material5
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material6
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: Blender create Mesh node Material4
+15:53:04 | INFO: glTF import finished in 0.13s
+Info: Removed 19477 vertices
+15:53:04 | INFO: Data are loaded, start creating Blender stuff
+15:53:04 | INFO: Blender create Mesh node Porta l��pis__0
+15:53:04 | INFO: Blender create Mesh node L��pis_04 - Default_0
+15:53:04 | INFO: Blender create Mesh node L��pis_Material #79_0
+15:53:04 | INFO: Blender create Mesh node L��pis_05 - Default_0
+15:53:04 | INFO: glTF import finished in 0.01s
+Info: Removed 889 vertices
+15:53:04 | INFO: Data are loaded, start creating Blender stuff
+15:53:04 | INFO: Blender create Mesh node Object_0
+15:53:04 | INFO: glTF import finished in 0.00s
+Info: Removed 549 vertices
+15:53:04 | INFO: Data are loaded, start creating Blender stuff
+15:53:04 | INFO: Blender create Mesh node Object_0
+15:53:04 | INFO: Blender create Mesh node Object_1
+15:53:04 | INFO: glTF import finished in 0.01s
+Info: Removed 3849 vertices
+15:53:04 | INFO: Data are loaded, start creating Blender stuff
+15:53:04 | INFO: Blender create Mesh node Object_0
+15:53:04 | INFO: Blender create Mesh node Object_1
+15:53:04 | INFO: glTF import finished in 0.03s
+Info: Removed 586 vertices
+15:53:04 | INFO: Data are loaded, start creating Blender stuff
+15:53:04 | INFO: Blender create Mesh node Can
+15:53:04 | INFO: Blender create Mesh node Lid
+15:53:04 | INFO: Blender create Mesh node Tab
+15:53:04 | INFO: glTF import finished in 0.01s
+Info: Removed 512 vertices
+15:53:05 | INFO: Data are loaded, start creating Blender stuff
+15:53:05 | INFO: Blender create Mesh node ���������.028_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.050_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.046_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.045_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.026_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.010_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.005_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������_������������������_0
+15:53:05 | INFO: Blender create Mesh node ������������������������.001_������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������������.002_������_0
+15:53:05 | INFO: Blender create Mesh node ������������(������)_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.004_������_0
+15:53:05 | INFO: Blender create Mesh node ������������(������)_������������_0
+15:53:05 | INFO: Blender create Mesh node ������.005_������_0
+15:53:05 | INFO: Blender create Mesh node ������.004_������������_0
+15:53:05 | INFO: Blender create Mesh node ������������������������������.001__0
+15:53:05 | INFO: Blender create Mesh node ���������������������������.001__0
+15:53:05 | INFO: Blender create Mesh node ������������������_������������������������_0
+15:53:05 | INFO: Blender create Mesh node ������������������_������������������������_0
+15:53:05 | INFO: Blender create Mesh node ������������������.001_������������������������_0
+15:53:05 | INFO: Blender create Mesh node SorlarFrame.011_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarGrid.011_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarPanel.011_SolarBlue_0
+15:53:05 | INFO: Blender create Mesh node SorlarFrame.010_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarPanel.010_SolarBlue_0
+15:53:05 | INFO: Blender create Mesh node SorlarGrid.010_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarFrame.009_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarGrid.009_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarPanel.009_SolarBlue_0
+15:53:05 | INFO: Blender create Mesh node SorlarFrame.008_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarPanel.008_SolarBlue_0
+15:53:05 | INFO: Blender create Mesh node SorlarGrid.008_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarFrame.007_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarGrid.007_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarPanel.007_SolarBlue_0
+15:53:05 | INFO: Blender create Mesh node SorlarFrame.006_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarPanel.006_SolarBlue_0
+15:53:05 | INFO: Blender create Mesh node SorlarGrid.006_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarFrame.005_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarGrid.005_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarPanel.005_SolarBlue_0
+15:53:05 | INFO: Blender create Mesh node SorlarFrame.004_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarPanel.004_SolarBlue_0
+15:53:05 | INFO: Blender create Mesh node SorlarGrid.004_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarFrame.003_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarGrid.003_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarPanel.003_SolarBlue_0
+15:53:05 | INFO: Blender create Mesh node SorlarFrame.002_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarPanel.002_SolarBlue_0
+15:53:05 | INFO: Blender create Mesh node SorlarGrid.002_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarFrame.001_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarGrid.001_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarPanel.001_SolarBlue_0
+15:53:05 | INFO: Blender create Mesh node ������������������������_������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������_������������������_0
+15:53:05 | INFO: Blender create Mesh node ���_���������������.001_0
+15:53:05 | INFO: Blender create Mesh node ���������.003__0
+15:53:05 | INFO: Blender create Mesh node ���������.002__0
+15:53:05 | INFO: Blender create Mesh node ���������.001__0
+15:53:05 | INFO: Blender create Mesh node ���������__0
+15:53:05 | INFO: Blender create Mesh node ���������������.005_������������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������������.004_������������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������������.003_������������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������������.002_������������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������������.001_������������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������������_������������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������������������_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������������.006_������_0
+15:53:05 | INFO: Blender create Mesh node 2������������_������������������������_0
+15:53:05 | INFO: Blender create Mesh node ������������������_Wood_0
+15:53:05 | INFO: Blender create Mesh node ���������_Wood_0
+15:53:05 | INFO: Blender create Mesh node ���������__0
+15:53:05 | INFO: Blender create Mesh node ���������������������_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������������������������������_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������������������������������_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������������������������������_������������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.033_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.032_������������_0
+15:53:05 | INFO: Blender create Mesh node ������������������_������������������_0
+15:53:05 | INFO: Blender create Mesh node 2������������������_������������������_0
+15:53:05 | INFO: Blender create Mesh node 2������_������������������_0
+15:53:05 | INFO: Blender create Mesh node 1������_������������������_0
+15:53:05 | INFO: Blender create Mesh node ������������������_���������_0
+15:53:05 | INFO: Blender create Mesh node ������������������_���������_0
+15:53:05 | INFO: Blender create Mesh node ���������������_���������������������_0
+15:53:05 | INFO: Blender create Mesh node ������������__0
+15:53:05 | INFO: Blender create Mesh node ������������������_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������������_������������_0
+15:53:05 | INFO: Blender create Mesh node ������������.001_Wood_0
+15:53:05 | INFO: Blender create Mesh node ������������_Wood_0
+15:53:05 | INFO: Blender create Mesh node ���������.025_���������_0
+15:53:05 | INFO: Blender create Mesh node ������������_������������������_0
+15:53:05 | INFO: Blender create Mesh node ������������������_Wood_0
+15:53:05 | INFO: Blender create Mesh node ���������������������������_Wood_0
+15:53:05 | INFO: Blender create Mesh node ������������/002_������������_0
+15:53:05 | INFO: Blender create Mesh node ������������.001_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������������������_���������������_0
+15:53:05 | INFO: Blender create Mesh node ������������IH���������_������_0
+15:53:05 | INFO: Blender create Mesh node ���������.002_Wood_0
+15:53:05 | INFO: Blender create Mesh node ������������_������������_0
+15:53:05 | INFO: Blender create Mesh node ������������������������������_Wood_0
+15:53:05 | INFO: Blender create Mesh node ���������_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������������������_������������_0
+15:53:05 | INFO: Blender create Mesh node ������������(������)_������_0
+15:53:05 | INFO: Blender create Mesh node ���������.017__0
+15:53:05 | INFO: Blender create Mesh node ���������������������.001_������������������_0
+15:53:05 | INFO: Blender create Mesh node ������4_������_0
+15:53:05 | INFO: Blender create Mesh node ������3_������_0
+15:53:05 | INFO: Blender create Mesh node ������.007_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������������������_���������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.024_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.023_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.019_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.021_daisuke_0
+15:53:05 | INFO: Blender create Mesh node ���������.020_natsumi_0
+15:53:05 | INFO: Blender create Mesh node ���������.052_������_0
+15:53:05 | INFO: Blender create Mesh node ������2_������_0
+15:53:05 | INFO: Blender create Mesh node ������1_������_0
+15:53:05 | INFO: Blender create Mesh node ���������������.001_���������������_0
+15:53:05 | INFO: Blender create Mesh node ������������|���������_L_Lib|Dupli|_CarOlive_0
+15:53:05 | INFO: Blender create Mesh node ������������|���������.015_L_Lib|Dupli|1_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ������������|���������.014_L_Lib|Dupli|2_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ������������|���������.013_L_Lib|Dupli|3_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ������������|���������.012_L_Lib|Dupli|4_CarSilver_0
+15:53:05 | INFO: Blender create Mesh node ������������|���������.011_L_Lib|Dupli|5_CarSilver_0
+15:53:05 | INFO: Blender create Mesh node ������������|���������.010_L_Lib|Dupli|6_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ������������|���������.009_L_Lib|Dupli|7_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ������������|���������.008_L_Lib|Dupli|8_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ������������|���������.007_L_Lib|Dupli|9_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ������������|���������.006_L_Lib|Dupli|10_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ������������|���������.005_L_Lib|Dupli|11_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ������������|���������.004_L_Lib|Dupli|12_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ������������|���������.003_L_Lib|Dupli|13_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ������������|���������.002_L_Lib|Dupli|14_CarSilver_0
+15:53:05 | INFO: Blender create Mesh node ������������|���������.001_L_Lib|Dupli|15_CarSilver_0
+15:53:05 | INFO: Blender create Mesh node ������������|������.001_L_Lib|Dupli|16_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ������������|������.002_L_Lib|Dupli|17_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ������������|������.003_L_Lib|Dupli|18_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ������������|������.004_L_Lib|Dupli|19_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ������������|������_L_Lib|Dupli|20_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ���������.049_������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.048_������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.047_���������_0
+15:53:05 | INFO: Blender create Mesh node ������������������������_���������_0
+15:53:05 | INFO: Blender create Mesh node ���������.044_������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.043_������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.042_������������������_0
+15:53:05 | INFO: Blender create Mesh node ������������������������������__0
+15:53:05 | INFO: Blender create Mesh node ���������������������������__0
+15:53:05 | INFO: Blender create Mesh node ���������.039_������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.038_������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.037_������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.036_������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.035_������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.034_������������������_0
+15:53:05 | INFO: Blender create Mesh node ������������������������������_������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������������������������������_������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.031_������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.030_������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.029_������������������_0
+15:53:05 | INFO: Blender create Mesh node ������������������������_������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.027_������������������_0
+15:53:05 | INFO: Blender create Mesh node ������������������_������_0
+15:53:05 | INFO: Blender create Mesh node ���������.022_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.018_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.016_������������_0
+15:53:05 | INFO: Blender create Mesh node ������������_������_0
+15:53:05 | INFO: Blender create Mesh node ���������.015__0
+15:53:05 | INFO: Blender create Mesh node ���������.014__0
+15:53:05 | INFO: Blender create Mesh node ���������.013_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.012_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.011_������������_0
+15:53:05 | INFO: Blender create Mesh node ������_������������������_0
+15:53:05 | INFO: Blender create Mesh node ������������������_������_0
+15:53:05 | INFO: Blender create Mesh node ���������.009_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.008__0
+15:53:05 | INFO: Blender create Mesh node ���������.007__0
+15:53:05 | INFO: Blender create Mesh node ���������.006_������������_0
+15:53:05 | INFO: Blender create Mesh node ������.002_������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������_������������������_0
+15:53:05 | INFO: Blender create Mesh node ���������������������_������������������_0
+15:53:05 | INFO: Blender create Mesh node ������_Wood_0
+15:53:05 | INFO: Blender create Mesh node ���������.003_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������.001_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������������_���������������_0
+15:53:05 | INFO: Blender create Mesh node ������_������_0
+15:53:05 | INFO: Blender create Mesh node ������_������������_0
+15:53:05 | INFO: Blender create Mesh node ���������__0
+15:53:05 | INFO: Blender create Mesh node ������_������_0
+15:53:05 | INFO: Blender create Mesh node ���������__0
+15:53:05 | INFO: Blender create Mesh node ������������2_Midget2Color_0
+15:53:05 | INFO: Blender create Mesh node ������.002_Midget2Color_0
+15:53:05 | INFO: Blender create Mesh node ���.003_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ���.002_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ���.001_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ������_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ������.001_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node ���������_Wood_0
+15:53:05 | INFO: Blender create Mesh node Cube.001_CarBlack_0
+15:53:05 | INFO: Blender create Mesh node SorlarFrame_SorlarSilver_0
+15:53:05 | INFO: Blender create Mesh node SorlarPanel_SolarBlue_0
+15:53:05 | INFO: Blender create Mesh node SorlarGrid_SorlarSilver_0
+15:53:05 | INFO: glTF import finished in 0.08s
+Info: Removed 22848 vertices
+15:53:05 | INFO: Data are loaded, start creating Blender stuff
+15:53:05 | INFO: Blender create Mesh node Object_0
+15:53:05 | INFO: glTF import finished in 0.01s
+Info: Removed 0 vertices
+15:53:05 | INFO: Data are loaded, start creating Blender stuff
+15:53:05 | INFO: Blender create Mesh node Object_0
+15:53:05 | INFO: Blender create Mesh node Object_1
+15:53:05 | INFO: glTF import finished in 0.03s
+Info: Removed 9213 vertices
+15:53:05 | INFO: Data are loaded, start creating Blender stuff
+15:53:05 | INFO: Blender create Mesh node Hojas_Tallo_0
+15:53:05 | INFO: Blender create Mesh node Tallo_Tallo_0
+15:53:05 | INFO: Blender create Mesh node Choclo_Choclo_0
+15:53:05 | INFO: Blender create Mesh node Choclo_Choclo2_0
+15:53:05 | INFO: glTF import finished in 0.01s
+Info: Removed 2257 vertices
+15:53:05 | INFO: Data are loaded, start creating Blender stuff
+15:53:05 | INFO: Blender create Mesh node Object_0
+15:53:05 | INFO: glTF import finished in 0.00s
+Info: Removed 1367 vertices
+15:53:05 | INFO: Data are loaded, start creating Blender stuff
+15:53:05 | INFO: Blender create Mesh node Object_0
+15:53:05 | INFO: glTF import finished in 0.02s
+Info: Removed 4825 vertices
+15:53:05 | INFO: Data are loaded, start creating Blender stuff
+15:53:05 | INFO: Blender create Mesh node Object_0
+15:53:05 | INFO: Blender create Mesh node Object_1
+15:53:05 | INFO: Blender create Mesh node Object_2
+15:53:05 | INFO: Blender create Mesh node Object_3
+15:53:05 | INFO: Blender create Mesh node Object_4
+15:53:05 | INFO: glTF import finished in 0.11s
+Info: Removed 529 vertices
+15:53:05 | INFO: Data are loaded, start creating Blender stuff
+15:53:05 | INFO: Blender create Mesh node FinAnal_M_JikinFins_0
+15:53:05 | INFO: Blender create Mesh node FinCaudal_M_JikinFins_0
+15:53:05 | INFO: Blender create Mesh node FinDorsal_M_JikinFins_0
+15:53:05 | INFO: Blender create Mesh node FinPectoral_M_JikinFins_0
+15:53:05 | INFO: Blender create Mesh node FinPelvic_M_JikinFins_0
+15:53:05 | INFO: Blender create Mesh node Body_M_JikinBody_0
+15:53:05 | INFO: Blender create Mesh node Eyes_M_Sclara_0
+15:53:05 | INFO: Blender create Mesh node Eyes_M_Iris_0
+15:53:05 | INFO: Blender create Mesh node Eyes_M_Lens_0
+15:53:05 | INFO: Blender create Mesh node Eyes_M_Cornea_0
+15:53:05 | INFO: glTF import finished in 0.08s
+Info: Removed 1786 vertices
+15:53:06 | INFO: Data are loaded, start creating Blender stuff
+15:53:06 | INFO: Blender create Mesh node CMDL_EC81CD52_L_CMDL_EC81CD52.blend_MAT_0_6_0
+15:53:06 | INFO: Blender create Mesh node CMDL_EC81CD52_L_CMDL_EC81CD52.blend_MAT_0_0_0
+15:53:06 | INFO: Blender create Mesh node CMDL_EC81CD52_L_CMDL_EC81CD52.blend_MAT_0_8_0
+15:53:06 | INFO: Blender create Mesh node CMDL_EC81CD52_L_CMDL_EC81CD52.blend_MAT_0_3_0
+15:53:06 | INFO: Blender create Mesh node CMDL_EC81CD52_L_CMDL_EC81CD52.blend_MAT_0_1_0
+15:53:06 | INFO: Blender create Mesh node CMDL_EC81CD52_L_CMDL_EC81CD52.blend_MAT_0_11_0
+15:53:06 | INFO: Blender create Mesh node CMDL_EC81CD52_L_CMDL_EC81CD52.blend_MAT_0_2_0
+15:53:06 | INFO: Blender create Mesh node CMDL_EC81CD52_L_CMDL_EC81CD52.blend_MAT_0_5_0
+15:53:06 | INFO: Blender create Mesh node CMDL_EC81CD52_L_CMDL_EC81CD52.blend_MAT_0_7_0
+15:53:06 | INFO: Blender create Mesh node CMDL_BE226B20_MAT_0_2.001_0
+15:53:06 | INFO: Blender create Mesh node CMDL_BE226B20_MAT_0_5.001_0
+15:53:06 | INFO: Blender create Mesh node CMDL_BE226B20_MAT_0_6.001_0
+15:53:06 | INFO: Blender create Mesh node CMDL_BE226B20_MAT_0_1.001_0
+15:53:06 | INFO: Blender create Mesh node CMDL_BE226B20_MAT_0_0.001_0
+15:53:06 | INFO: Blender create Mesh node CMDL_BE226B20_MAT_0_3.001_0
+15:53:06 | INFO: Blender create Mesh node CMDL_BE226B20_MAT_0_4.001_0
+15:53:10 | INFO: glTF import finished in 4.24s
+Info: Removed 2573 vertices
+15:53:10 | INFO: Data are loaded, start creating Blender stuff
+15:53:10 | INFO: Blender create Mesh node Material2
+15:53:10 | INFO: Blender create Mesh node Material2
+15:53:10 | INFO: Blender create Mesh node Material2
+15:53:10 | INFO: Blender create Mesh node Material2
+15:53:10 | INFO: glTF import finished in 0.01s
+Info: Removed 2054 vertices
+15:53:10 | INFO: Data are loaded, start creating Blender stuff
+15:53:10 | INFO: Blender create Mesh node Object_0
+15:53:10 | INFO: glTF import finished in 0.01s
+Info: Removed 2695 vertices
+15:53:10 | INFO: Data are loaded, start creating Blender stuff
+15:53:10 | INFO: Blender create Mesh node Object_0
+15:53:10 | INFO: Blender create Mesh node Object_1
+15:53:10 | INFO: glTF import finished in 0.01s
+Info: Removed 429 vertices
+15:53:10 | INFO: Data are loaded, start creating Blender stuff
+15:53:10 | INFO: Blender create Mesh node Object_0
+15:53:10 | INFO: Blender create Mesh node Object_1
+15:53:10 | INFO: Blender create Mesh node Object_2
+15:53:10 | INFO: Blender create Mesh node Object_3
+15:53:10 | INFO: Blender create Mesh node Object_4
+15:53:10 | INFO: Blender create Mesh node Object_5
+15:53:10 | INFO: Blender create Mesh node Object_6
+15:53:10 | INFO: Blender create Mesh node Object_7
+15:53:10 | INFO: Blender create Mesh node Object_8
+15:53:10 | INFO: Blender create Mesh node Object_9
+15:53:10 | INFO: Blender create Mesh node Object_10
+15:53:10 | INFO: Blender create Mesh node Object_11
+15:53:10 | INFO: Blender create Mesh node Object_12
+15:53:10 | INFO: Blender create Mesh node Object_13
+15:53:10 | INFO: Blender create Mesh node Object_14
+15:53:10 | INFO: Blender create Mesh node Object_15
+15:53:10 | INFO: Blender create Mesh node Object_16
+15:53:10 | INFO: Blender create Mesh node Object_17
+15:53:10 | INFO: Blender create Mesh node Object_18
+15:53:10 | INFO: Blender create Mesh node Object_19
+15:53:10 | INFO: Blender create Mesh node Object_20
+15:53:10 | INFO: Blender create Mesh node Object_21
+15:53:10 | INFO: Blender create Mesh node Object_22
+15:53:10 | INFO: Blender create Mesh node Object_23
+15:53:10 | INFO: Blender create Mesh node Object_24
+15:53:10 | INFO: Blender create Mesh node Object_25
+15:53:10 | INFO: Blender create Mesh node Object_26
+15:53:10 | INFO: glTF import finished in 0.02s
+Info: Removed 3078 vertices
+15:53:10 | INFO: Data are loaded, start creating Blender stuff
+15:53:10 | INFO: Blender create Mesh node Object_0
+15:53:10 | INFO: Blender create Mesh node Object_1
+15:53:10 | INFO: Blender create Mesh node Object_2
+15:53:10 | INFO: Blender create Mesh node Object_3
+15:53:10 | INFO: Blender create Mesh node Object_4
+15:53:10 | INFO: Blender create Mesh node Object_5
+15:53:10 | INFO: Blender create Mesh node Object_6
+15:53:10 | INFO: Blender create Mesh node Object_7
+15:53:10 | INFO: Blender create Mesh node Object_8
+15:53:10 | INFO: Blender create Mesh node Object_9
+15:53:10 | INFO: Blender create Mesh node Object_10
+15:53:10 | INFO: Blender create Mesh node Object_11
+15:53:10 | INFO: Blender create Mesh node Object_12
+15:53:10 | INFO: Blender create Mesh node Object_13
+15:53:10 | INFO: Blender create Mesh node Object_14
+15:53:10 | INFO: Blender create Mesh node Object_15
+15:53:10 | INFO: Blender create Mesh node Object_16
+15:53:10 | INFO: Blender create Mesh node Object_17
+15:53:10 | INFO: Blender create Mesh node Object_18
+15:53:10 | INFO: Blender create Mesh node Object_19
+15:53:10 | INFO: Blender create Mesh node Object_20
+15:53:10 | INFO: Blender create Mesh node Object_21
+15:53:10 | INFO: Blender create Mesh node Object_22
+15:53:10 | INFO: Blender create Mesh node Object_23
+15:53:10 | INFO: Blender create Mesh node Object_24
+15:53:10 | INFO: Blender create Mesh node Object_25
+15:53:10 | INFO: Blender create Mesh node Object_26
+15:53:10 | INFO: Blender create Mesh node Object_27
+15:53:10 | INFO: Blender create Mesh node Object_28
+15:53:10 | INFO: Blender create Mesh node Object_29
+15:53:10 | INFO: Blender create Mesh node Object_30
+15:53:10 | INFO: Blender create Mesh node Object_31
+15:53:10 | INFO: Blender create Mesh node Object_32
+15:53:10 | INFO: Blender create Mesh node Object_33
+15:53:10 | INFO: Blender create Mesh node Object_34
+15:53:10 | INFO: Blender create Mesh node Object_35
+15:53:10 | INFO: Blender create Mesh node Object_36
+15:53:10 | INFO: Blender create Mesh node Object_37
+15:53:10 | INFO: Blender create Mesh node Object_38
+15:53:10 | INFO: Blender create Mesh node Object_39
+15:53:10 | INFO: Blender create Mesh node Object_40
+15:53:10 | INFO: Blender create Mesh node Object_41
+15:53:10 | INFO: Blender create Mesh node Object_42
+15:53:10 | INFO: Blender create Mesh node Object_43
+15:53:10 | INFO: Blender create Mesh node Object_44
+15:53:10 | INFO: Blender create Mesh node Object_45
+15:53:10 | INFO: Blender create Mesh node Object_46
+15:53:10 | INFO: Blender create Mesh node Object_47
+15:53:10 | INFO: Blender create Mesh node Object_48
+15:53:10 | INFO: Blender create Mesh node Object_49
+15:53:10 | INFO: Blender create Mesh node Object_50
+15:53:10 | INFO: Blender create Mesh node Object_51
+15:53:10 | INFO: Blender create Mesh node Object_52
+15:53:10 | INFO: glTF import finished in 0.04s
+Info: Removed 4711 vertices
+15:53:10 | INFO: Data are loaded, start creating Blender stuff
+15:53:10 | INFO: Blender create Mesh node Object_0
+15:53:10 | INFO: Blender create Mesh node Object_1
+15:53:10 | INFO: Blender create Mesh node Object_2
+15:53:10 | INFO: Blender create Mesh node Object_3
+15:53:10 | INFO: glTF import finished in 0.01s
+Info: Removed 2267 vertices
+15:53:10 | INFO: Data are loaded, start creating Blender stuff
+15:53:10 | INFO: Blender create Mesh node Carrot LP_Material.001_0
+15:53:10 | INFO: glTF import finished in 0.00s
+Info: Removed 91 vertices
+15:53:10 | INFO: Data are loaded, start creating Blender stuff
+15:53:10 | INFO: Blender create Mesh node Object_0
+15:53:11 | INFO: Blender create Mesh node Object_1
+15:53:11 | INFO: Blender create Mesh node Object_2
+15:53:11 | INFO: Blender create Mesh node Object_3
+15:53:11 | INFO: glTF import finished in 0.05s
+Info: Removed 32956 vertices
+15:53:11 | INFO: Data are loaded, start creating Blender stuff
+15:53:11 | INFO: Blender create Mesh node Object_0
+15:53:11 | INFO: glTF import finished in 0.00s
+Info: Removed 714 vertices
+15:53:11 | INFO: Data are loaded, start creating Blender stuff
+15:53:11 | INFO: Blender create Mesh node Cube.002__0
+15:53:11 | INFO: Blender create Mesh node Cylinder.002_Material.002_0
+15:53:11 | INFO: Blender create Mesh node Cube.006__0
+15:53:11 | INFO: Blender create Mesh node Cylinder__0
+15:53:11 | INFO: Blender create Mesh node Spiral_Material.001_0
+15:53:11 | INFO: Blender create Mesh node Cylinder.001__0
+15:53:11 | INFO: Blender create Mesh node Cube.001__0
+15:53:11 | INFO: Blender create Mesh node Cube.003__0
+15:53:11 | INFO: Blender create Mesh node Cube.004__0
+15:53:11 | INFO: Blender create Mesh node Cube.005__0
+15:53:11 | INFO: Blender create Mesh node Cube.010__0
+15:53:11 | INFO: Blender create Mesh node Cube.011__0
+15:53:11 | INFO: Blender create Mesh node Cube.012__0
+15:53:11 | INFO: Blender create Mesh node Cube.013__0
+15:53:11 | INFO: Blender create Mesh node Cube.014__0
+15:53:11 | INFO: Blender create Mesh node Cube.015__0
+15:53:11 | INFO: Blender create Mesh node Cube.016__0
+15:53:11 | INFO: Blender create Mesh node Cube.017__0
+15:53:11 | INFO: Blender create Mesh node Cube.018__0
+15:53:11 | INFO: Blender create Mesh node Cube.019__0
+15:53:11 | INFO: Blender create Mesh node Cube.020__0
+15:53:11 | INFO: Blender create Mesh node Cube.021__0
+15:53:11 | INFO: Blender create Mesh node Cube.022__0
+15:53:11 | INFO: Blender create Mesh node Cube.023__0
+15:53:11 | INFO: Blender create Mesh node Cube.024__0
+15:53:11 | INFO: Blender create Mesh node Cube.025__0
+15:53:11 | INFO: Blender create Mesh node Cube.026__0
+15:53:11 | INFO: Blender create Mesh node Cube.027__0
+15:53:11 | INFO: Blender create Mesh node Cube.028__0
+15:53:11 | INFO: Blender create Mesh node Cube.029__0
+15:53:11 | INFO: Blender create Mesh node Cube.030__0
+15:53:11 | INFO: Blender create Mesh node Cube.033__0
+15:53:11 | INFO: Blender create Mesh node Cube.031__0
+15:53:11 | INFO: Blender create Mesh node Cube.034__0
+15:53:11 | INFO: Blender create Mesh node Cube.035__0
+15:53:11 | INFO: Blender create Mesh node Cube.036__0
+15:53:11 | INFO: Blender create Mesh node Cube.037__0
+15:53:11 | INFO: Blender create Mesh node Cube.038__0
+15:53:11 | INFO: Blender create Mesh node Cube.039__0
+15:53:11 | INFO: Blender create Mesh node Cube.040__0
+15:53:11 | INFO: Blender create Mesh node Cube.041__0
+15:53:11 | INFO: Blender create Mesh node Cube.042__0
+15:53:11 | INFO: Blender create Mesh node Cube.043__0
+15:53:11 | INFO: Blender create Mesh node Cube.044__0
+15:53:11 | INFO: Blender create Mesh node Cube.045__0
+15:53:11 | INFO: Blender create Mesh node Cube.046__0
+15:53:11 | INFO: Blender create Mesh node Cube.032__0
+15:53:11 | INFO: Blender create Mesh node Cube.047__0
+15:53:11 | INFO: Blender create Mesh node Cube.048__0
+15:53:11 | INFO: glTF import finished in 0.04s
+Info: Removed 5648 vertices
+15:53:11 | INFO: Data are loaded, start creating Blender stuff
+15:53:11 | INFO: Blender create Mesh node Object_0
+15:53:11 | INFO: glTF import finished in 0.03s
+Info: Removed 7115 vertices
+15:53:11 | INFO: Data are loaded, start creating Blender stuff
+15:53:11 | INFO: Blender create Mesh node Object_0
+15:53:11 | INFO: Blender create Mesh node Object_1
+15:53:11 | INFO: Blender create Mesh node Object_2
+15:53:11 | INFO: Blender create Mesh node Object_3
+15:53:11 | INFO: Blender create Mesh node Object_4
+15:53:11 | INFO: Blender create Mesh node Object_5
+15:53:11 | INFO: Blender create Mesh node Object_6
+15:53:11 | INFO: Blender create Mesh node Object_7
+15:53:11 | INFO: Blender create Mesh node Object_8
+15:53:11 | INFO: Blender create Mesh node Object_9
+15:53:11 | INFO: Blender create Mesh node Object_10
+15:53:11 | INFO: Blender create Mesh node Object_11
+15:53:11 | INFO: Blender create Mesh node Object_12
+15:53:11 | INFO: Blender create Mesh node Object_13
+15:53:11 | INFO: Blender create Mesh node Object_14
+15:53:11 | INFO: Blender create Mesh node Object_15
+15:53:11 | INFO: Blender create Mesh node Object_16
+15:53:11 | INFO: Blender create Mesh node Object_17
+15:53:11 | INFO: Blender create Mesh node Object_18
+15:53:11 | INFO: Blender create Mesh node Object_19
+15:53:11 | INFO: Blender create Mesh node Object_20
+15:53:11 | INFO: Blender create Mesh node Object_21
+15:53:11 | INFO: Blender create Mesh node Object_22
+15:53:11 | INFO: Blender create Mesh node Object_23
+15:53:11 | INFO: Blender create Mesh node Object_24
+15:53:11 | INFO: Blender create Mesh node Object_25
+15:53:11 | INFO: Blender create Mesh node Object_26
+15:53:11 | INFO: Blender create Mesh node Object_27
+15:53:11 | INFO: Blender create Mesh node Object_28
+15:53:11 | INFO: Blender create Mesh node Object_29
+15:53:11 | INFO: Blender create Mesh node Object_30
+15:53:11 | INFO: Blender create Mesh node Object_31
+15:53:11 | INFO: Blender create Mesh node Object_32
+15:53:11 | INFO: Blender create Mesh node Object_33
+15:53:11 | INFO: Blender create Mesh node Object_34
+15:53:11 | INFO: Blender create Mesh node Object_35
+15:53:11 | INFO: Blender create Mesh node Object_36
+15:53:11 | INFO: Blender create Mesh node Object_37
+15:53:11 | INFO: Blender create Mesh node Object_38
+15:53:11 | INFO: Blender create Mesh node Object_39
+15:53:11 | INFO: Blender create Mesh node Object_40
+15:53:11 | INFO: Blender create Mesh node Object_41
+15:53:11 | INFO: Blender create Mesh node Object_42
+15:53:11 | INFO: Blender create Mesh node Object_43
+15:53:11 | INFO: glTF import finished in 0.05s
+Info: Removed 10179 vertices
+15:53:11 | INFO: Data are loaded, start creating Blender stuff
+15:53:11 | INFO: Blender create Mesh node Object_0
+15:53:11 | INFO: glTF import finished in 0.01s
+Info: Removed 4765 vertices
+15:53:11 | INFO: Data are loaded, start creating Blender stuff
+15:53:11 | INFO: Blender create Mesh node Object_0
+15:53:11 | INFO: Blender create Mesh node Object_1
+15:53:11 | INFO: Blender create Mesh node Object_2
+15:53:11 | INFO: Blender create Mesh node Object_3
+15:53:11 | INFO: Blender create Mesh node Object_4
+15:53:11 | INFO: Blender create Mesh node Object_5
+15:53:11 | INFO: Blender create Mesh node Object_6
+15:53:11 | INFO: glTF import finished in 0.00s
+Info: Removed 1467 vertices
+15:53:11 | INFO: Data are loaded, start creating Blender stuff
+15:53:11 | INFO: Blender create Mesh node Object_0
+15:53:11 | INFO: glTF import finished in 0.07s
+Info: Removed 23801 vertices
+15:53:11 | INFO: Data are loaded, start creating Blender stuff
+15:53:11 | INFO: Blender create Mesh node Object_0
+15:53:11 | INFO: Blender create Mesh node Object_1
+15:53:11 | INFO: Blender create Mesh node Object_2
+15:53:11 | INFO: Blender create Mesh node Object_3
+15:53:11 | INFO: Blender create Mesh node Object_4
+15:53:11 | INFO: Blender create Mesh node Object_5
+15:53:11 | INFO: glTF import finished in 0.02s
+Info: Removed 5553 vertices
+15:53:11 | INFO: Data are loaded, start creating Blender stuff
+15:53:11 | INFO: Blender create Mesh node Object_0
+15:53:11 | INFO: glTF import finished in 0.01s
+Info: Removed 1322 vertices
+15:53:11 | INFO: Data are loaded, start creating Blender stuff
+15:53:11 | INFO: Blender create Mesh node Object_0
+15:53:11 | INFO: glTF import finished in 0.04s
+Info: Removed 10674 vertices
+15:53:11 | INFO: Data are loaded, start creating Blender stuff
+15:53:11 | INFO: Blender create Mesh node SHAZEDA-01_Tote Bag With Clutch_01_SHAZEDA-01_Tote Bag With Clutch_0
+15:53:11 | INFO: glTF import finished in 0.00s
+Info: Removed 817 vertices
+15:53:12 | INFO: Data are loaded, start creating Blender stuff
+15:53:12 | INFO: Blender create Mesh node Object_0
+15:53:12 | INFO: Blender create Mesh node Object_1
+15:53:12 | INFO: Blender create Mesh node Object_2
+15:53:12 | INFO: Blender create Mesh node Object_3
+15:53:12 | INFO: Blender create Mesh node Object_4
+15:53:12 | INFO: Blender create Mesh node Object_5
+15:53:12 | INFO: Blender create Mesh node Object_6
+15:53:12 | INFO: Blender create Mesh node Object_7
+15:53:12 | INFO: Blender create Mesh node Object_8
+15:53:12 | INFO: Blender create Mesh node Object_9
+15:53:12 | INFO: Blender create Mesh node Object_10
+15:53:12 | INFO: Blender create Mesh node Object_11
+15:53:12 | INFO: Blender create Mesh node Object_12
+15:53:12 | INFO: Blender create Mesh node Object_13
+15:53:12 | INFO: Blender create Mesh node Object_14
+15:53:12 | INFO: Blender create Mesh node Object_15
+15:53:12 | INFO: Blender create Mesh node Object_16
+15:53:12 | INFO: Blender create Mesh node Object_17
+15:53:12 | INFO: Blender create Mesh node Object_18
+15:53:12 | INFO: glTF import finished in 0.03s
+Info: Removed 6966 vertices
+15:53:12 | INFO: Data are loaded, start creating Blender stuff
+15:53:12 | INFO: Blender create Mesh node Sphere.007_Body_mat_0
+15:53:12 | INFO: Blender create Mesh node Sphere.007_Metal_Mat_0
+15:53:12 | INFO: Blender create Mesh node Sphere.007_WoodDummy_Mat_0
+15:53:12 | INFO: Blender create Mesh node Sphere.007_Head_mat_0
+15:53:12 | INFO: glTF import finished in 0.01s
+Info: Removed 5633 vertices
+15:53:12 | INFO: Data are loaded, start creating Blender stuff
+15:53:12 | INFO: Blender create Mesh node Material2
+15:53:12 | INFO: Blender create Mesh node Material2
+15:53:12 | INFO: Blender create Mesh node Material3
+15:53:12 | INFO: glTF import finished in 0.00s
+Info: Removed 1644 vertices
+15:53:12 | INFO: Data are loaded, start creating Blender stuff
+15:53:12 | INFO: Blender create Mesh node Object_0
+15:53:12 | INFO: glTF import finished in 0.00s
+Info: Removed 1349 vertices
+15:53:12 | INFO: Data are loaded, start creating Blender stuff
+15:53:12 | INFO: Blender create Mesh node Object_0
+15:53:12 | INFO: Blender create Mesh node Object_1
+15:53:12 | INFO: glTF import finished in 0.02s
+Info: Removed 584 vertices
+15:53:12 | INFO: Data are loaded, start creating Blender stuff
+15:53:12 | INFO: Blender create Mesh node Object_0
+15:53:12 | INFO: glTF import finished in 0.02s
+Info: Removed 0 vertices
+15:53:12 | INFO: Data are loaded, start creating Blender stuff
+15:53:12 | INFO: Blender create Mesh node Boat_low_Outside_0
+15:53:12 | INFO: Blender create Mesh node Boat_low_Inside_0
+15:53:12 | INFO: Blender create Mesh node Boat_low_Middle_0
+15:53:12 | INFO: glTF import finished in 0.06s
+Info: Removed 1462 vertices
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:31:22)
+
+Blender quit
+Exception ignored in: <function ImagePreviewCollection.__del__ at 0x14a3f39c0>
+Traceback (most recent call last):
+  File "/Applications/Blender.app/Contents/Resources/5.2/scripts/modules/bpy/utils/previews.py", line 63, in __del__
+    raise ResourceWarning(
+ResourceWarning: <ImagePreviewCollection id=0x14a570e60[40], <super: <class 'ImagePreviewCollection'>, <ImagePreviewCollection object>>>: left open, remove with 'bpy.utils.previews.remove()'
+Exception ignored in: <function ImagePreviewCollection.__del__ at 0x14a3f39c0>
+Traceback (most recent call last):
+  File "/Applications/Blender.app/Contents/Resources/5.2/scripts/modules/bpy/utils/previews.py", line 63, in __del__
+    raise ResourceWarning(
+ResourceWarning: <ImagePreviewCollection id=0x14a570f50[14], <super: <class 'ImagePreviewCollection'>, <ImagePreviewCollection object>>>: left open, remove with 'bpy.utils.previews.remove()'
+Exception ignored in: <function ImagePreviewCollection.__del__ at 0x14a3f39c0>
+Traceback (most recent call last):
+  File "/Applications/Blender.app/Contents/Resources/5.2/scripts/modules/bpy/utils/previews.py", line 63, in __del__
+    raise ResourceWarning(
+ResourceWarning: <ImagePreviewCollection id=0x14a570f00[39], <super: <class 'ImagePreviewCollection'>, <ImagePreviewCollection object>>>: left open, remove with 'bpy.utils.previews.remove()'
+Exception ignored in: <function ImagePreviewCollection.__del__ at 0x14a3f39c0>
+Traceback (most recent call last):
+  File "/Applications/Blender.app/Contents/Resources/5.2/scripts/modules/bpy/utils/previews.py", line 63, in __del__
+    raise ResourceWarning(
+ResourceWarning: <ImagePreviewCollection id=0x14a570eb0[3], <super: <class 'ImagePreviewCollection'>, <ImagePreviewCollection object>>>: left open, remove with 'bpy.utils.previews.remove()'
+Traceback (most recent call last):
+  File "/Applications/Blender.app/Contents/Resources/5.2/scripts/modules/addon_utils.py", line 594, in disable
+    mod.unregister()
+    ~~~~~~~~~~~~~~^^
+  File "~/Library/Application Support/Blender/5.2/extensions/user_default/import_daz/__init__.py", line 437, in unregister
+    exec("%s.unregister()" % modname)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 1, in <module>
+  File "~/Library/Application Support/Blender/5.2/extensions/user_default/import_daz/main.py", line 1383, in unregister
+    bpy.utils.unregister_class(cls)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+RuntimeError: unregister_class(...):, missing bl_rna attribute from '_RNAMeta' instance (may not be registered)
+Traceback (most recent call last):
+  File "/Applications/Blender.app/Contents/Resources/5.2/scripts/modules/addon_utils.py", line 594, in disable
+    mod.unregister()
+    ~~~~~~~~~~~~~~^^
+  File "~/Library/Application Support/Blender/5.2/extensions/user_default/mhx_rts/__init__.py", line 61, in unregister
+    panel.unregister()
+    ~~~~~~~~~~~~~~~~^^
+  File "~/Library/Application Support/Blender/5.2/extensions/user_default/mhx_rts/panel.py", line 411, in unregister
+    bpy.utils.unregister_class(cls)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+RuntimeError: unregister_class(...):, missing bl_rna attribute from '_RNAMeta' instance (may not be registered)
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[1]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39619, in cleanup_line_fx
+    bpy.types.SpaceView3D.draw_handler_remove(handles_lines[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig.py", line 39623, in cleanup_line_fx
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'
+Error in bpy.app.handlers.load_pre[2]:
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5741, in cleanup
+    bpy.types.SpaceView3D.draw_handler_remove(handles[0], 'WINDOW')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: callback_remove(handler): null handler given, invalid or already removed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Library/Application Support/Blender/5.2/scripts/addons/auto_rig_pro-master/src/auto_rig_smart.py", line 5745, in cleanup
+    if bpy.context.scene.arp_debug_mode:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scene' object has no attribute 'arp_debug_mode'

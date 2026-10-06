@@ -1,0 +1,105 @@
+                               filtro      n
+          Objaverse 1.0 (anotaciones) 798759
+               Objaverse++ (anotados) 789195
+                      en ambas tablas 789195
+                  calidad: score >= 2 636827
+                         sin is_scene 401420
+                  sin is_multi_object 384330
+                   sin is_transparent 383397
+            licencia en ['by', 'cc0'] 345421
+prefiltro caras_meta en [1000, 60000] 178219
+{
+  "n_lote": 50,
+  "descargados": 50,
+  "segundos_descarga": 0.28737120801815763,
+  "errores_lectura": 0,
+  "glb_con_primitivas_no_triangulo": 3,
+  "tri_importados_frac": 1.0,
+  "una_componente": 8,
+  "cerradas_manifold": 9,
+  "una_componente_y_cerrada": 4,
+  "prop_quads_proxy_cuantiles": {
+    "0.0": 0.1052,
+    "0.25": 0.4561,
+    "0.5": 0.6488,
+    "0.75": 0.8314,
+    "1.0": 1.0
+  },
+  "prop_quads_proxy_mayor_0.8": 18,
+  "pasan_todo_con_proxy": 2,
+  "componentes_cuantiles": {
+    "0.0": 1.0,
+    "0.25": 3.0,
+    "0.5": 13.0,
+    "0.75": 33.75,
+    "1.0": 1226.0
+  },
+  "caras_crudas_cuantiles": {
+    "0.0": 1092.0,
+    "0.25": 4540.0,
+    "0.5": 10421.0,
+    "0.75": 24399.5,
+    "1.0": 55019.0
+  },
+  "licencias": {
+    "by": 50
+  },
+  "estilo": {
+    "realistic": 36,
+    "scanned": 7,
+    "anime": 4,
+    "other": 3
+  },
+  "is_figure": 6
+}
+                             uid  caras_crudas  geometrias  componentes  aristas_borde  aristas_no_manifold  prop_quads_proxy     style
+ecbebab7693a4c0e911f270b2c860ae5          2340           1            6              0                    0          0.830986 realistic
+dd500cfa7b0e4e67bb2c5be466b8047b          7020           1            2              0                 3510          0.950000 realistic
+5a50a79c821b4ae195c4d1bfd4be5a94         14475           3           33            183                    0          0.710386 realistic
+877608e0b94443fa8779fef2f62bead9          2851          10            5             57                   16          0.768610 realistic
+a8a355812d9749bbbbdd01d686ad79f3         51456           6            6            256                    0          0.852935 realistic
+f38abcf8e3724535bf06a64f7d001bcc         38659           4          146            715                    1          0.844986     anime
+23419133971b4940a7cd42f1d06925c2          2636           1            7              0                    0          0.546041 realistic
+4a74ece328744690bb0fad5d32ae6e42         20940           2           57             94                    2          0.583125 realistic
+b70aa08a483843179f30b23aa6f451c6          5762          16           17             32                   32          0.455418 realistic
+8fc0dd3a3bb34607b8f0340edce043e6         11632         370           99              0                 7464          0.635227 realistic
+f5af3e12367244b996c48308c9112440         13064           4           11            570                    0          0.868688     other
+c9b434b6574b4aa4bc1716465197b9c0          1263           1            3             79                   66          0.542607     anime
+248b9d5746dc4f17ba9a57eaf72352d0          5904           2           34            240                    9          0.850784 realistic
+459f5e2469cb4bda9d28d324fd36f0e3         37419           2            2            519                    0          0.426953 realistic
+8ccfd3bd1afa45a3af6f0738743e972b          4932           3            2            106                    0          0.881725 realistic
+7da1aac99e02483d8fe97d0824c6d5a6         20758         202         1226           7860                  207          0.830230 realistic
+efb6685b3a4441368b14642b7c948ba2         18396           1            3              0                    0          0.740397 realistic
+dd58fd16e2084cb0861695b4c25264b4         27360           2           17             48                    0          0.988228 realistic
+94b1a33c64fa40998273fc2bbcb06569         10296           4           18              4                    0          0.197906 realistic
+b49373a22fa4444b81662626a705a063          2996           1           15            194                    0          0.564491     anime
+61c5678fbd3f406da92c1d0e82247dbf         21657           1            1             83                    0          0.458089   scanned
+3da012e9cdbf4cafa4259d54f2344832         39448           5            5             12                    0          0.893807   scanned
+d0be1a7dd54143fab579d63e4f7cd4db         16400          10           11              0                   64          0.826687 realistic
+d2f6bd0b036f462aaa2206b02d4031b7          7084          16           29            194                   24          0.447105   scanned
+300dc2598fe1457dbbac3e6677705e98          1344           4           44              0                  666          0.435897 realistic
+052e1ff17663402ba70d3c8f66f97546          4732           1           17            192                    0          0.886762 realistic
+09d83f8158014b2198d62b670d5cf55b          9584           2            3              8                    0          0.807279     other
+2de7bacccdc8432eb555d7c093ad86a5         10546          27          296            695                   20          0.551207   scanned
+f7b6c52f9ac5455993a7c4ddc76711b4         41035          53           19            344                   75          0.603716 realistic
+88cbd31fd0ec4fb7a27c45eeaa2af596          4234           4            1              0                    1          0.403049 realistic
+4cfcef5d26834657a0e1204d2ff32523          1920           1            1              0                    0          0.833811 realistic
+5a0c9e77a109446599b472d0d209fac2         22778           4            5           2922                    0          0.463652 realistic
+c38d1fcffedc4aaf873cacd8518f270b          2016           1           11             72                    0          0.723077 realistic
+3bcab2b4d4074060916aa9f97e8e5bd0         34902          49           50             88                  430          0.105193 realistic
+ca98dee765b34907b1c167e2b1ca03ac         27624           1           30            508                    0          0.336206   scanned
+3b589877f47e444383bad0db243946d9         35020          44          241           2836                    0          0.402990     other
+2077f9a543994928ada2dac1a823a08e          9707           1           97           1373                    2          0.662442 realistic
+73a4bafe17884029add069e7e1788e79          1148           7           68            161                   71          1.000000 realistic
+1ed56ff667694e8fae2963e210962b76         55019           1          106           2111                    0          0.315282   scanned
+4a8a9bceb784414f94c20a9b375fa158         18849           6            4              2                  250          0.458875 realistic
+bfda6b3f951f4c938bb1124d9862b6ea          7784           1            1             60                    0          0.725942 realistic
+36443c0fd59a4b98b3312401c6b9d50c         50000           1            1              0                    0          0.392990 realistic
+05bc01fa6b3f47f78920ec5d80439617          4476           1           21              0                    0          0.849587 realistic
+e396d633e5334953bcf12fbd70650097         24940          19           18            340                  642          0.800632 realistic
+f587d97259f44d98aab667b99e8be37d          9207           4           75            259                    0          0.503184     anime
+043ed42b0dbd4e50930b055574327500          1092           3            1              0                    0          0.425587 realistic
+f2b3da272b3048cea74ba8a5995e8711          2597           1           24            316                   15          0.576806 realistic
+e486375f2e3a4cf09eedf4c169d575f7         21568           2            3              0                    0          0.748379 realistic
+65457918591c43b39245908a54823729         25429           1            1            193                    0          0.375954   scanned
+dca2758ef53e424c976a6854e06b2ebd          9064           3            1              0                    0          0.831481 realistic

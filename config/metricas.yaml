@@ -1,0 +1,4 @@
+# Parámetros de medición congelados tras la Fase 0 (ver documentacion/enmiendas.md, E-001).
+version_metricas: "1.0"
+n_muestras_e95: 100000     # por dirección
+semilla_medicion: 0

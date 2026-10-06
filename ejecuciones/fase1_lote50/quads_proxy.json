@@ -1,0 +1,352 @@
+{
+ "ecbebab7693a4c0e911f270b2c860ae5": {
+  "objetos_malla": 1,
+  "caras_importadas": 2340,
+  "tri_importados": 2340,
+  "caras_tras_tris2quads": 1278,
+  "quads_tras_tris2quads": 1062
+ },
+ "dd500cfa7b0e4e67bb2c5be466b8047b": {
+  "objetos_malla": 1,
+  "caras_importadas": 4680,
+  "tri_importados": 4680,
+  "caras_tras_tris2quads": 2400,
+  "quads_tras_tris2quads": 2280
+ },
+ "5a50a79c821b4ae195c4d1bfd4be5a94": {
+  "objetos_malla": 3,
+  "caras_importadas": 14475,
+  "tri_importados": 14475,
+  "caras_tras_tris2quads": 8463,
+  "quads_tras_tris2quads": 6012
+ },
+ "877608e0b94443fa8779fef2f62bead9": {
+  "objetos_malla": 10,
+  "caras_importadas": 2851,
+  "tri_importados": 2851,
+  "caras_tras_tris2quads": 1612,
+  "quads_tras_tris2quads": 1239
+ },
+ "a8a355812d9749bbbbdd01d686ad79f3": {
+  "objetos_malla": 6,
+  "caras_importadas": 51456,
+  "tri_importados": 51456,
+  "caras_tras_tris2quads": 27770,
+  "quads_tras_tris2quads": 23686
+ },
+ "f38abcf8e3724535bf06a64f7d001bcc": {
+  "objetos_malla": 5,
+  "caras_importadas": 38659,
+  "tri_importados": 38659,
+  "caras_tras_tris2quads": 20953,
+  "quads_tras_tris2quads": 17705
+ },
+ "23419133971b4940a7cd42f1d06925c2": {
+  "objetos_malla": 1,
+  "caras_importadas": 2636,
+  "tri_importados": 2636,
+  "caras_tras_tris2quads": 1705,
+  "quads_tras_tris2quads": 931
+ },
+ "4a74ece328744690bb0fad5d32ae6e42": {
+  "objetos_malla": 3,
+  "caras_importadas": 20940,
+  "tri_importados": 20940,
+  "caras_tras_tris2quads": 13227,
+  "quads_tras_tris2quads": 7713
+ },
+ "b70aa08a483843179f30b23aa6f451c6": {
+  "objetos_malla": 16,
+  "caras_importadas": 5762,
+  "tri_importados": 5762,
+  "caras_tras_tris2quads": 3959,
+  "quads_tras_tris2quads": 1803
+ },
+ "8fc0dd3a3bb34607b8f0340edce043e6": {
+  "objetos_malla": 370,
+  "caras_importadas": 11632,
+  "tri_importados": 11632,
+  "caras_tras_tris2quads": 3520,
+  "quads_tras_tris2quads": 2236
+ },
+ "f5af3e12367244b996c48308c9112440": {
+  "objetos_malla": 4,
+  "caras_importadas": 13064,
+  "tri_importados": 13064,
+  "caras_tras_tris2quads": 6991,
+  "quads_tras_tris2quads": 6073
+ },
+ "c9b434b6574b4aa4bc1716465197b9c0": {
+  "objetos_malla": 1,
+  "caras_importadas": 1261,
+  "tri_importados": 1261,
+  "caras_tras_tris2quads": 798,
+  "quads_tras_tris2quads": 433
+ },
+ "248b9d5746dc4f17ba9a57eaf72352d0": {
+  "objetos_malla": 2,
+  "caras_importadas": 5904,
+  "tri_importados": 5904,
+  "caras_tras_tris2quads": 3190,
+  "quads_tras_tris2quads": 2714
+ },
+ "459f5e2469cb4bda9d28d324fd36f0e3": {
+  "objetos_malla": 2,
+  "caras_importadas": 37419,
+  "tri_importados": 37419,
+  "caras_tras_tris2quads": 26223,
+  "quads_tras_tris2quads": 11196
+ },
+ "8ccfd3bd1afa45a3af6f0738743e972b": {
+  "objetos_malla": 3,
+  "caras_importadas": 4932,
+  "tri_importados": 4932,
+  "caras_tras_tris2quads": 2621,
+  "quads_tras_tris2quads": 2311
+ },
+ "7da1aac99e02483d8fe97d0824c6d5a6": {
+  "objetos_malla": 202,
+  "caras_importadas": 20750,
+  "tri_importados": 20750,
+  "caras_tras_tris2quads": 11333,
+  "quads_tras_tris2quads": 9409
+ },
+ "efb6685b3a4441368b14642b7c948ba2": {
+  "objetos_malla": 1,
+  "caras_importadas": 18396,
+  "tri_importados": 18396,
+  "caras_tras_tris2quads": 10570,
+  "quads_tras_tris2quads": 7826
+ },
+ "dd58fd16e2084cb0861695b4c25264b4": {
+  "objetos_malla": 2,
+  "caras_importadas": 27360,
+  "tri_importados": 27360,
+  "caras_tras_tris2quads": 13761,
+  "quads_tras_tris2quads": 13599
+ },
+ "94b1a33c64fa40998273fc2bbcb06569": {
+  "objetos_malla": 4,
+  "caras_importadas": 10296,
+  "tri_importados": 10296,
+  "caras_tras_tris2quads": 8595,
+  "quads_tras_tris2quads": 1701
+ },
+ "b49373a22fa4444b81662626a705a063": {
+  "objetos_malla": 1,
+  "caras_importadas": 2996,
+  "tri_importados": 2996,
+  "caras_tras_tris2quads": 1915,
+  "quads_tras_tris2quads": 1081
+ },
+ "61c5678fbd3f406da92c1d0e82247dbf": {
+  "objetos_malla": 1,
+  "caras_importadas": 21657,
+  "tri_importados": 21657,
+  "caras_tras_tris2quads": 14853,
+  "quads_tras_tris2quads": 6804
+ },
+ "3da012e9cdbf4cafa4259d54f2344832": {
+  "objetos_malla": 5,
+  "caras_importadas": 39448,
+  "tri_importados": 39448,
+  "caras_tras_tris2quads": 20830,
+  "quads_tras_tris2quads": 18618
+ },
+ "d0be1a7dd54143fab579d63e4f7cd4db": {
+  "objetos_malla": 11,
+  "caras_importadas": 16400,
+  "tri_importados": 16400,
+  "caras_tras_tris2quads": 8978,
+  "quads_tras_tris2quads": 7422
+ },
+ "d2f6bd0b036f462aaa2206b02d4031b7": {
+  "objetos_malla": 17,
+  "caras_importadas": 7084,
+  "tri_importados": 7084,
+  "caras_tras_tris2quads": 4887,
+  "quads_tras_tris2quads": 2185
+ },
+ "300dc2598fe1457dbbac3e6677705e98": {
+  "objetos_malla": 4,
+  "caras_importadas": 1344,
+  "tri_importados": 1344,
+  "caras_tras_tris2quads": 468,
+  "quads_tras_tris2quads": 204
+ },
+ "052e1ff17663402ba70d3c8f66f97546": {
+  "objetos_malla": 1,
+  "caras_importadas": 4732,
+  "tri_importados": 4732,
+  "caras_tras_tris2quads": 2508,
+  "quads_tras_tris2quads": 2224
+ },
+ "09d83f8158014b2198d62b670d5cf55b": {
+  "objetos_malla": 2,
+  "caras_importadas": 9584,
+  "tri_importados": 9584,
+  "caras_tras_tris2quads": 5303,
+  "quads_tras_tris2quads": 4281
+ },
+ "2de7bacccdc8432eb555d7c093ad86a5": {
+  "objetos_malla": 27,
+  "caras_importadas": 10542,
+  "tri_importados": 10542,
+  "caras_tras_tris2quads": 6796,
+  "quads_tras_tris2quads": 3746
+ },
+ "f7b6c52f9ac5455993a7c4ddc76711b4": {
+  "objetos_malla": 53,
+  "caras_importadas": 41005,
+  "tri_importados": 41005,
+  "caras_tras_tris2quads": 25565,
+  "quads_tras_tris2quads": 15434
+ },
+ "88cbd31fd0ec4fb7a27c45eeaa2af596": {
+  "objetos_malla": 4,
+  "caras_importadas": 4234,
+  "tri_importados": 4234,
+  "caras_tras_tris2quads": 3017,
+  "quads_tras_tris2quads": 1216
+ },
+ "4cfcef5d26834657a0e1204d2ff32523": {
+  "objetos_malla": 1,
+  "caras_importadas": 1920,
+  "tri_importados": 1920,
+  "caras_tras_tris2quads": 1047,
+  "quads_tras_tris2quads": 873
+ },
+ "5a0c9e77a109446599b472d0d209fac2": {
+  "objetos_malla": 4,
+  "caras_importadas": 22778,
+  "tri_importados": 22778,
+  "caras_tras_tris2quads": 15544,
+  "quads_tras_tris2quads": 7207
+ },
+ "c38d1fcffedc4aaf873cacd8518f270b": {
+  "objetos_malla": 1,
+  "caras_importadas": 2016,
+  "tri_importados": 2016,
+  "caras_tras_tris2quads": 1170,
+  "quads_tras_tris2quads": 846
+ },
+ "3bcab2b4d4074060916aa9f97e8e5bd0": {
+  "objetos_malla": 49,
+  "caras_importadas": 34902,
+  "tri_importados": 34902,
+  "caras_tras_tris2quads": 31580,
+  "quads_tras_tris2quads": 3322
+ },
+ "ca98dee765b34907b1c167e2b1ca03ac": {
+  "objetos_malla": 1,
+  "caras_importadas": 27624,
+  "tri_importados": 27624,
+  "caras_tras_tris2quads": 20651,
+  "quads_tras_tris2quads": 6943
+ },
+ "3b589877f47e444383bad0db243946d9": {
+  "objetos_malla": 44,
+  "caras_importadas": 35020,
+  "tri_importados": 35020,
+  "caras_tras_tris2quads": 24884,
+  "quads_tras_tris2quads": 10028
+ },
+ "2077f9a543994928ada2dac1a823a08e": {
+  "objetos_malla": 1,
+  "caras_importadas": 9707,
+  "tri_importados": 9707,
+  "caras_tras_tris2quads": 5839,
+  "quads_tras_tris2quads": 3868
+ },
+ "73a4bafe17884029add069e7e1788e79": {
+  "objetos_malla": 7,
+  "caras_importadas": 1148,
+  "tri_importados": 1148,
+  "caras_tras_tris2quads": 564,
+  "quads_tras_tris2quads": 564
+ },
+ "1ed56ff667694e8fae2963e210962b76": {
+  "objetos_malla": 1,
+  "caras_importadas": 55019,
+  "tri_importados": 55019,
+  "caras_tras_tris2quads": 41826,
+  "quads_tras_tris2quads": 13187
+ },
+ "4a8a9bceb784414f94c20a9b375fa158": {
+  "objetos_malla": 6,
+  "caras_importadas": 18846,
+  "tri_importados": 18846,
+  "caras_tras_tris2quads": 12912,
+  "quads_tras_tris2quads": 5925
+ },
+ "bfda6b3f951f4c938bb1124d9862b6ea": {
+  "objetos_malla": 1,
+  "caras_importadas": 7784,
+  "tri_importados": 7784,
+  "caras_tras_tris2quads": 4510,
+  "quads_tras_tris2quads": 3274
+ },
+ "36443c0fd59a4b98b3312401c6b9d50c": {
+  "objetos_malla": 1,
+  "caras_importadas": 50000,
+  "tri_importados": 50000,
+  "caras_tras_tris2quads": 35894,
+  "quads_tras_tris2quads": 14106
+ },
+ "05bc01fa6b3f47f78920ec5d80439617": {
+  "objetos_malla": 1,
+  "caras_importadas": 4476,
+  "tri_importados": 4476,
+  "caras_tras_tris2quads": 2420,
+  "quads_tras_tris2quads": 2056
+ },
+ "e396d633e5334953bcf12fbd70650097": {
+  "objetos_malla": 19,
+  "caras_importadas": 24940,
+  "tri_importados": 24940,
+  "caras_tras_tris2quads": 13613,
+  "quads_tras_tris2quads": 10899
+ },
+ "f587d97259f44d98aab667b99e8be37d": {
+  "objetos_malla": 4,
+  "caras_importadas": 9207,
+  "tri_importados": 9207,
+  "caras_tras_tris2quads": 6125,
+  "quads_tras_tris2quads": 3082
+ },
+ "043ed42b0dbd4e50930b055574327500": {
+  "objetos_malla": 3,
+  "caras_importadas": 1092,
+  "tri_importados": 1092,
+  "caras_tras_tris2quads": 766,
+  "quads_tras_tris2quads": 326
+ },
+ "f2b3da272b3048cea74ba8a5995e8711": {
+  "objetos_malla": 1,
+  "caras_importadas": 2597,
+  "tri_importados": 2597,
+  "caras_tras_tris2quads": 1647,
+  "quads_tras_tris2quads": 950
+ },
+ "e486375f2e3a4cf09eedf4c169d575f7": {
+  "objetos_malla": 2,
+  "caras_importadas": 21568,
+  "tri_importados": 21568,
+  "caras_tras_tris2quads": 12336,
+  "quads_tras_tris2quads": 9232
+ },
+ "65457918591c43b39245908a54823729": {
+  "objetos_malla": 1,
+  "caras_importadas": 25429,
+  "tri_importados": 25429,
+  "caras_tras_tris2quads": 18481,
+  "quads_tras_tris2quads": 6948
+ },
+ "dca2758ef53e424c976a6854e06b2ebd": {
+  "objetos_malla": 3,
+  "caras_importadas": 9064,
+  "tri_importados": 9064,
+  "caras_tras_tris2quads": 4949,
+  "quads_tras_tris2quads": 4115
+ }
+}

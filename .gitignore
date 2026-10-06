@@ -11,3 +11,5 @@ ejecuciones/**/*.pt
 ejecuciones/**/tmp/
 .DS_Store
 *.egg-info/
+originales/objaverse_cache/
+originales/anotaciones/

@@ -1,0 +1,44 @@
+{
+  "n_lote": 50,
+  "descargados": 50,
+  "segundos_descarga": 0.28737120801815763,
+  "errores_lectura": 0,
+  "glb_con_primitivas_no_triangulo": 3,
+  "tri_importados_frac": 1.0,
+  "una_componente": 8,
+  "cerradas_manifold": 9,
+  "una_componente_y_cerrada": 4,
+  "prop_quads_proxy_cuantiles": {
+    "0.0": 0.1052,
+    "0.25": 0.4561,
+    "0.5": 0.6488,
+    "0.75": 0.8314,
+    "1.0": 1.0
+  },
+  "prop_quads_proxy_mayor_0.8": 18,
+  "pasan_todo_con_proxy": 2,
+  "componentes_cuantiles": {
+    "0.0": 1.0,
+    "0.25": 3.0,
+    "0.5": 13.0,
+    "0.75": 33.75,
+    "1.0": 1226.0
+  },
+  "caras_crudas_cuantiles": {
+    "0.0": 1092.0,
+    "0.25": 4540.0,
+    "0.5": 10421.0,
+    "0.75": 24399.5,
+    "1.0": 55019.0
+  },
+  "licencias": {
+    "by": 50
+  },
+  "estilo": {
+    "realistic": 36,
+    "scanned": 7,
+    "anime": 4,
+    "other": 3
+  },
+  "is_figure": 6
+}
