@@ -7,6 +7,8 @@
 - **Dispositivo de cómputo:** MPS disponible. Prueba de humo (fuente: `environment.lock`, clave `mps`): GCNConv, SAGEConv, GATConv (forward+backward) y scatter sum/mean/max corrieron en MPS; ninguna operación cayó a CPU. La Fase 0 no usa GPU (todo en CPU).
 - **Commit de git por fase:** Fase 0, código y corridas: `d5ca94a`
 
+- **Commit Fase 1a (anotaciones y lote de 50):** `8536995`. Parámetros de medición congelados en `config/metricas.yaml` (N = 100,000; enmienda E-001 en `documentacion/enmiendas.md`).
+
 <!-- fin:entorno -->
 
 ## 1. Bitácora cronológica
@@ -53,6 +55,39 @@
 - **Resultados crudos:** Calibración global: pendiente 0.999544, intercepto -9.52e-08, R² 0.99999966 (`metricas/fase0_calibracion_regresion.json`). Repetibilidad: CV máx. de E95 por N = 10000: 0.907 %, 50000: 0.357 %, 100000: 0.270 %, 500000: 0.171 % (`metricas/fase0_repetibilidad_seleccion.json`). Reproducibilidad: diferencia relativa máx. abs. de E95 0.428 % (`metricas/fase0_reproducibilidad_resumen.json`). Humo: 6/6 remallados válidos (`metricas/fase0_humo_remesh.csv`)
 - **Fallos y exclusiones:** ninguno; 0 exclusiones
 - **Duración:** 23.9 s (mallas 1.1 s, calibracion 3.1 s, repetibilidad 7.8 s, reproducibilidad 4.5 s, humo 7.4 s; `metricas/fase0_tiempos.json`)
+- **Operador:** Claude Code (sesión)
+
+### [2026-10-06 15:54-06:00] Fase 0→1: Enmienda E-001: N de muestras de E95
+- **Acción:** Se fijó N = 100,000 por dirección en `config/metricas.yaml`; registro en `documentacion/enmiendas.md`
+- **Unidades/tratamientos:** n/a
+- **Equipo y calibración:** n/a
+- **Condiciones:** antes de descargar datos
+- **Procedimiento y desviaciones:** ⚠️ Se aparta del 'N mínimo' del protocolo (10,000); aprobado por Iván en la sesión
+- **Resultados crudos:** `config/metricas.yaml`
+- **Fallos y exclusiones:** ninguno
+- **Duración:** n/a
+- **Operador:** Iván (decisión) / Claude Code (registro)
+
+### [2026-10-06 15:54-06:00] Fase 1: Descarga e inspección de anotaciones
+- **Acción:** `curl` de `annotated_800k.json` (HF `cindyxl/ObjaversePlusPlus`); `piloto.datos.construir_tabla_objaverse()` (paquete `objaverse` 0.1.7, 160 archivos de metadatos)
+- **Unidades/tratamientos:** 789,195 objetos anotados en Objaverse++; 798,759 en Objaverse 1.0
+- **Equipo y calibración:** CPU; red doméstica
+- **Condiciones:** n/a
+- **Procedimiento y desviaciones:** Columnas reales de Objaverse++: `UID, style, score (0–3), is_multi_object, is_scene, is_figure, is_transparent, is_single_color, density`. Campos usados de Objaverse 1.0: `uid, name, license, user{uid,username,displayName}, viewerUrl, faceCount, vertexCount, archives.glb{faceCount,size}, animationCount, publishedAt, categories, tags`. ⚠️ No se descargó `annotation_network.pth` (no se usa). ⚠️ La caché de objaverse se redirigió a `originales/objaverse_cache/` en lugar de `~/.objaverse`.
+- **Resultados crudos:** `originales/anotaciones/annotated_800k.json` (239 MB, SHA-256 `c166c93556d3b42550c048942a80d686153692196b9ea37261ed2c4c70a86669`); `originales/anotaciones/objaverse_v1_metadatos.csv.gz` (97 MB, SHA-256 `35854fa12e40a4a67159a3238aff05603c3fe286df5bbe3e469092b706befb73`). Licencias en Objaverse 1.0: by 704,846; by-nc-sa 50,723; by-nc 24,326; by-sa 15,399; cc0 3,465
+- **Fallos y exclusiones:** ninguno
+- **Duración:** ≈ 6 min
+- **Operador:** Claude Code (sesión)
+
+### [2026-10-06 15:54-06:00] Fase 1: Embudo previo y lote piloto de 50
+- **Acción:** `python scripts/fase1_lote50.py` con `config/fase1.yaml` (log: `ejecuciones/fase1_lote50_log.txt`); Blender sin interfaz con `src/blender/quads_proxy.py`
+- **Unidades/tratamientos:** 50 uids muestreados al azar (semilla 1) de 178,219 candidatos
+- **Equipo y calibración:** CPU; trimesh 5.1.1; Blender 5.2.0 LTS
+- **Condiciones:** n/a
+- **Procedimiento y desviaciones:** ⚠️ 'Calidad alta' se operacionalizó como `score >= 2` (alto o superior). ⚠️ Se añadió un prefiltro con el `faceCount` de Sketchfab en [1,000, 60,000] para no descargar mallas fuera de rango; el filtro definitivo de caras se aplica a la malla descargada. ⚠️ Primer intento: `objaverse.load_objects` con 8 procesos escribió los 50 GLB en `~/.objaverse` (los procesos hijos ignoran la ruta redirigida); se movieron a `originales/objaverse_cache/` sin modificarlos, se eliminó el directorio vacío `~/.objaverse` y se sustituyó por un descargador propio por hilos (`piloto.datos.descargar_glbs`), que además deja los GLB en solo lectura. El tiempo de descarga registrado (0.29 s) corresponde a la segunda corrida con archivos ya presentes. ⚠️ La proporción de quads no se puede leer del GLB: se midió un proxy (fusión de vértices + `tris_convert_to_quads` de Blender con umbrales por defecto) solo para informar la decisión; NO se adoptó como filtro.
+- **Resultados crudos:** Embudo: 798,759 → 789,195 → 789,195 → 636,827 → 401,420 → 384,330 → 383,397 → 345,421 → 178,219 (`metricas/fase1_embudo_previo.csv`). Lote: 50/50 descargados y leídos (171 MB; mediana 1.26 MB); fracción de caras triangulares al importar = 1.000; 3 GLB contienen además primitivas no triangulares (líneas/puntos); una sola componente: 8/50; cerradas y manifold: 9/50; proxy de quads > 0.8: 18/50; pasan componente + proxy + caras: 2/50 (`metricas/fase1_lote50_resumen.json`, `metricas/fase1_lote50.csv`)
+- **Fallos y exclusiones:** 0 fallos de descarga o lectura; ninguna exclusión aplicada todavía
+- **Duración:** ≈ 2 min
 - **Operador:** Claude Code (sesión)
 
 <!-- fin:bitacora -->
@@ -157,6 +192,41 @@ Reporte de fase: `analisis/fase0_reporte.md`.
 
 ### Fase 1: Datos
 
+**Embudo de filtrado previo a la descarga** (`metricas/fase1_embudo_previo.csv`; candidatos: `grupos/candidatos_anotacion.csv.gz`):
+
+| filtro                                |      n |
+|:--------------------------------------|-------:|
+| Objaverse 1.0 (anotaciones)           | 798759 |
+| Objaverse++ (anotados)                | 789195 |
+| en ambas tablas                       | 789195 |
+| calidad: score >= 2                   | 636827 |
+| sin is_scene                          | 401420 |
+| sin is_multi_object                   | 384330 |
+| sin is_transparent                    | 383397 |
+| licencia en ['by', 'cc0']             | 345421 |
+| prefiltro caras_meta en [1000, 60000] | 178219 |
+
+**Lote piloto de 50** (`metricas/fase1_lote50.csv`, con SHA-256 de cada GLB; resumen en `metricas/fase1_lote50_resumen.json`):
+
+| Medida | Valor |
+|---|---|
+| Descargados / leídos sin error | 50 / 50 |
+| Fracción de caras triangulares al importar el GLB | 1.000 |
+| GLB con primitivas no triangulares (líneas/puntos) | 3 |
+| Una sola componente conexa (tras fusionar vértices) | 8 |
+| Cerradas y manifold | 9 |
+| Una componente y cerrada | 4 |
+| Componentes: mín / q25 / mediana / q75 / máx | 1 / 3 / 13 / 33 / 1226 |
+| Caras (triángulos): mín / q25 / mediana / q75 / máx | 1092 / 4540 / 10421 / 24399 / 55019 |
+| Proxy de quads (tris-to-quads): mín / q25 / mediana / q75 / máx | 0.105 / 0.456 / 0.649 / 0.831 / 1.000 |
+| Proxy de quads > 0.8 | 18 |
+| Proxy > 0.8 y caras en [1k, 30k] | 17 |
+| Una componente y caras en [1k, 30k] | 6 |
+| Una componente + proxy > 0.8 + caras en [1k, 30k] | 2 |
+| Licencias | {'by': 50} |
+| Estilo (Objaverse++) | {'realistic': 36, 'scanned': 7, 'anime': 4, 'other': 3} |
+| `is_figure` | 6 |
+
 <!-- fin:fase1 -->
 
 ### Fase 2: Etiquetas y mapas
@@ -198,6 +268,16 @@ Reporte de fase: `analisis/fase0_reporte.md`.
 | `analisis/figuras/fase0_repetibilidad.png` | figura | 0 | CV y tiempo vs. N | `841826232f019fc991aeadd5c7af87b46cae7ae09f3f16b600f1546eaa2e12a8` |
 | `analisis/figuras/fase0_reproducibilidad.png` | figura | 0 | propio vs. pymeshlab | `6c4d49d9744471c0f419a2502f80f0d3bf0d790911eb1707adbcd61d0566ad02` |
 | `analisis/fase0_reporte.md` | Markdown | 0 | reporte de la fase | `d27650bb02b784f049811c0315bb8b663b17855fb897951d72461b8b9c306392` |
+| `config/metricas.yaml` | YAML | 0→1 | N de muestras congelado | `fd0e9faa3a802f48ad17b8aca627e1e2e98e5ab91c945e372c0d81e6710e23ec` |
+| `documentacion/enmiendas.md` | Markdown | 0→1 | enmiendas al protocolo | `19426bd52923f314f2d60442a107a55ccbd4dff34745ae11fd95064be2be1095` |
+| `config/fase1.yaml` | YAML | 1 | filtros y semillas de la Fase 1 | `5b28d5d591a55bcaf2f261e139f7954a0584923661601d4bd8ff072305c22d81` |
+| `grupos/candidatos_anotacion.csv.gz` | CSV | 1 | 178,219 candidatos tras filtros de anotación | `a7a1b7dae32134c1763658f71fe1d0e31e471c6cb386d638559adfd6c791aeb8` |
+| `metricas/fase1_embudo_previo.csv` | CSV | 1 | conteo por filtro | `3caf3e80e3c73d9e3c2128dbb40ecc54eae3e540410b5fb97a7970ec7db715be` |
+| `metricas/fase1_lote50.csv` | CSV | 1 | lote piloto, con hashes de GLB | `59a001e97f9fa367f2c2b56bbda3c31de0b36f602003080c566df1d86280a40a` |
+| `metricas/fase1_lote50_resumen.json` | JSON | 1 | resumen del lote | `ed249db67e22c5ee0ef5a83e706b0e7838fc77de7d91c0de7f08fc45ebdc8360` |
+| `scripts/fase1_lote50.py` | Python | 1 | embudo y lote | `952b3111309b6a0186109fe96d3fbce108560b2c63741d9e36b42a319155cab0` |
+| `src/blender/quads_proxy.py` | Python (Blender) | 1 | proxy de quads | `1dca2cbac21bfc5ad41a41fb203805c00816622c4d348c905e6f44753a4b1630` |
+| `ejecuciones/fase1_lote50_log.txt` | log | 1 | salida de la corrida | `a3f67dd00bdd8b3ae71686a53c14e9cf6ae1110eb04d1f598712b3e6220b7376` |
 <!-- fin:inventario -->
 
 ## 4. Pendientes y preguntas abiertas
@@ -205,5 +285,10 @@ Reporte de fase: `analisis/fase0_reporte.md`.
 - [2026-10-06T15:38-06:00] **N de muestras para E95 en las fases siguientes.** El criterio prefijado (CV < 1 %) lo cumple N = 10000 (CV máx. 0.907 %); con N = 100,000 el CV máx. es 0.270 % y el tiempo medio 0.043 s por evaluación en mallas de 20k caras. Requiere decisión de Iván: qué N fijar antes de la Fase 1.
 - [2026-10-06T15:38-06:00] **Filtro de proporción de quads en Objaverse.** Objaverse 1.0 se distribuye en GLB (glTF solo almacena triángulos). Se verificará con el lote de 50 de la Fase 1; si se confirma, requiere decisión de Iván/directores.
 - [2026-10-06T15:38-06:00] **Mallas de calibración.** La Fase 0 usó mallas procedurales suaves; no se ha repetido sobre mallas de Objaverse (no descargadas aún).
+
+- [2026-10-06T15:54-06:00] **Resuelto (E-001):** N de muestras de E95 = 100,000, aprobado por Iván.
+- [2026-10-06T15:54-06:00] **Filtro de quads: confirmado que no es aplicable tal cual.** En el lote de 50, el 100 % de las caras importadas de los GLB son triángulos. Requiere decisión de Iván/directores sobre cómo sustituirlo (proxy tris-to-quads, fuentes originales de Sketchfab, o eliminarlo).
+- [2026-10-06T15:54-06:00] **Filtro de una sola componente:** lo cumplen 8/50 mallas del lote; junto con el proxy de quads y el rango de caras, 2/50. Requiere decisión: mantenerlo estricto (y descargar del orden de decenas de miles de GLB para llegar a 500–1,500) o redefinirlo.
+- [2026-10-06T15:54-06:00] **Definición de 'calidad alta':** se usó `score >= 2`; alternativa `score == 3`. Pendiente de confirmar.
 
 <!-- fin:pendientes -->
