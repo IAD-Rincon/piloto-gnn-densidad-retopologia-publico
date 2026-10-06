@@ -13,6 +13,8 @@
 
 - **Commit C1+C4 (embudo v2, E-003):** `7f4eaee`
 
+- **Commit C2 (componente principal, E-004):** `a918295`
+
 <!-- fin:entorno -->
 
 ## 1. Bitácora cronológica
@@ -125,6 +127,17 @@
 - **Resultados crudos:** 155,549 candidatos (v1: 178,219); con `score == 3` serían 110,478. Estilos de los candidatos v2: realistic 130,472; anime 13,553; other 8,242; cartoon 1,999; arcade 718; sci-fi 565 → `metricas/fase1_embudo_previo_v2.csv`, `grupos/candidatos_anotacion_v2.csv.gz`
 - **Fallos y exclusiones:** ninguno
 - **Duración:** ≈ 20 s
+- **Operador:** Claude Code (sesión)
+
+### [2026-10-06 16:05-06:00] Fase 1 (C2): Componente principal y sensibilidad del umbral de área
+- **Acción:** `python scripts/fase1_sensibilidad_componentes.py` (`config/fase1.yaml`, bloque `componente_principal`; log: `ejecuciones/fase1_sensibilidad_log.txt`); `pytest -q` (21 pruebas pasan)
+- **Unidades/tratamientos:** las 50 mallas del lote 1 (43 no scanned + 7 scanned); umbrales de área 0.60, 0.75, 0.90
+- **Equipo y calibración:** CPU; pymeshlab 2025.7.post1 (reparación), Blender 5.2.0 LTS (proxy, umbrales por defecto 40°/40°), métricas v1.0 con N = 100,000
+- **Condiciones:** sin descargas nuevas
+- **Procedimiento y desviaciones:** Flujo por malla: GLB → fusión de vértices (tolerancia 1e-6 × diagonal) → quitar caras degeneradas y duplicadas → componente de mayor área → reparación (aristas no manifold: quitar caras; vértices no manifold: separar sin desplazar, repetido hasta converger; conservar el fragmento mayor) → verificación de forma con E95 ≤ 1e-4. ⚠️ Dos correcciones durante la corrida, antes de registrar resultados: (1) la separación de vértices no manifold de pymeshlab no converge en una pasada, se repite hasta 10 veces; (2) las caras duplicadas inflaban el área de su componente, así que la limpieza de duplicadas/degeneradas se movió antes de medir áreas. La tabla registrada es la de la versión final. ⚠️ El proxy se recalculó sobre la componente principal y difiere del medido en el lote v1 (malla completa). ⚠️ 'Caras entre 1k y 30k' admite dos lecturas con mallas trianguladas: triángulos de la componente principal, o caras poligonales tras tris-to-quads; la tabla reporta ambas (pendiente de decisión). ⚠️ El proxy > 0.8 de la tabla es provisional (E-005 no calibrada).
+- **Resultados crudos:** Área relativa de la principal (50): mín 0.012, q25 0.382, mediana 0.617, q75 0.952, máx 1.000; no scanned (43): mediana 0.521. Mallas con alguna reparación: 25/50; reparación aceptada: 44/50; rechazadas por 'la reparación cambia la forma': 6. Reparaciones (suma / mallas afectadas): degeneradas 89/6, duplicadas 9582/16, caras por arista no manifold 1518/13, vértices separados 399/15, fragmentos descartados 108/13 → `metricas/fase1_lote50_v2.csv`, `metricas/fase1_sensibilidad_componentes.csv`
+- **Fallos y exclusiones:** 0 errores de lectura. Ninguna exclusión definitiva (umbral sin fijar)
+- **Duración:** ≈ 1 min
 - **Operador:** Claude Code (sesión)
 
 <!-- fin:bitacora -->
@@ -296,6 +309,21 @@ Reporte de fase: `analisis/fase0_reporte.md`.
 | licencia en ['by', 'cc0']             | 275207 |         190247 |
 | prefiltro caras_meta en [1000, 60000] | 155549 |         110478 |
 
+**[2026-10-06T16:05-06:00] Entrada nueva (C2): componente principal (E-004) en el lote de 50** (`metricas/fase1_lote50_v2.csv` = lote v1 + área relativa de la principal, reparaciones por tipo, E95 de la reparación, caras y proxy de la principal; el CSV v1 no se modificó).
+
+Sensibilidad del umbral de área (`metricas/fase1_sensibilidad_componentes.csv`). Columnas acumulativas: área ≥ umbral → + manifold o reparable → + caras en [1k, 30k] → + proxy de quads > 0.8 (provisional). "tri" cuenta triángulos de la componente principal; "poli" cuenta caras tras tris-to-quads.
+
+| subconjunto     |   n |   umbral_area |   pasan_area |   +manifold_o_reparable |   +caras_tri_1k_30k |   +caras_tri_y_proxy |   +caras_poli_1k_30k |   +caras_poli_y_proxy |
+|:----------------|----:|--------------:|-------------:|------------------------:|--------------------:|---------------------:|---------------------:|----------------------:|
+| las 50          |  50 |          0.6  |           26 |                      24 |                  19 |                    7 |                   18 |                     6 |
+| las 50          |  50 |          0.75 |           20 |                      19 |                  15 |                    4 |                   14 |                     4 |
+| las 50          |  50 |          0.9  |           14 |                      14 |                  12 |                    3 |                   11 |                     3 |
+| no scanned (43) |  43 |          0.6  |           20 |                      18 |                  14 |                    6 |                   13 |                     5 |
+| no scanned (43) |  43 |          0.75 |           16 |                      15 |                  12 |                    4 |                   11 |                     4 |
+| no scanned (43) |  43 |          0.9  |           10 |                      10 |                   9 |                    3 |                    8 |                     3 |
+
+Área relativa de la componente principal, cuantiles (mín / q25 / mediana / q75 / máx): las 50 = 0.012 / 0.382 / 0.617 / 0.952 / 1.000; no scanned (43) = 0.012 / 0.369 / 0.521 / 0.864 / 1.000.
+
 <!-- fin:fase1 -->
 
 ### Fase 2: Etiquetas y mapas
@@ -353,6 +381,12 @@ Reporte de fase: `analisis/fase0_reporte.md`.
 | `metricas/fase1_embudo_previo_v2.csv` | CSV | 1 (C1) | embudo v2 con columna score==3 | `8616c2a50a43652105a478dd5bc3db6c5f34d854c3f3a3c229023d8b45005c76` |
 | `grupos/candidatos_anotacion_v2.csv.gz` | CSV | 1 (C1) | 155,549 candidatos v2 | `51768cbcf8cc9ab8c44c598db33e06ae619ba03cd0cf2027afb47d3cc9055dc6` |
 | `scripts/fase1_embudo_v2.py` | Python | 1 (C1) | embudo v2 | `a7d9f9b7f86e6a1089bdff4b101701e79361d9c22cbd0c0425dcf39297439b12` |
+| `metricas/fase1_lote50_v2.csv` | CSV | 1 (C2) | lote 1 con componente principal, reparaciones y proxy | `163838c336dbdf1d2591cbd243f5e7dcb0a89a433d9f6f3f51e173eac8461736` |
+| `metricas/fase1_sensibilidad_componentes.csv` | CSV | 1 (C2) | sensibilidad del umbral de área | `c142ee734aa742b908eb79afab6bb9e763ac6b53d3f12f9523a908f26cd6e5ff` |
+| `src/piloto/componentes.py` | Python | 1 (C2) | componente principal y reparación | `cd14248f7ec0d15f4c43a19865770aa39577ec5cfbc764e62483603421119f6b` |
+| `src/blender/quads_proxy_malla.py` | Python (Blender) | 1 (C2) | proxy sobre mallas limpias | `94c9e9073e85c88f03db67d3d2491bf008a027908d5657abb0bd7e7ad754f37f` |
+| `scripts/fase1_sensibilidad_componentes.py` | Python | 1 (C2) | corrida C2 | `8121ed6948b3de3cc8544cd8b630c64774d3b01ad3c5139d00f598858167837f` |
+| `referencias/control_quads/metadatos.yaml` | YAML | 1 (C2) | plantilla del control positivo P1 | `4393f93a6b9bdc521280a1acaff209a9d41e91738a5280535e7065a3e808251d` |
 <!-- fin:inventario -->
 
 ## 4. Pendientes y preguntas abiertas
@@ -365,5 +399,11 @@ Reporte de fase: `analisis/fase0_reporte.md`.
 - [2026-10-06T15:54-06:00] **Filtro de quads: confirmado que no es aplicable tal cual.** En el lote de 50, el 100 % de las caras importadas de los GLB son triángulos. Requiere decisión de Iván/directores sobre cómo sustituirlo (proxy tris-to-quads, fuentes originales de Sketchfab, o eliminarlo).
 - [2026-10-06T15:54-06:00] **Filtro de una sola componente:** lo cumplen 8/50 mallas del lote; junto con el proxy de quads y el rango de caras, 2/50. Requiere decisión: mantenerlo estricto (y descargar del orden de decenas de miles de GLB para llegar a 500–1,500) o redefinirlo.
 - [2026-10-06T15:54-06:00] **Definición de 'calidad alta':** se usó `score >= 2`; alternativa `score == 3`. Pendiente de confirmar.
+
+- [2026-10-06T16:05-06:00] **Resuelto (E-003):** se excluye `style == "scanned"`. **Resuelto (C4):** calidad se mantiene en `score >= 2`.
+- [2026-10-06T16:05-06:00] **Parcialmente resuelto (E-004):** "una sola componente" → "componente principal". Falta que Iván fije `umbral_area_principal` (tentativo 0.75) con `metricas/fase1_sensibilidad_componentes.csv`.
+- [2026-10-06T16:05-06:00] **Nuevo: cómo contar "caras entre 1k y 30k"** con mallas trianguladas: triángulos de la componente principal o caras poligonales tras tris-to-quads. Requiere decisión de Iván.
+- [2026-10-06T16:05-06:00] **Nuevo: control positivo P1** — Iván debe colocar de 20 a 30 mallas quad en `referencias/control_quads/` antes de C3; si hay menos de 20 se completará con sintéticas (P2).
+- [2026-10-06T16:05-06:00] **Sigue abierto (E-005):** calibración del proxy de quads (C3).
 
 <!-- fin:pendientes -->
