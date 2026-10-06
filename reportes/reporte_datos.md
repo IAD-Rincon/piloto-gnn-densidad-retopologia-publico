@@ -9,6 +9,8 @@
 
 - **Commit Fase 1a (anotaciones y lote de 50):** `8536995`. Parámetros de medición congelados en `config/metricas.yaml` (N = 100,000; enmienda E-001 en `documentacion/enmiendas.md`).
 
+- **Commit C0 (sesgo por N, adenda E-001):** `94ab919`
+
 <!-- fin:entorno -->
 
 ## 1. Bitácora cronológica
@@ -100,6 +102,17 @@
 - **Fallos y exclusiones:** ninguno
 - **Duración:** n/a
 - **Operador:** Iván (decisión) / Claude Code
+
+### [2026-10-06 16:02-06:00] Fase 0 (C0): Sesgo de la E95 media por N
+- **Acción:** `python scripts/fase0_sesgo_n.py`
+- **Unidades/tratamientos:** 3 mallas × 4 N (medias de 10 semillas ya medidas en la Fase 0)
+- **Equipo y calibración:** n/a (cálculo sobre `metricas/fase0_repetibilidad_resumen.csv`)
+- **Condiciones:** n/a
+- **Procedimiento y desviaciones:** Sin mediciones nuevas. Referencia dada por Iván: 10k → toro ≈ +1.05 %, esfera ≈ +0.48 %, blob ≈ +0.42 %; 100k < 0.25 %. Valores obtenidos: 10k → toro +1.046 %, esfera +0.481 %, blob +0.424 %; 100k → +0.172 %, +0.090 %, +0.229 %. Adenda fechada a E-001 en `documentacion/enmiendas.md` (el texto original de E-001 no se modificó).
+- **Resultados crudos:** `metricas/fase0_sesgo_n.csv`
+- **Fallos y exclusiones:** ninguno
+- **Duración:** < 1 s
+- **Operador:** Claude Code (sesión)
 
 <!-- fin:bitacora -->
 
@@ -199,6 +212,23 @@ Resumen (`metricas/fase0_reproducibilidad_resumen.json`): diferencia relativa de
 
 Reporte de fase: `analisis/fase0_reporte.md`.
 
+**[2026-10-06T16:02-06:00] Entrada nueva (C0): sesgo relativo de la E95 media respecto a N = 500,000** (`metricas/fase0_sesgo_n.csv`). `sesgo_rel_pct = 100·(media(N) − media(500k)) / media(500k)`; medias de 10 semillas. No sustituye a la tabla de repetibilidad anterior.
+
+| malla   |   n_muestras |    e95_media |   e95_media_500k |   sesgo_rel_pct |   e95_cv_pct |
+|:--------|-------------:|-------------:|-----------------:|----------------:|-------------:|
+| blob    |        10000 | 5.360136e-04 |     5.337488e-04 |           0.424 |        0.521 |
+| blob    |        50000 | 5.343482e-04 |     5.337488e-04 |           0.112 |        0.179 |
+| blob    |       100000 | 5.349737e-04 |     5.337488e-04 |           0.229 |        0.203 |
+| blob    |       500000 | 5.337488e-04 |     5.337488e-04 |           0.000 |        0.065 |
+| esfera  |        10000 | 5.523969e-04 |     5.497547e-04 |           0.481 |        0.510 |
+| esfera  |        50000 | 5.508835e-04 |     5.497547e-04 |           0.205 |        0.276 |
+| esfera  |       100000 | 5.502483e-04 |     5.497547e-04 |           0.090 |        0.169 |
+| esfera  |       500000 | 5.497547e-04 |     5.497547e-04 |           0.000 |        0.059 |
+| toro    |        10000 | 6.784567e-04 |     6.714303e-04 |           1.046 |        0.907 |
+| toro    |        50000 | 6.713160e-04 |     6.714303e-04 |          -0.017 |        0.357 |
+| toro    |       100000 | 6.725880e-04 |     6.714303e-04 |           0.172 |        0.270 |
+| toro    |       500000 | 6.714303e-04 |     6.714303e-04 |           0.000 |        0.171 |
+
 <!-- fin:fase0 -->
 
 ### Fase 1: Datos
@@ -290,6 +320,8 @@ Reporte de fase: `analisis/fase0_reporte.md`.
 | `src/blender/quads_proxy.py` | Python (Blender) | 1 | proxy de quads | `1dca2cbac21bfc5ad41a41fb203805c00816622c4d348c905e6f44753a4b1630` |
 | `ejecuciones/fase1_lote50_log.txt` | log | 1 | salida de la corrida | `a3f67dd00bdd8b3ae71686a53c14e9cf6ae1110eb04d1f598712b3e6220b7376` |
 | `reportes/fase0_reporte.md` | Markdown | 0 | reporte de la fase (reubicado; sustituye a `analisis/fase0_reporte.md`) | `1b03565a39f71828ddcc14484f4c0c7457139616b837837e6b9d68f3a9454300` |
+| `metricas/fase0_sesgo_n.csv` | CSV | 0 (C0) | sesgo de E95 por N | `461f32a6af5a9b61ca68cc7a18761f64d4c1b18fdcb4b6658e87766f43154dad` |
+| `scripts/fase0_sesgo_n.py` | Python | 0 (C0) | cálculo del sesgo | `c8001b39e57660b608750ce0b322cea6c78787739e823f710c293e52c77ab60e` |
 <!-- fin:inventario -->
 
 ## 4. Pendientes y preguntas abiertas

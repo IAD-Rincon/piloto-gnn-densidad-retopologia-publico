@@ -1,0 +1,11 @@
+filtro,n,n_si_score_3
+Objaverse 1.0 (anotaciones),798759,
+Objaverse++ (anotados),789195,284634.0
+en ambas tablas,789195,284634.0
+calidad: score >= 2,636827,284634.0
+sin is_scene,401420,237692.0
+sin is_multi_object,384330,227994.0
+sin is_transparent,383397,227255.0
+estilo no en ['scanned'],296657,204454.0
+"licencia en ['by', 'cc0']",275207,190247.0
+"prefiltro caras_meta en [1000, 60000]",155549,110478.0

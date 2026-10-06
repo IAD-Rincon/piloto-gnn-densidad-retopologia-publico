@@ -28,3 +28,13 @@ No cambia la decisión (N = 100,000). Además de la dispersión, un N bajo despl
 | blob | +0.424 % | +0.112 % | +0.229 % |
 
 Con N = 10,000 el sesgo llega a +1.05 % (toro), del mismo orden que el CV; con N = 100,000 es < 0.25 % en las tres mallas. Pedida por Iván Rincón (corrección C0).
+
+## E-003 · Excluir el estilo "scanned" (2026-10-06)
+
+- **Protocolo:** no menciona el estilo.
+- **Cambio:** filtro `style != "scanned"` (Objaverse++) en el embudo previo, después de `sin is_transparent` (`config/fase1.yaml`, bloque `filtros_anotacion_v2`).
+- **Justificación (Iván Rincón):** un escaneo decimado no tiene topología de artista y contaminaría la etiqueta de densidad.
+- **Efecto:** candidatos 178,219 → 155,549 (`metricas/fase1_embudo_previo.csv` vs `metricas/fase1_embudo_previo_v2.csv`). El embudo v1 se conserva.
+- **Nota:** los 7 "scanned" del lote de 50 se conservan como control negativo de la calibración del proxy (E-005).
+- **Calidad (C4, sin enmienda):** se mantiene `score >= 2`; con `score == 3` quedarían 110,478 candidatos (columna informativa `n_si_score_3` del embudo v2).
+- **Decisión:** Iván Rincón, correcciones del 2026-10-06, antes de definir particiones.

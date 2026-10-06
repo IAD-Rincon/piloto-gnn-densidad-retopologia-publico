@@ -16,3 +16,17 @@ lote_piloto:
   n: 50
   semilla: 1
 meta_mallas: [500, 1500]
+
+# ---- Correcciones tras el lote de 50 (enmiendas E-003 y E-004). El bloque v1 de arriba se conserva.
+filtros_anotacion_v2:
+  score_min: 2                       # C4: se mantiene; score == 3 solo se informa
+  excluir: [is_scene, is_multi_object, is_transparent]
+  excluir_estilos: [scanned]         # E-003, aplicado después de is_transparent
+  licencias: [by, cc0]
+  caras_meta_min: 1000
+  caras_meta_max: 60000
+componente_principal:                # E-004
+  umbral_area_principal: 0.75        # TENTATIVO: lo fija Iván tras la sensibilidad
+  umbrales_sensibilidad: [0.60, 0.75, 0.90]
+  tol_e95_reparacion: 1.0e-4         # la reparación no puede mover la forma más que esto (x diagonal)
+  proxy_quads_provisional: 0.8       # solo informativo hasta la calibración (E-005)
