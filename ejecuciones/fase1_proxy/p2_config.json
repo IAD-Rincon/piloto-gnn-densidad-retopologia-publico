@@ -1,0 +1,1 @@
+{"fuente": "sinteticas", "n": 20, "semilla": 11, "triangulacion": "glb_ida_y_vuelta", "bases": ["cubo", "cilindro", "toro", "esfera_uv", "cono"], "extrusiones": [0, 6], "niveles_subdivision": [1, 2, 3], "deformaciones": ["escala_no_uniforme", "torsion", "flexion", "ruido"], "tri_objetivo": [1000, 30000]}

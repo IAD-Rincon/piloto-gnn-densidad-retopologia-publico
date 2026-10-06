@@ -1,0 +1,29 @@
+# C3 / E-005: calibración del proxy de quads. Fijado ANTES de correr.
+semilla_global: 20261006
+proxy:
+  configuracion_primaria: defecto        # la que se evalúa contra el criterio
+  configs:                               # umbrales angulares de tris_convert_to_quads
+    defecto:   {face_threshold_deg: 40.0, shape_threshold_deg: 40.0, topology_influence: 0.0}   # Blender 5.2
+    estricta:  {face_threshold_deg: 25.0, shape_threshold_deg: 25.0, topology_influence: 0.0}
+    permisiva: {face_threshold_deg: 60.0, shape_threshold_deg: 60.0, topology_influence: 0.0}
+grupo_P:
+  fuente: sinteticas                     # instrucción de Iván (2026-10-06): por ahora solo P2; P1/otro dataset después
+  n: 20
+  semilla: 11
+  triangulacion: glb_ida_y_vuelta        # exportador glTF de Blender, como un GLB de Objaverse
+  bases: [cubo, cilindro, toro, esfera_uv, cono]
+  extrusiones: [0, 6]                    # nº de extrusiones aleatorias antes de subdividir
+  niveles_subdivision: [1, 2, 3]
+  deformaciones: [escala_no_uniforme, torsion, flexion, ruido]
+  tri_objetivo: [1000, 30000]
+grupo_N1:
+  n: 20
+  semilla: 3                             # para los que faltan además de los "scanned" del lote 1
+grupo_N2:
+  n_iter_remallado: 5
+  tolerancia_caras: 0.05                 # ±5 % de los triángulos de su P
+  max_iter_biseccion: 8
+analisis:
+  bootstrap_remuestreos: 2000
+  bootstrap_semilla: 5
+  criterio: {auc_min: 0.90, especificidad_min: 0.85}   # sobre P vs (N1 ∪ N2), config primaria, umbral de Youden

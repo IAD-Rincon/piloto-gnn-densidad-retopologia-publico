@@ -18,7 +18,8 @@ def medir_proxy(mallas: dict, dir_trabajo, configs: dict | None = None) -> dict:
     d.mkdir(parents=True, exist_ok=True)
     (d / "proxy_entrada.json").write_text(json.dumps({"mallas": {k: str(v) for k, v in mallas.items()},
                                                       "configs": configs}))
-    p = subprocess.run([entorno()["blender"], "-b", "--python", str(RAIZ / "src/blender/quads_proxy_malla.py"), "--",
+    # --factory-startup: sin complementos ni preferencias del usuario
+    p = subprocess.run([entorno()["blender"], "-b", "--factory-startup", "--python", str(RAIZ / "src/blender/quads_proxy_malla.py"), "--",
                         str(d / "proxy_entrada.json"), str(d / "proxy_salida.json")], capture_output=True, text=True)
     (d / "proxy_blender.log").write_text(p.stdout + p.stderr)
     res = json.loads((d / "proxy_salida.json").read_text())

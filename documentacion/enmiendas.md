@@ -46,3 +46,12 @@ Con N = 10,000 el sesgo llega a +1.05 % (toro), del mismo orden que el CV; con N
 - **Justificación (Iván Rincón):** en el lote de 50 solo 8 mallas tenían una sola componente (mediana: 13 componentes).
 - **Umbral:** `umbral_area_principal` = 0.75 es TENTATIVO. Lo fija Iván con la sensibilidad de `metricas/fase1_sensibilidad_componentes.csv`; la decisión se anexará aquí.
 - **Decisión:** Iván Rincón, correcciones del 2026-10-06, antes de definir particiones.
+
+## E-005 · Proxy de quads en lugar de la proporción de quads original (2026-10-06) — NO ADOPTADO
+
+- **Protocolo:** "proporción de quads > 0.8 (lee la malla con sus caras poligonales originales)".
+- **Problema:** los GLB de Objaverse 1.0 solo contienen triángulos (lote de 50: 100 % de las caras).
+- **Propuesta evaluada:** proxy = fracción de caras quad tras fusión de vértices + `tris_convert_to_quads` de Blender sobre la componente principal.
+- **Calibración (C3), parámetros fijados antes de correr en `config/fase1_proxy.yaml`:** P = 20 mallas quad sintéticas (por instrucción de Iván del 2026-10-06: "probemos con puros datos sintéticos, después revisamos con otro dataset"; `referencias/control_quads/` está vacía); N1 = 20 objetos "scanned"; N2 = las mismas 20 formas de P remalladas isotrópicamente. Criterio prefijado: AUC ≥ 0.90 en P vs (N1 ∪ N2) y especificidad ≥ 0.85 en el umbral de Youden, con la configuración por defecto de Blender (40°/40°).
+- **Resultado:** el criterio NO se cumple. Configuración primaria: AUC = 0.644, especificidad = 0.725 en el umbral de Youden (0.789). Alternativas: estricta (25°/25°) AUC = 0.771; permisiva (60°/60°) AUC = 0.781. Fuente: `metricas/fase1_calibracion_proxy_resumen.json`.
+- **Estado:** el proxy no se usa como filtro. Conforme a la instrucción de C3, no se propuso otro proxy. El filtro de quads queda sin sustituto hasta que Iván decida (ver Pendientes del reporte de datos). C5 y C6 quedan en espera.

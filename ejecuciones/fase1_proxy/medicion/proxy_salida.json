@@ -1,0 +1,1202 @@
+{
+ "P|p2_000": {
+  "defecto": {
+   "tri_entrada": 8448,
+   "caras": 4288,
+   "quads": 4160,
+   "tris": 128
+  },
+  "estricta": {
+   "tri_entrada": 8448,
+   "caras": 4486,
+   "quads": 3962,
+   "tris": 524
+  },
+  "permisiva": {
+   "tri_entrada": 8448,
+   "caras": 4248,
+   "quads": 4200,
+   "tris": 48
+  }
+ },
+ "N2|p2_000": {
+  "defecto": {
+   "tri_entrada": 8620,
+   "caras": 4735,
+   "quads": 3885,
+   "tris": 850
+  },
+  "estricta": {
+   "tri_entrada": 8620,
+   "caras": 5965,
+   "quads": 2655,
+   "tris": 3310
+  },
+  "permisiva": {
+   "tri_entrada": 8620,
+   "caras": 4609,
+   "quads": 4011,
+   "tris": 598
+  }
+ },
+ "P|p2_001": {
+  "defecto": {
+   "tri_entrada": 5504,
+   "caras": 3741,
+   "quads": 1763,
+   "tris": 1978
+  },
+  "estricta": {
+   "tri_entrada": 5504,
+   "caras": 4454,
+   "quads": 1050,
+   "tris": 3404
+  },
+  "permisiva": {
+   "tri_entrada": 5504,
+   "caras": 3314,
+   "quads": 2190,
+   "tris": 1124
+  }
+ },
+ "N2|p2_001": {
+  "defecto": {
+   "tri_entrada": 5442,
+   "caras": 3201,
+   "quads": 2241,
+   "tris": 960
+  },
+  "estricta": {
+   "tri_entrada": 5442,
+   "caras": 4368,
+   "quads": 1074,
+   "tris": 3294
+  },
+  "permisiva": {
+   "tri_entrada": 5442,
+   "caras": 3042,
+   "quads": 2400,
+   "tris": 642
+  }
+ },
+ "P|p2_002": {
+  "defecto": {
+   "tri_entrada": 1376,
+   "caras": 922,
+   "quads": 454,
+   "tris": 468
+  },
+  "estricta": {
+   "tri_entrada": 1376,
+   "caras": 1096,
+   "quads": 280,
+   "tris": 816
+  },
+  "permisiva": {
+   "tri_entrada": 1376,
+   "caras": 811,
+   "quads": 565,
+   "tris": 246
+  }
+ },
+ "N2|p2_002": {
+  "defecto": {
+   "tri_entrada": 1390,
+   "caras": 842,
+   "quads": 548,
+   "tris": 294
+  },
+  "estricta": {
+   "tri_entrada": 1390,
+   "caras": 1151,
+   "quads": 239,
+   "tris": 912
+  },
+  "permisiva": {
+   "tri_entrada": 1390,
+   "caras": 782,
+   "quads": 608,
+   "tris": 174
+  }
+ },
+ "P|p2_003": {
+  "defecto": {
+   "tri_entrada": 3072,
+   "caras": 1658,
+   "quads": 1414,
+   "tris": 244
+  },
+  "estricta": {
+   "tri_entrada": 3072,
+   "caras": 1822,
+   "quads": 1250,
+   "tris": 572
+  },
+  "permisiva": {
+   "tri_entrada": 3072,
+   "caras": 1588,
+   "quads": 1484,
+   "tris": 104
+  }
+ },
+ "N2|p2_003": {
+  "defecto": {
+   "tri_entrada": 3114,
+   "caras": 1841,
+   "quads": 1273,
+   "tris": 568
+  },
+  "estricta": {
+   "tri_entrada": 3114,
+   "caras": 2337,
+   "quads": 777,
+   "tris": 1560
+  },
+  "permisiva": {
+   "tri_entrada": 3114,
+   "caras": 1769,
+   "quads": 1345,
+   "tris": 424
+  }
+ },
+ "P|p2_004": {
+  "defecto": {
+   "tri_entrada": 1280,
+   "caras": 845,
+   "quads": 435,
+   "tris": 410
+  },
+  "estricta": {
+   "tri_entrada": 1280,
+   "caras": 940,
+   "quads": 340,
+   "tris": 600
+  },
+  "permisiva": {
+   "tri_entrada": 1280,
+   "caras": 718,
+   "quads": 562,
+   "tris": 156
+  }
+ },
+ "N2|p2_004": {
+  "defecto": {
+   "tri_entrada": 1292,
+   "caras": 782,
+   "quads": 510,
+   "tris": 272
+  },
+  "estricta": {
+   "tri_entrada": 1292,
+   "caras": 1144,
+   "quads": 148,
+   "tris": 996
+  },
+  "permisiva": {
+   "tri_entrada": 1292,
+   "caras": 736,
+   "quads": 556,
+   "tris": 180
+  }
+ },
+ "P|p2_005": {
+  "defecto": {
+   "tri_entrada": 8448,
+   "caras": 4677,
+   "quads": 3771,
+   "tris": 906
+  },
+  "estricta": {
+   "tri_entrada": 8448,
+   "caras": 5190,
+   "quads": 3258,
+   "tris": 1932
+  },
+  "permisiva": {
+   "tri_entrada": 8448,
+   "caras": 4451,
+   "quads": 3997,
+   "tris": 454
+  }
+ },
+ "N2|p2_005": {
+  "defecto": {
+   "tri_entrada": 8796,
+   "caras": 5004,
+   "quads": 3792,
+   "tris": 1212
+  },
+  "estricta": {
+   "tri_entrada": 8796,
+   "caras": 6932,
+   "quads": 1864,
+   "tris": 5068
+  },
+  "permisiva": {
+   "tri_entrada": 8796,
+   "caras": 4833,
+   "quads": 3963,
+   "tris": 870
+  }
+ },
+ "P|p2_006": {
+  "defecto": {
+   "tri_entrada": 2304,
+   "caras": 1152,
+   "quads": 1152,
+   "tris": 0
+  },
+  "estricta": {
+   "tri_entrada": 2304,
+   "caras": 1174,
+   "quads": 1130,
+   "tris": 44
+  },
+  "permisiva": {
+   "tri_entrada": 2304,
+   "caras": 1152,
+   "quads": 1152,
+   "tris": 0
+  }
+ },
+ "N2|p2_006": {
+  "defecto": {
+   "tri_entrada": 2350,
+   "caras": 1275,
+   "quads": 1075,
+   "tris": 200
+  },
+  "estricta": {
+   "tri_entrada": 2350,
+   "caras": 1516,
+   "quads": 834,
+   "tris": 682
+  },
+  "permisiva": {
+   "tri_entrada": 2350,
+   "caras": 1247,
+   "quads": 1103,
+   "tris": 144
+  }
+ },
+ "P|p2_007": {
+  "defecto": {
+   "tri_entrada": 2304,
+   "caras": 1155,
+   "quads": 1149,
+   "tris": 6
+  },
+  "estricta": {
+   "tri_entrada": 2304,
+   "caras": 1185,
+   "quads": 1119,
+   "tris": 66
+  },
+  "permisiva": {
+   "tri_entrada": 2304,
+   "caras": 1152,
+   "quads": 1152,
+   "tris": 0
+  }
+ },
+ "N2|p2_007": {
+  "defecto": {
+   "tri_entrada": 2356,
+   "caras": 1291,
+   "quads": 1065,
+   "tris": 226
+  },
+  "estricta": {
+   "tri_entrada": 2356,
+   "caras": 1577,
+   "quads": 779,
+   "tris": 798
+  },
+  "permisiva": {
+   "tri_entrada": 2356,
+   "caras": 1258,
+   "quads": 1098,
+   "tris": 160
+  }
+ },
+ "P|p2_008": {
+  "defecto": {
+   "tri_entrada": 1088,
+   "caras": 673,
+   "quads": 415,
+   "tris": 258
+  },
+  "estricta": {
+   "tri_entrada": 1088,
+   "caras": 760,
+   "quads": 328,
+   "tris": 432
+  },
+  "permisiva": {
+   "tri_entrada": 1088,
+   "caras": 582,
+   "quads": 506,
+   "tris": 76
+  }
+ },
+ "N2|p2_008": {
+  "defecto": {
+   "tri_entrada": 1088,
+   "caras": 659,
+   "quads": 429,
+   "tris": 230
+  },
+  "estricta": {
+   "tri_entrada": 1088,
+   "caras": 961,
+   "quads": 127,
+   "tris": 834
+  },
+  "permisiva": {
+   "tri_entrada": 1088,
+   "caras": 612,
+   "quads": 476,
+   "tris": 136
+  }
+ },
+ "P|p2_009": {
+  "defecto": {
+   "tri_entrada": 3712,
+   "caras": 2056,
+   "quads": 1656,
+   "tris": 400
+  },
+  "estricta": {
+   "tri_entrada": 3712,
+   "caras": 2227,
+   "quads": 1485,
+   "tris": 742
+  },
+  "permisiva": {
+   "tri_entrada": 3712,
+   "caras": 1942,
+   "quads": 1770,
+   "tris": 172
+  }
+ },
+ "N2|p2_009": {
+  "defecto": {
+   "tri_entrada": 3712,
+   "caras": 2226,
+   "quads": 1486,
+   "tris": 740
+  },
+  "estricta": {
+   "tri_entrada": 3712,
+   "caras": 3102,
+   "quads": 610,
+   "tris": 2492
+  },
+  "permisiva": {
+   "tri_entrada": 3712,
+   "caras": 2105,
+   "quads": 1607,
+   "tris": 498
+  }
+ },
+ "P|p2_010": {
+  "defecto": {
+   "tri_entrada": 1280,
+   "caras": 809,
+   "quads": 471,
+   "tris": 338
+  },
+  "estricta": {
+   "tri_entrada": 1280,
+   "caras": 861,
+   "quads": 419,
+   "tris": 442
+  },
+  "permisiva": {
+   "tri_entrada": 1280,
+   "caras": 714,
+   "quads": 566,
+   "tris": 148
+  }
+ },
+ "N2|p2_010": {
+  "defecto": {
+   "tri_entrada": 1220,
+   "caras": 730,
+   "quads": 490,
+   "tris": 240
+  },
+  "estricta": {
+   "tri_entrada": 1220,
+   "caras": 1046,
+   "quads": 174,
+   "tris": 872
+  },
+  "permisiva": {
+   "tri_entrada": 1220,
+   "caras": 687,
+   "quads": 533,
+   "tris": 154
+  }
+ },
+ "P|p2_011": {
+  "defecto": {
+   "tri_entrada": 9600,
+   "caras": 6020,
+   "quads": 3580,
+   "tris": 2440
+  },
+  "estricta": {
+   "tri_entrada": 9600,
+   "caras": 6825,
+   "quads": 2775,
+   "tris": 4050
+  },
+  "permisiva": {
+   "tri_entrada": 9600,
+   "caras": 4951,
+   "quads": 4649,
+   "tris": 302
+  }
+ },
+ "N2|p2_011": {
+  "defecto": {
+   "tri_entrada": 10024,
+   "caras": 5502,
+   "quads": 4522,
+   "tris": 980
+  },
+  "estricta": {
+   "tri_entrada": 10024,
+   "caras": 6322,
+   "quads": 3702,
+   "tris": 2620
+  },
+  "permisiva": {
+   "tri_entrada": 10024,
+   "caras": 5308,
+   "quads": 4716,
+   "tris": 592
+  }
+ },
+ "P|p2_012": {
+  "defecto": {
+   "tri_entrada": 8960,
+   "caras": 4749,
+   "quads": 4211,
+   "tris": 538
+  },
+  "estricta": {
+   "tri_entrada": 8960,
+   "caras": 4958,
+   "quads": 4002,
+   "tris": 956
+  },
+  "permisiva": {
+   "tri_entrada": 8960,
+   "caras": 4607,
+   "quads": 4353,
+   "tris": 254
+  }
+ },
+ "N2|p2_012": {
+  "defecto": {
+   "tri_entrada": 9370,
+   "caras": 5247,
+   "quads": 4123,
+   "tris": 1124
+  },
+  "estricta": {
+   "tri_entrada": 9370,
+   "caras": 6560,
+   "quads": 2810,
+   "tris": 3750
+  },
+  "permisiva": {
+   "tri_entrada": 9370,
+   "caras": 5096,
+   "quads": 4274,
+   "tris": 822
+  }
+ },
+ "P|p2_013": {
+  "defecto": {
+   "tri_entrada": 1184,
+   "caras": 708,
+   "quads": 476,
+   "tris": 232
+  },
+  "estricta": {
+   "tri_entrada": 1184,
+   "caras": 823,
+   "quads": 361,
+   "tris": 462
+  },
+  "permisiva": {
+   "tri_entrada": 1184,
+   "caras": 633,
+   "quads": 551,
+   "tris": 82
+  }
+ },
+ "N2|p2_013": {
+  "defecto": {
+   "tri_entrada": 1172,
+   "caras": 702,
+   "quads": 470,
+   "tris": 232
+  },
+  "estricta": {
+   "tri_entrada": 1172,
+   "caras": 1030,
+   "quads": 142,
+   "tris": 888
+  },
+  "permisiva": {
+   "tri_entrada": 1172,
+   "caras": 660,
+   "quads": 512,
+   "tris": 148
+  }
+ },
+ "P|p2_014": {
+  "defecto": {
+   "tri_entrada": 8576,
+   "caras": 4787,
+   "quads": 3789,
+   "tris": 998
+  },
+  "estricta": {
+   "tri_entrada": 8576,
+   "caras": 5618,
+   "quads": 2958,
+   "tris": 2660
+  },
+  "permisiva": {
+   "tri_entrada": 8576,
+   "caras": 4567,
+   "quads": 4009,
+   "tris": 558
+  }
+ },
+ "N2|p2_014": {
+  "defecto": {
+   "tri_entrada": 8492,
+   "caras": 4901,
+   "quads": 3591,
+   "tris": 1310
+  },
+  "estricta": {
+   "tri_entrada": 8492,
+   "caras": 6472,
+   "quads": 2020,
+   "tris": 4452
+  },
+  "permisiva": {
+   "tri_entrada": 8492,
+   "caras": 4682,
+   "quads": 3810,
+   "tris": 872
+  }
+ },
+ "P|p2_015": {
+  "defecto": {
+   "tri_entrada": 9728,
+   "caras": 5084,
+   "quads": 4644,
+   "tris": 440
+  },
+  "estricta": {
+   "tri_entrada": 9728,
+   "caras": 5403,
+   "quads": 4325,
+   "tris": 1078
+  },
+  "permisiva": {
+   "tri_entrada": 9728,
+   "caras": 4987,
+   "quads": 4741,
+   "tris": 246
+  }
+ },
+ "N2|p2_015": {
+  "defecto": {
+   "tri_entrada": 9862,
+   "caras": 5822,
+   "quads": 4040,
+   "tris": 1782
+  },
+  "estricta": {
+   "tri_entrada": 9862,
+   "caras": 8147,
+   "quads": 1715,
+   "tris": 6432
+  },
+  "permisiva": {
+   "tri_entrada": 9862,
+   "caras": 5514,
+   "quads": 4348,
+   "tris": 1166
+  }
+ },
+ "P|p2_016": {
+  "defecto": {
+   "tri_entrada": 6784,
+   "caras": 3991,
+   "quads": 2793,
+   "tris": 1198
+  },
+  "estricta": {
+   "tri_entrada": 6784,
+   "caras": 4379,
+   "quads": 2405,
+   "tris": 1974
+  },
+  "permisiva": {
+   "tri_entrada": 6784,
+   "caras": 3600,
+   "quads": 3184,
+   "tris": 416
+  }
+ },
+ "N2|p2_016": {
+  "defecto": {
+   "tri_entrada": 6766,
+   "caras": 4058,
+   "quads": 2708,
+   "tris": 1350
+  },
+  "estricta": {
+   "tri_entrada": 6766,
+   "caras": 5731,
+   "quads": 1035,
+   "tris": 4696
+  },
+  "permisiva": {
+   "tri_entrada": 6766,
+   "caras": 3810,
+   "quads": 2956,
+   "tris": 854
+  }
+ },
+ "P|p2_017": {
+  "defecto": {
+   "tri_entrada": 2944,
+   "caras": 1611,
+   "quads": 1333,
+   "tris": 278
+  },
+  "estricta": {
+   "tri_entrada": 2944,
+   "caras": 1757,
+   "quads": 1187,
+   "tris": 570
+  },
+  "permisiva": {
+   "tri_entrada": 2944,
+   "caras": 1553,
+   "quads": 1391,
+   "tris": 162
+  }
+ },
+ "N2|p2_017": {
+  "defecto": {
+   "tri_entrada": 2946,
+   "caras": 1783,
+   "quads": 1163,
+   "tris": 620
+  },
+  "estricta": {
+   "tri_entrada": 2946,
+   "caras": 2448,
+   "quads": 498,
+   "tris": 1950
+  },
+  "permisiva": {
+   "tri_entrada": 2946,
+   "caras": 1689,
+   "quads": 1257,
+   "tris": 432
+  }
+ },
+ "P|p2_018": {
+  "defecto": {
+   "tri_entrada": 26624,
+   "caras": 13494,
+   "quads": 13130,
+   "tris": 364
+  },
+  "estricta": {
+   "tri_entrada": 26624,
+   "caras": 13699,
+   "quads": 12925,
+   "tris": 774
+  },
+  "permisiva": {
+   "tri_entrada": 26624,
+   "caras": 13412,
+   "quads": 13212,
+   "tris": 200
+  }
+ },
+ "N2|p2_018": {
+  "defecto": {
+   "tri_entrada": 26340,
+   "caras": 13757,
+   "quads": 12583,
+   "tris": 1174
+  },
+  "estricta": {
+   "tri_entrada": 26340,
+   "caras": 15275,
+   "quads": 11065,
+   "tris": 4210
+  },
+  "permisiva": {
+   "tri_entrada": 26340,
+   "caras": 13566,
+   "quads": 12774,
+   "tris": 792
+  }
+ },
+ "P|p2_019": {
+  "defecto": {
+   "tri_entrada": 6656,
+   "caras": 3524,
+   "quads": 3132,
+   "tris": 392
+  },
+  "estricta": {
+   "tri_entrada": 6656,
+   "caras": 3897,
+   "quads": 2759,
+   "tris": 1138
+  },
+  "permisiva": {
+   "tri_entrada": 6656,
+   "caras": 3451,
+   "quads": 3205,
+   "tris": 246
+  }
+ },
+ "N2|p2_019": {
+  "defecto": {
+   "tri_entrada": 6800,
+   "caras": 3880,
+   "quads": 2920,
+   "tris": 960
+  },
+  "estricta": {
+   "tri_entrada": 6800,
+   "caras": 4918,
+   "quads": 1882,
+   "tris": 3036
+  },
+  "permisiva": {
+   "tri_entrada": 6800,
+   "caras": 3726,
+   "quads": 3074,
+   "tris": 652
+  }
+ },
+ "N1|61c5678fbd3f406da92c1d0e82247dbf": {
+  "defecto": {
+   "tri_entrada": 21657,
+   "caras": 14853,
+   "quads": 6804,
+   "tris": 8049
+  },
+  "estricta": {
+   "tri_entrada": 21657,
+   "caras": 18754,
+   "quads": 2903,
+   "tris": 15851
+  },
+  "permisiva": {
+   "tri_entrada": 21657,
+   "caras": 13001,
+   "quads": 8656,
+   "tris": 4345
+  }
+ },
+ "N1|3da012e9cdbf4cafa4259d54f2344832": {
+  "defecto": {
+   "tri_entrada": 3072,
+   "caras": 1596,
+   "quads": 1476,
+   "tris": 120
+  },
+  "estricta": {
+   "tri_entrada": 3072,
+   "caras": 1688,
+   "quads": 1384,
+   "tris": 304
+  },
+  "permisiva": {
+   "tri_entrada": 3072,
+   "caras": 1568,
+   "quads": 1504,
+   "tris": 64
+  }
+ },
+ "N1|d2f6bd0b036f462aaa2206b02d4031b7": {
+  "defecto": {
+   "tri_entrada": 2679,
+   "caras": 1734,
+   "quads": 945,
+   "tris": 789
+  },
+  "estricta": {
+   "tri_entrada": 2679,
+   "caras": 2032,
+   "quads": 647,
+   "tris": 1385
+  },
+  "permisiva": {
+   "tri_entrada": 2679,
+   "caras": 1572,
+   "quads": 1107,
+   "tris": 465
+  }
+ },
+ "N1|2de7bacccdc8432eb555d7c093ad86a5": {
+  "defecto": {
+   "tri_entrada": 371,
+   "caras": 293,
+   "quads": 78,
+   "tris": 215
+  },
+  "estricta": {
+   "tri_entrada": 371,
+   "caras": 329,
+   "quads": 42,
+   "tris": 287
+  },
+  "permisiva": {
+   "tri_entrada": 371,
+   "caras": 257,
+   "quads": 114,
+   "tris": 143
+  }
+ },
+ "N1|ca98dee765b34907b1c167e2b1ca03ac": {
+  "defecto": {
+   "tri_entrada": 26353,
+   "caras": 19690,
+   "quads": 6663,
+   "tris": 13027
+  },
+  "estricta": {
+   "tri_entrada": 26353,
+   "caras": 23676,
+   "quads": 2677,
+   "tris": 20999
+  },
+  "permisiva": {
+   "tri_entrada": 26353,
+   "caras": 16853,
+   "quads": 9500,
+   "tris": 7353
+  }
+ },
+ "N1|1ed56ff667694e8fae2963e210962b76": {
+  "defecto": {
+   "tri_entrada": 51848,
+   "caras": 39295,
+   "quads": 12553,
+   "tris": 26742
+  },
+  "estricta": {
+   "tri_entrada": 51848,
+   "caras": 47617,
+   "quads": 4231,
+   "tris": 43386
+  },
+  "permisiva": {
+   "tri_entrada": 51848,
+   "caras": 32893,
+   "quads": 18955,
+   "tris": 13938
+  }
+ },
+ "N1|65457918591c43b39245908a54823729": {
+  "defecto": {
+   "tri_entrada": 25429,
+   "caras": 18481,
+   "quads": 6948,
+   "tris": 11533
+  },
+  "estricta": {
+   "tri_entrada": 25429,
+   "caras": 22257,
+   "quads": 3172,
+   "tris": 19085
+  },
+  "permisiva": {
+   "tri_entrada": 25429,
+   "caras": 15911,
+   "quads": 9518,
+   "tris": 6393
+  }
+ },
+ "N1|280650f58a3049e0b239c3266e44a58f": {
+  "defecto": {
+   "tri_entrada": 816,
+   "caras": 425,
+   "quads": 391,
+   "tris": 34
+  },
+  "estricta": {
+   "tri_entrada": 816,
+   "caras": 458,
+   "quads": 358,
+   "tris": 100
+  },
+  "permisiva": {
+   "tri_entrada": 816,
+   "caras": 413,
+   "quads": 403,
+   "tris": 10
+  }
+ },
+ "N1|5dda1bed448644bd91f04ef5a4ca8064": {
+  "defecto": {
+   "tri_entrada": 13638,
+   "caras": 9875,
+   "quads": 3763,
+   "tris": 6112
+  },
+  "estricta": {
+   "tri_entrada": 13638,
+   "caras": 12105,
+   "quads": 1533,
+   "tris": 10572
+  },
+  "permisiva": {
+   "tri_entrada": 13638,
+   "caras": 8486,
+   "quads": 5152,
+   "tris": 3334
+  }
+ },
+ "N1|76c272f240214cd18d4d7926fc84d9e4": {
+  "defecto": {
+   "tri_entrada": 3048,
+   "caras": 1583,
+   "quads": 1465,
+   "tris": 118
+  },
+  "estricta": {
+   "tri_entrada": 3048,
+   "caras": 1583,
+   "quads": 1465,
+   "tris": 118
+  },
+  "permisiva": {
+   "tri_entrada": 3048,
+   "caras": 1583,
+   "quads": 1465,
+   "tris": 118
+  }
+ },
+ "N1|6846cba49b4b4e62aa370b38c935958d": {
+  "defecto": {
+   "tri_entrada": 20000,
+   "caras": 14575,
+   "quads": 5425,
+   "tris": 9150
+  },
+  "estricta": {
+   "tri_entrada": 20000,
+   "caras": 17349,
+   "quads": 2651,
+   "tris": 14698
+  },
+  "permisiva": {
+   "tri_entrada": 20000,
+   "caras": 12581,
+   "quads": 7419,
+   "tris": 5162
+  }
+ },
+ "N1|46dcea9bdeb24eaea5fc7ac3c84d5bcf": {
+  "defecto": {
+   "tri_entrada": 238,
+   "caras": 143,
+   "quads": 95,
+   "tris": 48
+  },
+  "estricta": {
+   "tri_entrada": 238,
+   "caras": 176,
+   "quads": 62,
+   "tris": 114
+  },
+  "permisiva": {
+   "tri_entrada": 238,
+   "caras": 141,
+   "quads": 97,
+   "tris": 44
+  }
+ },
+ "N1|e3bf7ff858114ba9bd645fa31fec37d2": {
+  "defecto": {
+   "tri_entrada": 24,
+   "caras": 16,
+   "quads": 8,
+   "tris": 8
+  },
+  "estricta": {
+   "tri_entrada": 24,
+   "caras": 17,
+   "quads": 7,
+   "tris": 10
+  },
+  "permisiva": {
+   "tri_entrada": 24,
+   "caras": 16,
+   "quads": 8,
+   "tris": 8
+  }
+ },
+ "N1|a4c073e135074da19431eb2f39d7ee00": {
+  "defecto": {
+   "tri_entrada": 2,
+   "caras": 1,
+   "quads": 1,
+   "tris": 0
+  },
+  "estricta": {
+   "tri_entrada": 2,
+   "caras": 1,
+   "quads": 1,
+   "tris": 0
+  },
+  "permisiva": {
+   "tri_entrada": 2,
+   "caras": 1,
+   "quads": 1,
+   "tris": 0
+  }
+ },
+ "N1|1ef9cd40bbdb4f46976416bf6a58ef70": {
+  "defecto": {
+   "tri_entrada": 32994,
+   "caras": 24722,
+   "quads": 8272,
+   "tris": 16450
+  },
+  "estricta": {
+   "tri_entrada": 32994,
+   "caras": 30023,
+   "quads": 2971,
+   "tris": 27052
+  },
+  "permisiva": {
+   "tri_entrada": 32994,
+   "caras": 20766,
+   "quads": 12228,
+   "tris": 8538
+  }
+ },
+ "N1|373c3ccd863c4739a4700997360a8796": {
+  "defecto": {
+   "tri_entrada": 1897,
+   "caras": 1056,
+   "quads": 841,
+   "tris": 215
+  },
+  "estricta": {
+   "tri_entrada": 1897,
+   "caras": 1279,
+   "quads": 618,
+   "tris": 661
+  },
+  "permisiva": {
+   "tri_entrada": 1897,
+   "caras": 1003,
+   "quads": 894,
+   "tris": 109
+  }
+ },
+ "N1|939312f1a2ea40d3938ba339e5fe09fc": {
+  "defecto": {
+   "tri_entrada": 500,
+   "caras": 282,
+   "quads": 218,
+   "tris": 64
+  },
+  "estricta": {
+   "tri_entrada": 500,
+   "caras": 282,
+   "quads": 218,
+   "tris": 64
+  },
+  "permisiva": {
+   "tri_entrada": 500,
+   "caras": 280,
+   "quads": 220,
+   "tris": 60
+  }
+ },
+ "N1|72657ea00ec54f3bbc65b87fe2a3f295": {
+  "defecto": {
+   "tri_entrada": 1486,
+   "caras": 888,
+   "quads": 598,
+   "tris": 290
+  },
+  "estricta": {
+   "tri_entrada": 1486,
+   "caras": 912,
+   "quads": 574,
+   "tris": 338
+  },
+  "permisiva": {
+   "tri_entrada": 1486,
+   "caras": 882,
+   "quads": 604,
+   "tris": 278
+  }
+ },
+ "N1|0b0968b6b5ce4be48b849c1b50506258": {
+  "defecto": {
+   "tri_entrada": 1560,
+   "caras": 810,
+   "quads": 750,
+   "tris": 60
+  },
+  "estricta": {
+   "tri_entrada": 1560,
+   "caras": 831,
+   "quads": 729,
+   "tris": 102
+  },
+  "permisiva": {
+   "tri_entrada": 1560,
+   "caras": 799,
+   "quads": 761,
+   "tris": 38
+  }
+ },
+ "N1|d11f75e9299f49b8b01ea3483cfc82c9": {
+  "defecto": {
+   "tri_entrada": 30000,
+   "caras": 19673,
+   "quads": 10327,
+   "tris": 9346
+  },
+  "estricta": {
+   "tri_entrada": 30000,
+   "caras": 21651,
+   "quads": 8349,
+   "tris": 13302
+  },
+  "permisiva": {
+   "tri_entrada": 30000,
+   "caras": 19277,
+   "quads": 10723,
+   "tris": 8554
+  }
+ }
+}
