@@ -16,3 +16,15 @@ Cada enmienda registra qué cambia, por qué, quién la aprobó y cuándo. Ningu
 - **Protocolo:** `analisis/reporte_datos.md`, `analisis/fase0_reporte.md`, `analisis/reporte_piloto.md`.
 - **Cambio:** todos los reportes en Markdown van en `reportes/` (`reportes/reporte_datos.md`, `reportes/faseN_reporte.md`, `reportes/reporte_piloto.md`). Scripts, tablas y figuras siguen en `analisis/`.
 - **Justificación:** instrucción de Iván Rincón en la sesión del 2026-10-06. No afecta datos ni resultados.
+
+### Adenda a E-001 (2026-10-06): justificación con datos
+
+No cambia la decisión (N = 100,000). Además de la dispersión, un N bajo desplaza hacia arriba la E95 media. Sesgo relativo de la E95 media respecto a la media con N = 500,000 (`metricas/fase0_sesgo_n.csv`, calculado de `metricas/fase0_repetibilidad_resumen.csv`):
+
+| malla | N = 10k | N = 50k | N = 100k |
+|---|---|---|---|
+| toro | +1.046 % | −0.017 % | +0.172 % |
+| esfera | +0.481 % | +0.205 % | +0.090 % |
+| blob | +0.424 % | +0.112 % | +0.229 % |
+
+Con N = 10,000 el sesgo llega a +1.05 % (toro), del mismo orden que el CV; con N = 100,000 es < 0.25 % en las tres mallas. Pedida por Iván Rincón (corrección C0).
