@@ -17,6 +17,8 @@
 
 - **Commit C3 (calibración del proxy, E-005):** `6bea326`. Desde C3, Blender se invoca con `--factory-startup` (sin complementos del usuario).
 
+- **Commit E-006 (fuentes con quads conservados):** `9d97c5e`. Paquete añadido: pyarrow (lectura de anotaciones de Objaverse-XL).
+
 <!-- fin:entorno -->
 
 ## 1. Bitácora cronológica
@@ -151,6 +153,17 @@
 - **Resultados crudos:** Config. primaria (40°/40°): proxy medio P 0.768, N1 0.601, N2 0.731; AUC P vs N1 0.696, P vs N2 0.593, P vs N1∪N2 0.644; umbral de Youden 0.789 → sensibilidad 0.600, especificidad 0.725. Criterio prefijado (AUC ≥ 0.90 y especificidad ≥ 0.85): NO se cumple en ninguna de las 3 configuraciones. N2: error de caras máx. 4.7 %, E95 vs P máx. 0.0051, 20/20 manifold → `metricas/fase1_calibracion_proxy.csv`, `metricas/fase1_calibracion_proxy_resumen.json`, `analisis/figuras/fase1_proxy_distribuciones.png`, `analisis/figuras/fase1_proxy_roc.png`
 - **Fallos y exclusiones:** 0 fallos de descarga, lectura, remallado o medición; 0 exclusiones. Criterio de aceptación del proxy no cumplido → parada (no se propuso otro proxy)
 - **Duración:** ≈ 3 min
+- **Operador:** Claude Code (sesión)
+
+### [2026-10-08 15:20-06:00] Fase 1 (E-006): Búsqueda de datasets y lote piloto de fuentes con quads conservados
+- **Acción:** Búsqueda web (2026-10-06); `python scripts/fase1_fuentes_descarga.py`; `python scripts/fase1_fuentes_analisis.py`; `python scripts/fase1_polyhaven_por_objeto.py` con `config/fase1_fuentes_quads.yaml`; `pytest -q` (27 pruebas pasan)
+- **Unidades/tratamientos:** Poly Haven: 521 modelos listados por la API, 509 descargados. Human Base Meshes v1.4.1: 1 `.blend`, 382 objetos de malla. Objaverse-XL/GitHub: 50 archivos muestreados (semilla 4) de 286,180 (`.obj`/`.fbx` con licencia permisiva), 47 descargados
+- **Equipo y calibración:** CPU; Blender 5.2.0 LTS con `--factory-startup --disable-autoexec`; pymeshlab; métricas v1.0 (N = 100,000)
+- **Condiciones:** descargas: Poly Haven 124 s (primera pasada, la mayoría) + repetición; Objaverse-XL 8 s para 47 archivos
+- **Procedimiento y desviaciones:** Las mallas se leen SIN triangular (Blender exporta OBJ poligonal, sin aplicar modificadores) y el filtro de quads se calcula sobre las caras reales de la componente principal. ⚠️ Cambio de fuente respecto al protocolo (enmienda E-006, propuesta). ⚠️ Poly Haven ocupa 1.06 GB, más de lo estimado (< 1 GB en total). ⚠️ 12 modelos de Poly Haven (rocas y árboles) superan el tope de 60 MB y no se descargaron. ⚠️ La primera URL de Human Base Meshes (blender.org/download/demo/…) devolvió una página HTML; se guardó como `ejecuciones/hbm_descarga_fallida.html` y se usó `download.blender.org`. ⚠️ En Objaverse-XL los archivos se bajan de `raw.githubusercontent.com` en el commit anotado (no se clonan repositorios); 3 de 50 dieron HTTP 404; los 47 restantes coinciden con el SHA-256 de las anotaciones. ⚠️ Objaverse-XL/GitHub no tiene las anotaciones de Objaverse++ (calidad, escena, multiobjeto, transparencia) y sus licencias son del repositorio (lote: MIT 41, Apache-2.0 5, BSD-3 2, CC0 2). ⚠️ No se abrieron `.blend` de GitHub. ⚠️ En el lote de Objaverse-XL hay archivos casi idénticos (5 con 167–170 caras y la misma proporción de quads). ⚠️ `umbral_area_principal` = 0.75 sigue tentativo. ⚠️ Muchas mallas de Poly Haven y Human Base Meshes tienen modificadores (p. ej. subdivisión/multirresolución) que no se aplicaron: se mide la malla base.
+- **Resultados crudos:** Pasan todos los filtros: Poly Haven 71/509; Human Base Meshes 11/382; Objaverse-XL/GitHub 3/47 (IC95 Wilson 2.2–17.2 %). Variante informativa, Poly Haven por objeto: 211/2640 objetos de 117 activos → `metricas/fase1_fuentes_quads.csv`, `metricas/fase1_fuentes_quads_resumen.json`, `metricas/fase1_polyhaven_por_objeto.csv`, `grupos/fuentes_quads_manifiesto.csv` (hashes, licencias, autores)
+- **Fallos y exclusiones:** Descarga: 12 de Poly Haven por tamaño, 3 de Objaverse-XL por 404. Lectura: 1 archivo de Objaverse-XL sin mallas; 18 objetos de Poly Haven con error en la variante por objeto. Ninguna exclusión definitiva todavía
+- **Duración:** ≈ 25 min (descarga + análisis)
 - **Operador:** Claude Code (sesión)
 
 <!-- fin:bitacora -->
@@ -373,6 +386,34 @@ Criterio prefijado: AUC ≥ 0.9 en P vs (N1 ∪ N2) y especificidad ≥ 0.85 en 
 
 Figuras: `analisis/figuras/fase1_proxy_distribuciones.png` (puntos y cajas), `analisis/figuras/fase1_proxy_roc.png`.
 
+**[2026-10-08T15:20-06:00] Entrada nueva (E-006): fuentes con quads conservados** (`metricas/fase1_fuentes_quads.csv`, una fila por malla; resumen `metricas/fase1_fuentes_quads_resumen.json`; manifiesto de originales `grupos/fuentes_quads_manifiesto.csv`). Filtros: área de la componente principal ≥ 0.75 (tentativo); manifold o reparable (E95 ≤ 1e-4); quads/caras de la principal > 0.8; caras poligonales de la principal en [1,000, 30,000]. Las columnas intermedias son conteos independientes (no acumulativos).
+
+| fuente              |   n |   errores de lectura |   área principal ≥ 0.75 |   reparación aceptada |   quads > 0.8 |   caras en [1k, 30k] |   pasan todo | rendimiento   | IC95 Wilson    |   mediana prop. quads |
+|:--------------------|----:|---------------------:|------------------------:|----------------------:|--------------:|---------------------:|-------------:|:--------------|:---------------|----------------------:|
+| human_base_meshes   | 382 |                    0 |                     377 |                   380 |           382 |                   11 |           11 | 2.9 %         | [1.6, 5.1] %   |                1      |
+| objaverse_xl_github |  47 |                    1 |                      29 |                    45 |            13 |                   15 |            3 | 6.4 %         | [2.2, 17.2] %  |                0      |
+| polyhaven           | 509 |                    0 |                     167 |                   489 |           340 |                  234 |           71 | 13.9 %        | [11.2, 17.2] % |                0.9229 |
+
+Motivo de rechazo (primer filtro que falla, en el orden anterior):
+
+| fuente              |   número de caras |   área de la componente principal |   no manifold ni reparable sin cambiar la forma |   proporción de quads |   error de lectura |
+|:--------------------|------------------:|----------------------------------:|------------------------------------------------:|----------------------:|-------------------:|
+| human_base_meshes   |               364 |                                 5 |                                               2 |                     0 |                  0 |
+| objaverse_xl_github |                 3 |                                17 |                                               1 |                    22 |                  1 |
+| polyhaven           |                20 |                               342 |                                               4 |                    72 |                  0 |
+
+Embudo de Objaverse-XL (`metricas/fase1_xl_embudo.json`): GitHub 5,236,361 → `.obj`/`.fbx` 3,129,802 → con licencia permisiva 286,180 (MIT 225,998; Apache-2.0 31,822; CC0 12,286; Unlicense 8,430; BSD-3 5,048; BSD-2 2,166; CC-BY 430).
+
+Estimación para Objaverse-XL/GitHub a partir del rendimiento del lote (3/47; tamaño medio de archivo 0.73 MB; no incluye las mallas de Poly Haven ni duplicados):
+
+|   mallas finales |   archivos a descargar (estimado) | intervalo (IC95 del rendimiento)   |   disco estimado (GB) |
+|-----------------:|----------------------------------:|:-----------------------------------|----------------------:|
+|              500 |                              7833 | 2,913 – 22,784                     |                   5.7 |
+|             1000 |                             15667 | 5,827 – 45,568                     |                  11.4 |
+|             1500 |                             23500 | 8,740 – 68,352                     |                  17.2 |
+
+Variante informativa, Poly Haven por objeto (`metricas/fase1_polyhaven_por_objeto.csv`): 211 de 2640 objetos pasan, repartidos en 117 de 509 activos.
+
 <!-- fin:fase1 -->
 
 ### Fase 2: Etiquetas y mapas
@@ -445,6 +486,18 @@ Figuras: `analisis/figuras/fase1_proxy_distribuciones.png` (puntos y cajas), `an
 | `src/blender/generar_quads_sinteticos.py` | Python (Blender) | 1 (C3) | generador del grupo P2 | `db686dff53d01d68245a9a0108c4966c6c5833aced4d3410c726d6de7e016653` |
 | `src/piloto/estadistica.py` | Python | 1 (C3) | AUC, Youden, bootstrap, Wilson | `0aab118c5fef953ed0c6169459bf258139a5deacb916212479159dab3871b8c2` |
 | `derivados/fase1/proxy/P2/manifiesto.json` | JSON | 1 (C3) | recetas y conteos de las 20 sintéticas (no versionado) | `be3255559edd5b8b94fcb4c6af98afb24cf81774686f02771e46abc7d5333428` |
+| `config/fase1_fuentes_quads.yaml` | YAML | 1 (E-006) | fuentes y filtros (E-006) | `e6fbd05b55b1ff727e44f4912f91756096a38b105ffa418fb841069d1f9d4321` |
+| `grupos/fuentes_quads_manifiesto.csv` | CSV | 1 (E-006) | originales descargados: hash, licencia, autor, URL | `d33f42a3303862f8074138a478860f5efa21f1eb090102a2ec8e7d15e3c7f3ab` |
+| `metricas/fase1_fuentes_quads.csv` | CSV | 1 (E-006) | filtros por malla, 3 fuentes | `31918bc21840d05340f88df41309062bf4277db7ba7ad92bb2aa028f6493ae9a` |
+| `metricas/fase1_fuentes_quads_resumen.json` | JSON | 1 (E-006) | rendimiento por fuente | `aecce1c3dd17e33560b650769744a5201005862157e9704083c041e4520fc410` |
+| `metricas/fase1_polyhaven_por_objeto.csv` | CSV | 1 (E-006) | variante por objeto | `97a9dde3ca430d5d622e5da789322c5372215a706bc219a99aa6605b4d56398d` |
+| `metricas/fase1_polyhaven_por_objeto_resumen.json` | JSON | 1 (E-006) | resumen de la variante | `462c50ad7da7f85d370870c93e1b87334586693c9b7c30d9a4ec13daa5809865` |
+| `metricas/fase1_xl_embudo.json` | JSON | 1 (E-006) | embudo de Objaverse-XL | `0ffcd532e3b1b9b578518960cbe1920f5a50bc91fbba6a97fc86bca7d7a3b40d` |
+| `src/piloto/poligonal.py` | Python | 1 (E-006) | flujo para mallas poligonales | `8cdf6e20b61b4363d88ffa10d701d3c16b7961fce0577ec611b609a06958d1a6` |
+| `src/blender/importar_poligonal.py` | Python (Blender) | 1 (E-006) | importación sin triangular | `31f957d21ae3e26fa915dae9c2b28c5dce954498ab1aa6f42e8a5d03c19eba72` |
+| `scripts/fase1_fuentes_descarga.py` | Python | 1 (E-006) | descarga | `a35ac2c7a85dc50f151544c327a3383002c9fea80496de6118a4f42f34273bb2` |
+| `scripts/fase1_fuentes_analisis.py` | Python | 1 (E-006) | análisis | `73c33697df2a6c4563a5d7b3ee25601b0a391ed28c4cac8dfdab16bc0423c45d` |
+| `originales/polyhaven/assets_api.json` | JSON | 1 (E-006) | respuesta de la API de Poly Haven | `3ef364312ad76ac3b61fd5f4c2ae87015f013a226ec5770e5b1f27ca791e7d0d` |
 <!-- fin:inventario -->
 
 ## 4. Pendientes y preguntas abiertas
@@ -468,5 +521,10 @@ Figuras: `analisis/figuras/fase1_proxy_distribuciones.png` (puntos y cajas), `an
 - [2026-10-06T16:58-06:00] **Pendiente: repetir la calibración con mallas quad reales** (P1 en `referencias/control_quads/`, u otro dataset que conserve quads), anunciado por Iván.
 - [2026-10-06T16:58-06:00] **Sigue abierto:** `umbral_area_principal` (tentativo 0.75) y cómo contar "caras entre 1k y 30k".
 - [2026-10-06T16:58-06:00] **Nota de Iván (2026-10-06):** el objetivo de la retopología es un resultado final en quads. El remallador del piloto (`remesh_sizing`) produce triángulos; cómo y dónde entra la etapa de quads en el piloto está sin decidir.
+
+- [2026-10-08T15:20-06:00] **E-006 pendiente de aprobación:** sustituir Objaverse 1.0/++ por Poly Haven + Human Base Meshes + Objaverse-XL/GitHub. Decisiones concretas: (a) admitir licencias permisivas de GitHub (MIT, Apache-2.0, BSD, Unlicense) además de CC0/CC-BY; (b) aceptar que no hay filtro de calidad/escena/transparencia de Objaverse++ en esa fuente; (c) tamaño de la descarga masiva; (d) si Poly Haven se toma por activo (71) o por objeto (211).
+- [2026-10-08T15:20-06:00] **Resuelto por E-006 (si se aprueba):** el conteo de "caras entre 1k y 30k" se hace sobre caras poligonales reales; el proxy de quads (E-005) deja de ser necesario.
+- [2026-10-08T15:20-06:00] **Sigue abierto:** `umbral_area_principal` (tentativo 0.75). C5 y C6 se rehacen sobre las fuentes nuevas.
+- [2026-10-08T15:20-06:00] **Nuevo:** decidir si los modificadores de subdivisión de Poly Haven / Human Base Meshes se aplican antes de medir (hoy se mide la malla base).
 
 <!-- fin:pendientes -->
