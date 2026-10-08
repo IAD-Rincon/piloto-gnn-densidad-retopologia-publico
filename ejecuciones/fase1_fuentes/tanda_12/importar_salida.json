@@ -1,0 +1,3784 @@
+{
+ "ph_wine_bottles_01": {
+  "objetos_malla": 4,
+  "caras": 14748,
+  "tris": 648,
+  "quads": 14100,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_wooden_axe": {
+  "objetos_malla": 1,
+  "caras": 1709,
+  "tris": 70,
+  "quads": 1639,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_wooden_axe_02": {
+  "objetos_malla": 1,
+  "caras": 1130,
+  "tris": 42,
+  "quads": 1088,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_wooden_axe_03": {
+  "objetos_malla": 1,
+  "caras": 1991,
+  "tris": 96,
+  "quads": 1895,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_wooden_barrels_01": {
+  "objetos_malla": 19,
+  "caras": 18967,
+  "tris": 5006,
+  "quads": 13897,
+  "ngons": 64,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_wooden_bookshelf_worn": {
+  "objetos_malla": 1,
+  "caras": 5510,
+  "tris": 914,
+  "quads": 4596,
+  "ngons": 0,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_wooden_bowl_01": {
+  "objetos_malla": 1,
+  "caras": 14120,
+  "tris": 14118,
+  "quads": 2,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_wooden_bowl_02": {
+  "objetos_malla": 1,
+  "caras": 2333,
+  "tris": 0,
+  "quads": 2333,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_wooden_broom": {
+  "objetos_malla": 3,
+  "caras": 8218,
+  "tris": 2178,
+  "quads": 6040,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_wooden_bucket_01": {
+  "objetos_malla": 2,
+  "caras": 2751,
+  "tris": 387,
+  "quads": 2363,
+  "ngons": 1,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_wooden_bucket_02": {
+  "objetos_malla": 3,
+  "caras": 3995,
+  "tris": 744,
+  "quads": 3247,
+  "ngons": 4,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_wooden_candlestick": {
+  "objetos_malla": 1,
+  "caras": 1664,
+  "tris": 0,
+  "quads": 1664,
+  "ngons": 0,
+  "modificadores": [
+   "SUBSURF"
+  ]
+ },
+ "ph_wooden_crate_01": {
+  "objetos_malla": 3,
+  "caras": 3398,
+  "tris": 224,
+  "quads": 3170,
+  "ngons": 4,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_wooden_crate_02": {
+  "objetos_malla": 2,
+  "caras": 2736,
+  "tris": 304,
+  "quads": 2424,
+  "ngons": 8,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_wooden_cutting_board": {
+  "objetos_malla": 1,
+  "caras": 1802,
+  "tris": 84,
+  "quads": 1718,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_wooden_display_shelves_01": {
+  "objetos_malla": 4,
+  "caras": 1824,
+  "tris": 474,
+  "quads": 1350,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_wooden_hammer_01": {
+  "objetos_malla": 1,
+  "caras": 1839,
+  "tris": 62,
+  "quads": 1776,
+  "ngons": 1,
+  "modificadores": [
+   "NODES",
+   "TRIANGULATE",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_wooden_handle_saber": {
+  "objetos_malla": 1,
+  "caras": 2099,
+  "tris": 171,
+  "quads": 1924,
+  "ngons": 4,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_wooden_ladder": {
+  "objetos_malla": 2,
+  "caras": 5055,
+  "tris": 1618,
+  "quads": 3437,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_wooden_ladder_02": {
+  "objetos_malla": 1,
+  "caras": 3489,
+  "tris": 853,
+  "quads": 2635,
+  "ngons": 1,
+  "modificadores": [
+   "TRIANGULATE",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_wooden_lantern_01": {
+  "objetos_malla": 3,
+  "caras": 4649,
+  "tris": 977,
+  "quads": 3672,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_wooden_military_crate": {
+  "objetos_malla": 3,
+  "caras": 11541,
+  "tris": 96,
+  "quads": 11445,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_wooden_picnic_table": {
+  "objetos_malla": 1,
+  "caras": 5326,
+  "tris": 444,
+  "quads": 4880,
+  "ngons": 2,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_wooden_spoon": {
+  "objetos_malla": 1,
+  "caras": 3288,
+  "tris": 0,
+  "quads": 3288,
+  "ngons": 0,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_wooden_stool_01": {
+  "objetos_malla": 1,
+  "caras": 5767,
+  "tris": 588,
+  "quads": 5179,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_wooden_stool_02": {
+  "objetos_malla": 1,
+  "caras": 5589,
+  "tris": 32,
+  "quads": 5557,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_wooden_table_02": {
+  "objetos_malla": 1,
+  "caras": 110,
+  "tris": 24,
+  "quads": 86,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_worn_metal_rack": {
+  "objetos_malla": 1,
+  "caras": 3126,
+  "tris": 0,
+  "quads": 3062,
+  "ngons": 64,
+  "modificadores": []
+ },
+ "ph_yellow_onion": {
+  "objetos_malla": 1,
+  "caras": 2728,
+  "tris": 12,
+  "quads": 2716,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "hbm": {
+  "objetos": {
+   "GEO_body_male_realistic": {
+    "caras": 10590,
+    "tris": 20,
+    "quads": 10570,
+    "ngons": 0,
+    "modificadores": [
+     "MULTIRES"
+    ]
+   },
+   "GEO_body_male_realistic_eye_L": {
+    "caras": 544,
+    "tris": 0,
+    "quads": 544,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_body_male_realistic_eye_R": {
+    "caras": 544,
+    "tris": 0,
+    "quads": 544,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_body_female_realistic": {
+    "caras": 10590,
+    "tris": 20,
+    "quads": 10570,
+    "ngons": 0,
+    "modificadores": [
+     "MULTIRES"
+    ]
+   },
+   "GEO_body_female_realistic_eye_L": {
+    "caras": 544,
+    "tris": 0,
+    "quads": 544,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_body_female_realistic_eye_R": {
+    "caras": 544,
+    "tris": 0,
+    "quads": 544,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_head_animation_realistic": {
+    "caras": 3234,
+    "tris": 18,
+    "quads": 3206,
+    "ngons": 10,
+    "modificadores": [
+     "MULTIRES"
+    ]
+   },
+   "GEO_head_animation_realistic_iris_L": {
+    "caras": 400,
+    "tris": 0,
+    "quads": 400,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_head_animation_realistic_iris_R": {
+    "caras": 400,
+    "tris": 0,
+    "quads": 400,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_head_animation_realistic_sclera_L": {
+    "caras": 544,
+    "tris": 0,
+    "quads": 544,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_head_animation_realistic_sclera_R": {
+    "caras": 544,
+    "tris": 0,
+    "quads": 544,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_head_sculpting_realistic": {
+    "caras": 3300,
+    "tris": 20,
+    "quads": 3268,
+    "ngons": 12,
+    "modificadores": [
+     "MULTIRES"
+    ]
+   },
+   "GEO_head_sculpting_realistic_iris_R": {
+    "caras": 400,
+    "tris": 0,
+    "quads": 400,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_head_sculpting_realistic_sclera_L": {
+    "caras": 544,
+    "tris": 0,
+    "quads": 544,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_head_sculpting_realistic_sclera_R": {
+    "caras": 544,
+    "tris": 0,
+    "quads": 544,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_head_sculpting_realistic_iris_L": {
+    "caras": 400,
+    "tris": 0,
+    "quads": 400,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_skeletion_spine_lumbar_l5": {
+    "caras": 241,
+    "tris": 0,
+    "quads": 241,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_metacarpal_thumb_L": {
+    "caras": 98,
+    "tris": 0,
+    "quads": 98,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_foot_talus_L": {
+    "caras": 137,
+    "tris": 0,
+    "quads": 137,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_middle_index_L": {
+    "caras": 100,
+    "tris": 0,
+    "quads": 100,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_middle_little_L": {
+    "caras": 100,
+    "tris": 0,
+    "quads": 100,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_middle_ring_L": {
+    "caras": 100,
+    "tris": 0,
+    "quads": 100,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_middle_middle_L": {
+    "caras": 100,
+    "tris": 0,
+    "quads": 100,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_foot_center_L": {
+    "caras": 245,
+    "tris": 0,
+    "quads": 245,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_metatarsal_1_L": {
+    "caras": 140,
+    "tris": 0,
+    "quads": 140,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_thoracic_9": {
+    "caras": 247,
+    "tris": 0,
+    "quads": 247,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_thoracic_8": {
+    "caras": 247,
+    "tris": 0,
+    "quads": 247,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_thoracic_6": {
+    "caras": 247,
+    "tris": 0,
+    "quads": 247,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_thoracic_7": {
+    "caras": 247,
+    "tris": 0,
+    "quads": 247,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_thoracic_2": {
+    "caras": 254,
+    "tris": 0,
+    "quads": 254,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_thoracic_t3": {
+    "caras": 254,
+    "tris": 0,
+    "quads": 254,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_thoracic_4": {
+    "caras": 254,
+    "tris": 0,
+    "quads": 254,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_thoracic_5": {
+    "caras": 254,
+    "tris": 0,
+    "quads": 254,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_leg_femur_L": {
+    "caras": 289,
+    "tris": 0,
+    "quads": 289,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_cervical_c7": {
+    "caras": 289,
+    "tris": 0,
+    "quads": 289,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_cervical_c3": {
+    "caras": 289,
+    "tris": 0,
+    "quads": 289,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_cervical_c4": {
+    "caras": 289,
+    "tris": 0,
+    "quads": 289,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_cervical_c5": {
+    "caras": 289,
+    "tris": 0,
+    "quads": 289,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_cervical_c6": {
+    "caras": 289,
+    "tris": 0,
+    "quads": 289,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_thoracic_t1": {
+    "caras": 254,
+    "tris": 0,
+    "quads": 254,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_thoracic_10": {
+    "caras": 247,
+    "tris": 0,
+    "quads": 247,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_distal_thumb_L": {
+    "caras": 64,
+    "tris": 0,
+    "quads": 64,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_distal_index_L": {
+    "caras": 64,
+    "tris": 0,
+    "quads": 64,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_distal_little_L": {
+    "caras": 64,
+    "tris": 0,
+    "quads": 64,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_distal_ring_L": {
+    "caras": 64,
+    "tris": 0,
+    "quads": 64,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_distal_middle_L": {
+    "caras": 64,
+    "tris": 0,
+    "quads": 64,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_metacarpal_index_L": {
+    "caras": 84,
+    "tris": 0,
+    "quads": 84,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_metacarpal_little_L": {
+    "caras": 84,
+    "tris": 0,
+    "quads": 84,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_metacarpal_ring_L": {
+    "caras": 84,
+    "tris": 0,
+    "quads": 84,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_metacarpal_middle_L": {
+    "caras": 84,
+    "tris": 0,
+    "quads": 84,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_middle_5_L": {
+    "caras": 52,
+    "tris": 0,
+    "quads": 52,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_middle_4_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_middle_3_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_middle_2_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_metatarsal_2_L": {
+    "caras": 105,
+    "tris": 0,
+    "quads": 105,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_metatarsal_5_L": {
+    "caras": 97,
+    "tris": 0,
+    "quads": 97,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_distal_5_L": {
+    "caras": 62,
+    "tris": 0,
+    "quads": 62,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_distal_4_L": {
+    "caras": 62,
+    "tris": 0,
+    "quads": 62,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_distal_3_L": {
+    "caras": 62,
+    "tris": 0,
+    "quads": 62,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_distal_2_L": {
+    "caras": 62,
+    "tris": 0,
+    "quads": 62,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_hip": {
+    "caras": 648,
+    "tris": 0,
+    "quads": 648,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_proximal_thumb_L": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_proximal_index_L": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_proximal_little_L": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_proximal_ring_L": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_proximal_middle_L": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_lumbar_l4_5": {
+    "caras": 50,
+    "tris": 0,
+    "quads": 50,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_lumbar_l3_5": {
+    "caras": 50,
+    "tris": 0,
+    "quads": 50,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_lumbar_l2_5": {
+    "caras": 50,
+    "tris": 0,
+    "quads": 50,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_lumbar_l1_5": {
+    "caras": 50,
+    "tris": 0,
+    "quads": 50,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_proximal_5_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_proximal_4_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_proximal_3_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_proximal_2_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_lumbar_l3": {
+    "caras": 238,
+    "tris": 0,
+    "quads": 238,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_lumbar_l2": {
+    "caras": 238,
+    "tris": 0,
+    "quads": 238,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_lumbar_l1": {
+    "caras": 238,
+    "tris": 0,
+    "quads": 238,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_metatarsal_4_L": {
+    "caras": 105,
+    "tris": 0,
+    "quads": 105,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_metatarsal_3_L": {
+    "caras": 105,
+    "tris": 0,
+    "quads": 105,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_hand_center_L": {
+    "caras": 516,
+    "tris": 0,
+    "quads": 516,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_arm_humerus_L": {
+    "caras": 335,
+    "tris": 0,
+    "quads": 335,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_leg_fibula_L": {
+    "caras": 100,
+    "tris": 0,
+    "quads": 100,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_cervical_c1": {
+    "caras": 172,
+    "tris": 0,
+    "quads": 172,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_cervical_c2": {
+    "caras": 279,
+    "tris": 0,
+    "quads": 279,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_thoracic_t12": {
+    "caras": 247,
+    "tris": 0,
+    "quads": 247,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_thoracic_t11": {
+    "caras": 247,
+    "tris": 0,
+    "quads": 247,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_spine_lumbar_l4": {
+    "caras": 238,
+    "tris": 0,
+    "quads": 238,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_ripcage": {
+    "caras": 2084,
+    "tris": 0,
+    "quads": 2084,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_shoulder_scapula_L": {
+    "caras": 382,
+    "tris": 0,
+    "quads": 382,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_skull": {
+    "caras": 11634,
+    "tris": 0,
+    "quads": 11634,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_arm_radius_L": {
+    "caras": 176,
+    "tris": 0,
+    "quads": 176,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_proximal_1_L": {
+    "caras": 92,
+    "tris": 0,
+    "quads": 92,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_distal_1_L": {
+    "caras": 62,
+    "tris": 0,
+    "quads": 62,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_clavicle_L": {
+    "caras": 76,
+    "tris": 0,
+    "quads": 76,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_leg_tibula_L": {
+    "caras": 240,
+    "tris": 0,
+    "quads": 240,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_sacral": {
+    "caras": 569,
+    "tris": 0,
+    "quads": 569,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_coccygeal": {
+    "caras": 63,
+    "tris": 0,
+    "quads": 63,
+    "ngons": 0,
+    "modificadores": [
+     "MIRROR",
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_arm_ulna_L": {
+    "caras": 202,
+    "tris": 0,
+    "quads": 202,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_foot_calcaneus_L": {
+    "caras": 83,
+    "tris": 0,
+    "quads": 83,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_leg_patella_L": {
+    "caras": 33,
+    "tris": 0,
+    "quads": 33,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_metacarpal_thumb_R": {
+    "caras": 98,
+    "tris": 0,
+    "quads": 98,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_foot_talus_R": {
+    "caras": 137,
+    "tris": 0,
+    "quads": 137,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_middle_index_R": {
+    "caras": 100,
+    "tris": 0,
+    "quads": 100,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_middle_little_R": {
+    "caras": 100,
+    "tris": 0,
+    "quads": 100,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_middle_ring_R": {
+    "caras": 100,
+    "tris": 0,
+    "quads": 100,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_middle_middle_R": {
+    "caras": 100,
+    "tris": 0,
+    "quads": 100,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_foot_center_R": {
+    "caras": 245,
+    "tris": 0,
+    "quads": 245,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_metatarsal_1_R": {
+    "caras": 140,
+    "tris": 0,
+    "quads": 140,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_leg_femur_R": {
+    "caras": 289,
+    "tris": 0,
+    "quads": 289,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_distal_thumb_R": {
+    "caras": 64,
+    "tris": 0,
+    "quads": 64,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_distal_index_R": {
+    "caras": 64,
+    "tris": 0,
+    "quads": 64,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_distal_little_R": {
+    "caras": 64,
+    "tris": 0,
+    "quads": 64,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_distal_ring_R": {
+    "caras": 64,
+    "tris": 0,
+    "quads": 64,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_distal_middle_R": {
+    "caras": 64,
+    "tris": 0,
+    "quads": 64,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_metacarpal_index_R": {
+    "caras": 84,
+    "tris": 0,
+    "quads": 84,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_metacarpal_little_R": {
+    "caras": 84,
+    "tris": 0,
+    "quads": 84,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_metacarpal_ring_R": {
+    "caras": 84,
+    "tris": 0,
+    "quads": 84,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_metacarpal_middle_R": {
+    "caras": 84,
+    "tris": 0,
+    "quads": 84,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_middle_5_R": {
+    "caras": 52,
+    "tris": 0,
+    "quads": 52,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_middle_4_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_middle_3_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_middle_2_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_metatarsal_2_R": {
+    "caras": 105,
+    "tris": 0,
+    "quads": 105,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_metatarsal_5_R": {
+    "caras": 97,
+    "tris": 0,
+    "quads": 97,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_distal_5_R": {
+    "caras": 62,
+    "tris": 0,
+    "quads": 62,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_distal_4_R": {
+    "caras": 62,
+    "tris": 0,
+    "quads": 62,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_distal_3_R": {
+    "caras": 62,
+    "tris": 0,
+    "quads": 62,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_distal_2_R": {
+    "caras": 62,
+    "tris": 0,
+    "quads": 62,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_proximal_thumb_R": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_proximal_index_R": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_proximal_little_R": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_proximal_ring_R": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_proximal_middle_R": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_proximal_5_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_proximal_4_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_proximal_3_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_proximal_2_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_metatarsal_4_R": {
+    "caras": 105,
+    "tris": 0,
+    "quads": 105,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_metatarsal_3_R": {
+    "caras": 105,
+    "tris": 0,
+    "quads": 105,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_hand_center_R": {
+    "caras": 516,
+    "tris": 0,
+    "quads": 516,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_arm_humerus_R": {
+    "caras": 335,
+    "tris": 0,
+    "quads": 335,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_leg_fibula_R": {
+    "caras": 100,
+    "tris": 0,
+    "quads": 100,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_shoulder_scapula_R": {
+    "caras": 382,
+    "tris": 0,
+    "quads": 382,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_arm_radius_R": {
+    "caras": 176,
+    "tris": 0,
+    "quads": 176,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_proximal_1_R": {
+    "caras": 92,
+    "tris": 0,
+    "quads": 92,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_distal_1_R": {
+    "caras": 62,
+    "tris": 0,
+    "quads": 62,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_clavicle_R": {
+    "caras": 76,
+    "tris": 0,
+    "quads": 76,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_leg_tibula_R": {
+    "caras": 240,
+    "tris": 0,
+    "quads": 240,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_arm_ulna_R": {
+    "caras": 202,
+    "tris": 0,
+    "quads": 202,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_foot_calcaneus_R": {
+    "caras": 83,
+    "tris": 0,
+    "quads": 83,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_skeletion_leg_patella_R": {
+    "caras": 33,
+    "tris": 0,
+    "quads": 33,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "Eye___Realistic": {
+    "caras": 944,
+    "tris": 0,
+    "quads": 944,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "Skull___Realistic": {
+    "caras": 11634,
+    "tris": 0,
+    "quads": 11634,
+    "ngons": 0,
+    "modificadores": [
+     "MULTIRES"
+    ]
+   },
+   "Jaw___Realistic": {
+    "caras": 5058,
+    "tris": 4,
+    "quads": 5002,
+    "ngons": 52,
+    "modificadores": []
+   },
+   "Hand____Realistic": {
+    "caras": 820,
+    "tris": 0,
+    "quads": 819,
+    "ngons": 1,
+    "modificadores": [
+     "MULTIRES"
+    ]
+   },
+   "Foot___Realistic": {
+    "caras": 1481,
+    "tris": 0,
+    "quads": 1480,
+    "ngons": 1,
+    "modificadores": [
+     "MULTIRES"
+    ]
+   },
+   "Skull___Planar": {
+    "caras": 898,
+    "tris": 0,
+    "quads": 898,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "Head___Planar": {
+    "caras": 316,
+    "tris": 0,
+    "quads": 316,
+    "ngons": 0,
+    "modificadores": [
+     "MULTIRES"
+    ]
+   },
+   "GEO_body_male_stylized": {
+    "caras": 12500,
+    "tris": 0,
+    "quads": 12500,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_body_male_stylized_eye_L": {
+    "caras": 832,
+    "tris": 64,
+    "quads": 768,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_body_male_stylized_eye_R": {
+    "caras": 832,
+    "tris": 64,
+    "quads": 768,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_body_female_stylized": {
+    "caras": 12500,
+    "tris": 0,
+    "quads": 12500,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_body_female_stylized_eye_L": {
+    "caras": 832,
+    "tris": 64,
+    "quads": 768,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_body_female_stylized_eye_R": {
+    "caras": 832,
+    "tris": 64,
+    "quads": 768,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_head_stylized": {
+    "caras": 4134,
+    "tris": 36,
+    "quads": 4098,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_head_stylized_eye_L": {
+    "caras": 832,
+    "tris": 64,
+    "quads": 768,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_head_stylized_eye_R": {
+    "caras": 832,
+    "tris": 64,
+    "quads": 768,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "Eye___Stylized": {
+    "caras": 832,
+    "tris": 64,
+    "quads": 768,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "Foot___Stylized_": {
+    "caras": 798,
+    "tris": 28,
+    "quads": 770,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "Hand___Stylized_": {
+    "caras": 880,
+    "tris": 22,
+    "quads": 858,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "Jaw___Stylized_": {
+    "caras": 6308,
+    "tris": 0,
+    "quads": 6308,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GEO_neck_male_primitive_stylized": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_shoulder_male_primitive_stylized_L": {
+    "caras": 32,
+    "tris": 0,
+    "quads": 32,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_belly_male_primitive_stylized": {
+    "caras": 76,
+    "tris": 0,
+    "quads": 76,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_leg_upper_male_primitive_stylized_L": {
+    "caras": 64,
+    "tris": 0,
+    "quads": 64,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_hand_male_primitive_stylized_L": {
+    "caras": 111,
+    "tris": 0,
+    "quads": 111,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_arm_lower_male_primitive_stylized_L": {
+    "caras": 40,
+    "tris": 0,
+    "quads": 40,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_big_male_primitive_stylized_L": {
+    "caras": 40,
+    "tris": 0,
+    "quads": 40,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_leg_lower_male_primitive_stylized_L": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_chest_male_primitive_stylized": {
+    "caras": 192,
+    "tris": 0,
+    "quads": 192,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_arm_upper_male_primitive_stylized_L": {
+    "caras": 32,
+    "tris": 0,
+    "quads": 32,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_ring_male_primitive_stylized_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_head_male_primitive_stylized": {
+    "caras": 264,
+    "tris": 0,
+    "quads": 264,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eyelid_upper_male_primitive_stylized_L": {
+    "caras": 129,
+    "tris": 0,
+    "quads": 129,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eye_male_primitive_stylized_L": {
+    "caras": 176,
+    "tris": 32,
+    "quads": 144,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_nose_bridge_male_primitive_stylized": {
+    "caras": 108,
+    "tris": 0,
+    "quads": 108,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_ear_male_primitive_stylized_L": {
+    "caras": 94,
+    "tris": 0,
+    "quads": 94,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eyelid_lower_male_primitive_stylized_L": {
+    "caras": 96,
+    "tris": 0,
+    "quads": 96,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_nose_male_primitive_stylized": {
+    "caras": 196,
+    "tris": 4,
+    "quads": 190,
+    "ngons": 2,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_pinky_male_primitive_stylized_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_thumb_male_primitive_stylized_L": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_index_male_primitive_stylized_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_middle_male_primitive_stylized_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_index_male_primitive_stylized_L": {
+    "caras": 40,
+    "tris": 0,
+    "quads": 40,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_middle_male_primitive_stylized_L": {
+    "caras": 40,
+    "tris": 0,
+    "quads": 40,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_ring_male_primitive_stylized_L": {
+    "caras": 40,
+    "tris": 0,
+    "quads": 40,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_pinky_male_primitive_stylized_L": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_foot_male_primitive_stylized_L": {
+    "caras": 119,
+    "tris": 0,
+    "quads": 119,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_pelvis_male_primitive_stylized": {
+    "caras": 76,
+    "tris": 0,
+    "quads": 76,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eyelid_upper_male_primitive_stylized_R": {
+    "caras": 129,
+    "tris": 0,
+    "quads": 129,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eye_male_primitive_stylized_R": {
+    "caras": 176,
+    "tris": 32,
+    "quads": 144,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_ear_male_primitive_stylized_R": {
+    "caras": 94,
+    "tris": 0,
+    "quads": 94,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eyelid_lower_male_primitive_stylized_R": {
+    "caras": 96,
+    "tris": 0,
+    "quads": 96,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_shoulder_male_primitive_stylized_R": {
+    "caras": 32,
+    "tris": 0,
+    "quads": 32,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_hand_male_primitive_stylized_R": {
+    "caras": 111,
+    "tris": 0,
+    "quads": 111,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_arm_lower_male_primitive_stylized_R": {
+    "caras": 40,
+    "tris": 0,
+    "quads": 40,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_arm_upper_male_primitive_stylized_R": {
+    "caras": 32,
+    "tris": 0,
+    "quads": 32,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_ring_male_primitive_stylized_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_pinky_male_primitive_stylized_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_thumb_male_primitive_stylized_R": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_index_male_primitive_stylized_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_middle_male_primitive_stylized_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_leg_upper_male_primitive_stylized_R": {
+    "caras": 64,
+    "tris": 0,
+    "quads": 64,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_big_male_primitive_stylized_R": {
+    "caras": 40,
+    "tris": 0,
+    "quads": 40,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_leg_lower_male_primitive_stylized_R": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_index_male_primitive_stylized_R": {
+    "caras": 40,
+    "tris": 0,
+    "quads": 40,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_middle_male_primitive_stylized_R": {
+    "caras": 40,
+    "tris": 0,
+    "quads": 40,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_ring_male_primitive_stylized_R": {
+    "caras": 40,
+    "tris": 0,
+    "quads": 40,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_pinky_male_primitive_stylized_R": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_foot_male_primitive_stylized_R": {
+    "caras": 119,
+    "tris": 0,
+    "quads": 119,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_neck_female_primitive_stylized": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_leg_upper_female_primitive_stylized_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_breast_female_primitive_stylized_L": {
+    "caras": 50,
+    "tris": 0,
+    "quads": 50,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_shoulder_female_primitive_stylized_L": {
+    "caras": 42,
+    "tris": 0,
+    "quads": 42,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_arm_upper_female_primitive_stylized_L": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_big_female_primitive_stylized_L": {
+    "caras": 40,
+    "tris": 0,
+    "quads": 40,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_pelvis_female_primitive_stylized": {
+    "caras": 180,
+    "tris": 0,
+    "quads": 180,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_hand_female_primitive_stylized_L": {
+    "caras": 111,
+    "tris": 0,
+    "quads": 111,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_belly_female_primitive_stylized": {
+    "caras": 180,
+    "tris": 0,
+    "quads": 180,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_leg_lower_female_primitive_stylized_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_chest_female_primitive_stylized": {
+    "caras": 192,
+    "tris": 0,
+    "quads": 192,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_ring_female_primitive_stylized_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_arm_lower_female_primitive_stylized_L": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_head_female_primitive_stylized": {
+    "caras": 264,
+    "tris": 0,
+    "quads": 264,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_nose_bridge_female_primitive_stylized": {
+    "caras": 52,
+    "tris": 0,
+    "quads": 52,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eye_female_primitive_stylized_L": {
+    "caras": 176,
+    "tris": 32,
+    "quads": 144,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eyelid_upper_female_primitive_stylized_L": {
+    "caras": 129,
+    "tris": 0,
+    "quads": 129,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eyelid_lower_female_primitive_stylized_L": {
+    "caras": 96,
+    "tris": 0,
+    "quads": 96,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_nose_female_primitive_stylized": {
+    "caras": 190,
+    "tris": 0,
+    "quads": 190,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_middle_female_primitive_stylized_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_thumb_female_primitive_stylized_L": {
+    "caras": 58,
+    "tris": 2,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_index_female_primitive_stylized_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_pinky_female_primitive_stylized_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_index_female_primitive_stylized_L": {
+    "caras": 40,
+    "tris": 0,
+    "quads": 40,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_middle_female_primitive_stylized_L": {
+    "caras": 40,
+    "tris": 0,
+    "quads": 40,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_ring_female_primitive_stylized_L": {
+    "caras": 40,
+    "tris": 0,
+    "quads": 40,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_pinky_female_primitive_stylized_L": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_foot_female_primitive_stylized_L": {
+    "caras": 119,
+    "tris": 0,
+    "quads": 119,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_ear_female_primitive_stylized_L": {
+    "caras": 94,
+    "tris": 0,
+    "quads": 94,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_breast_female_primitive_stylized_R": {
+    "caras": 50,
+    "tris": 0,
+    "quads": 50,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eye_female_primitive_stylized_R": {
+    "caras": 176,
+    "tris": 32,
+    "quads": 144,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eyelid_upper_female_primitive_stylized_R": {
+    "caras": 129,
+    "tris": 0,
+    "quads": 129,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eyelid_lower_female_primitive_stylized_R": {
+    "caras": 96,
+    "tris": 0,
+    "quads": 96,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_ear_female_primitive_stylized_R": {
+    "caras": 94,
+    "tris": 0,
+    "quads": 94,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_leg_upper_female_primitive_stylized_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_shoulder_female_primitive_stylized_R": {
+    "caras": 42,
+    "tris": 0,
+    "quads": 42,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_arm_upper_female_primitive_stylized_R": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_big_female_primitive_stylized_R": {
+    "caras": 40,
+    "tris": 0,
+    "quads": 40,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_hand_female_primitive_stylized_R": {
+    "caras": 111,
+    "tris": 0,
+    "quads": 111,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_leg_lower_female_primitive_stylized_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_ring_female_primitive_stylized_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_arm_lower_female_primitive_stylized_R": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_middle_female_primitive_stylized_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_thumb_female_primitive_stylized_R": {
+    "caras": 58,
+    "tris": 2,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_index_female_primitive_stylized_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_pinky_female_primitive_stylized_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_index_female_primitive_stylized_R": {
+    "caras": 40,
+    "tris": 0,
+    "quads": 40,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_middle_female_primitive_stylized_R": {
+    "caras": 40,
+    "tris": 0,
+    "quads": 40,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_ring_female_primitive_stylized_R": {
+    "caras": 40,
+    "tris": 0,
+    "quads": 40,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_pinky_female_primitive_stylized_R": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_foot_female_primitive_stylized_R": {
+    "caras": 119,
+    "tris": 0,
+    "quads": 119,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_breasts_primitive_female_realistic": {
+    "caras": 100,
+    "tris": 0,
+    "quads": 100,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_leg_lower_primitive_female_realistic_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_leg_upper_primitive_female_realistic_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_belly_primitive_female_realistic": {
+    "caras": 180,
+    "tris": 0,
+    "quads": 180,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_big_primitive_female_realistic_L": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_shoulder_primitive_female_realistic_L": {
+    "caras": 42,
+    "tris": 0,
+    "quads": 42,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_ring_primitive_female_realistic_L": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_arm_lower_primitive_female_realistic_L": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_hand_primitive_female_realistic_L": {
+    "caras": 111,
+    "tris": 0,
+    "quads": 111,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_chest_primitive_female_realistic": {
+    "caras": 192,
+    "tris": 0,
+    "quads": 192,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_arm_upper_primitive_female_realistic_L": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_pelvis_female_primitive_realistic": {
+    "caras": 180,
+    "tris": 0,
+    "quads": 180,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_neck_primitive_female_realistic": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_head_primitive_female_realistic": {
+    "caras": 264,
+    "tris": 0,
+    "quads": 264,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eye_primitve_female_realistic_L": {
+    "caras": 176,
+    "tris": 32,
+    "quads": 144,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_nose_bridge_primitve_female_realistic": {
+    "caras": 108,
+    "tris": 0,
+    "quads": 108,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_ear_primitve_female_realistic_L": {
+    "caras": 94,
+    "tris": 0,
+    "quads": 94,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eyelid_lower_primitve_female_realistic_L": {
+    "caras": 96,
+    "tris": 0,
+    "quads": 96,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eyelid_upper_primitve_female_realistic_L": {
+    "caras": 129,
+    "tris": 0,
+    "quads": 129,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_nose_primitve_female_realistic": {
+    "caras": 190,
+    "tris": 0,
+    "quads": 190,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_pinky_primitive_female_realistic_L": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_thumb_primitive_female_realistic_L": {
+    "caras": 64,
+    "tris": 0,
+    "quads": 64,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_index_primitive_female_realistic_L": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_middle_primitive_female_realistic_L": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_index_primitive_female_realistic_L": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_ring_primitive_female_realistic_L": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_pinky_primitive_female_realistic_L": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_middle_primitive_female_realistic_L": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_foot_primitive_female_realistic_L": {
+    "caras": 119,
+    "tris": 0,
+    "quads": 119,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_leg_lower_primitive_female_realistic_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_leg_upper_primitive_female_realistic_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_big_primitive_female_realistic_R": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eye_primitve_female_realistic_R": {
+    "caras": 176,
+    "tris": 32,
+    "quads": 144,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_ear_primitve_female_realistic_R": {
+    "caras": 94,
+    "tris": 0,
+    "quads": 94,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eyelid_lower_primitve_female_realistic_R": {
+    "caras": 96,
+    "tris": 0,
+    "quads": 96,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eyelid_upper_primitve_female_realistic_R": {
+    "caras": 129,
+    "tris": 0,
+    "quads": 129,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_index_primitive_female_realistic_R": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_ring_primitive_female_realistic_R": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_pinky_primitive_female_realistic_R": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_middle_primitive_female_realistic_R": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_foot_primitive_female_realistic_R": {
+    "caras": 119,
+    "tris": 0,
+    "quads": 119,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_shoulder_primitive_female_realistic_R": {
+    "caras": 42,
+    "tris": 0,
+    "quads": 42,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_ring_primitive_female_realistic_R": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_arm_lower_primitive_female_realistic_R": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_hand_primitive_female_realistic_R": {
+    "caras": 111,
+    "tris": 0,
+    "quads": 111,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_arm_upper_primitive_female_realistic_R": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_pinky_primitive_female_realistic_R": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_thumb_primitive_female_realistic_R": {
+    "caras": 64,
+    "tris": 0,
+    "quads": 64,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_index_primitive_female_realistic_R": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_middle_primitive_female_realistic_R": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_leg_lower_male_primitive_realistic_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_leg_upper_male_primitive_realistic_L": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_belly_male_primitive_realistic": {
+    "caras": 180,
+    "tris": 0,
+    "quads": 180,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_teo_big_male_primitive_realistic_L": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_shoulder_male_primitive_realistic_L": {
+    "caras": 42,
+    "tris": 0,
+    "quads": 42,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_ring_male_primitive_realistic_L": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_arm_lower_male_primitive_realistic_L": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_hand_male_primitive_realistic_L": {
+    "caras": 111,
+    "tris": 0,
+    "quads": 111,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_chest_male_primitive_realistic": {
+    "caras": 192,
+    "tris": 0,
+    "quads": 192,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_arm_upper_male_primitive_realistic_L": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_pelvis_male_primitive_realistic": {
+    "caras": 180,
+    "tris": 0,
+    "quads": 180,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_neck_male_primitive_realistic": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_head_male_primitive_realistic": {
+    "caras": 264,
+    "tris": 0,
+    "quads": 264,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eye_male_primitive_realistic_L": {
+    "caras": 176,
+    "tris": 32,
+    "quads": 144,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_nose_bridge_male_primitive_realistic": {
+    "caras": 108,
+    "tris": 0,
+    "quads": 108,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_ear_male_primitive_realistic_L": {
+    "caras": 94,
+    "tris": 0,
+    "quads": 94,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eyelid_lower_male_primitive_realistic_L": {
+    "caras": 96,
+    "tris": 0,
+    "quads": 96,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eyelid_upper_male_primitive_realistic_L": {
+    "caras": 129,
+    "tris": 0,
+    "quads": 129,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_nose_male_primitive_realistic": {
+    "caras": 190,
+    "tris": 0,
+    "quads": 190,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_pinky_male_primitive_realistic_L": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_thumb_male_primitive_realistic_L": {
+    "caras": 64,
+    "tris": 0,
+    "quads": 64,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_index_male_primitive_realistic_L": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_middle_male_primitive_realistic_L": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_index_male_primitive_realistic_L": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_ring_male_primitive_realistic_L": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_pinky_male_primitive_realistic_L": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_middle_male_primitive_realistic_L": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_foot_005_male_primitive_realistic_L": {
+    "caras": 119,
+    "tris": 0,
+    "quads": 119,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_leg_lower_male_primitive_realistic_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_leg_upper_male_primitive_realistic_R": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_teo_big_male_primitive_realistic_R": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_shoulder_male_primitive_realistic_R": {
+    "caras": 42,
+    "tris": 0,
+    "quads": 42,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_ring_male_primitive_realistic_R": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_arm_lower_male_primitive_realistic_R": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_hand_male_primitive_realistic_R": {
+    "caras": 111,
+    "tris": 0,
+    "quads": 111,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_arm_upper_male_primitive_realistic_R": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eye_male_primitive_realistic_R": {
+    "caras": 176,
+    "tris": 32,
+    "quads": 144,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_ear_male_primitive_realistic_R": {
+    "caras": 94,
+    "tris": 0,
+    "quads": 94,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eyelid_lower_male_primitive_realistic_R": {
+    "caras": 96,
+    "tris": 0,
+    "quads": 96,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eyelid_upper_male_primitive_realistic_R": {
+    "caras": 129,
+    "tris": 0,
+    "quads": 129,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_pinky_male_primitive_realistic_R": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_thumb_male_primitive_realistic_R": {
+    "caras": 64,
+    "tris": 0,
+    "quads": 64,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_index_male_primitive_realistic_R": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_finger_middle_male_primitive_realistic_R": {
+    "caras": 80,
+    "tris": 0,
+    "quads": 80,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_index_male_primitive_realistic_R": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_ring_male_primitive_realistic_R": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_pinky_male_primitive_realistic_R": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_toe_middle_male_primitive_realistic_R": {
+    "caras": 56,
+    "tris": 0,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_foot_005_male_primitive_realistic_R": {
+    "caras": 119,
+    "tris": 0,
+    "quads": 119,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_head_primitve": {
+    "caras": 264,
+    "tris": 0,
+    "quads": 264,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eye_primitve_L": {
+    "caras": 176,
+    "tris": 32,
+    "quads": 144,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_nose_bridge_primitve": {
+    "caras": 108,
+    "tris": 0,
+    "quads": 108,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eyelid_lower_primitve_L": {
+    "caras": 96,
+    "tris": 0,
+    "quads": 96,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eyelid_upper_primitve_L": {
+    "caras": 129,
+    "tris": 0,
+    "quads": 129,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_nose_primitve": {
+    "caras": 190,
+    "tris": 0,
+    "quads": 190,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eye_primitve_R": {
+    "caras": 176,
+    "tris": 32,
+    "quads": 144,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_ear_primitve_R": {
+    "caras": 94,
+    "tris": 0,
+    "quads": 94,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eyelid_lower_primitve_R": {
+    "caras": 96,
+    "tris": 0,
+    "quads": 96,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_eyelid_upper_primitve_R": {
+    "caras": 129,
+    "tris": 0,
+    "quads": 129,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "GEO_ear_primitve_L": {
+    "caras": 94,
+    "tris": 0,
+    "quads": 94,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "Head___Generic_Topology": {
+    "caras": 316,
+    "tris": 0,
+    "quads": 316,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   }
+  }
+ },
+ "xl_2270fb6a6ae8": {
+  "objetos_malla": 1,
+  "caras": 64,
+  "tris": 64,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_2ca7db483f66": {
+  "objetos_malla": 5,
+  "caras": 1903,
+  "tris": 1903,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_5e83109fcf76": {
+  "objetos_malla": 1,
+  "caras": 19916,
+  "tris": 6188,
+  "quads": 13728,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_1e1d01ad1208": {
+  "objetos_malla": 1,
+  "caras": 239,
+  "tris": 16,
+  "quads": 211,
+  "ngons": 12,
+  "modificadores": [
+   "ARMATURE"
+  ]
+ },
+ "xl_3823b9a5815c": {
+  "objetos_malla": 1,
+  "caras": 25994,
+  "tris": 25994,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_cd38a63bd6b2": {
+  "error": "sin mallas"
+ },
+ "xl_0a63da152809": {
+  "objetos_malla": 1,
+  "caras": 3255,
+  "tris": 36,
+  "quads": 3086,
+  "ngons": 133,
+  "modificadores": []
+ },
+ "xl_b65e3e8d2958": {
+  "objetos_malla": 1,
+  "caras": 77,
+  "tris": 10,
+  "quads": 63,
+  "ngons": 4,
+  "modificadores": []
+ },
+ "xl_b9d4a7dd62f7": {
+  "objetos_malla": 1,
+  "caras": 2208,
+  "tris": 2208,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_7171e1a94392": {
+  "objetos_malla": 1,
+  "caras": 167,
+  "tris": 110,
+  "quads": 57,
+  "ngons": 0,
+  "modificadores": []
+ }
+}

@@ -1,0 +1,737 @@
+{
+ "ph_ArmChair_01": {
+  "objetos": {
+   "ArmChair_01": {
+    "caras": 5626,
+    "tris": 5626,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_BarberShopChair_01": {
+  "objetos": {
+   "BarberShopChair_01": {
+    "caras": 2397,
+    "tris": 518,
+    "quads": 1875,
+    "ngons": 4,
+    "modificadores": [
+     "TRIANGULATE"
+    ]
+   }
+  }
+ },
+ "ph_Barrel_01": {
+  "objetos": {
+   "Barrel_01": {
+    "caras": 1398,
+    "tris": 114,
+    "quads": 1284,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_Barrel_02": {
+  "objetos": {
+   "Barrel_02": {
+    "caras": 1376,
+    "tris": 64,
+    "quads": 1312,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_Camera_01": {
+  "objetos": {
+   "Camera_01_strap": {
+    "caras": 4668,
+    "tris": 4668,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "Camera_01": {
+    "caras": 22319,
+    "tris": 22319,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_CashRegister_01": {
+  "objetos": {
+   "CashRegister_01_body": {
+    "caras": 8927,
+    "tris": 8927,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "CashRegister_011_drawer": {
+    "caras": 1000,
+    "tris": 1000,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_Chandelier_01": {
+  "objetos": {
+   "Chandelier_01": {
+    "caras": 26860,
+    "tris": 26860,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": [
+     "TRIANGULATE"
+    ]
+   }
+  }
+ },
+ "ph_Chandelier_02": {
+  "objetos": {
+   "Chandelier_02": {
+    "caras": 10528,
+    "tris": 132,
+    "quads": 10154,
+    "ngons": 242,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_Chandelier_03": {
+  "objetos": {
+   "Chandelier_03": {
+    "caras": 29301,
+    "tris": 29301,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_CheeseBox_01": {
+  "objetos": {
+   "CheeseBox_01": {
+    "caras": 321,
+    "tris": 17,
+    "quads": 291,
+    "ngons": 13,
+    "modificadores": []
+   },
+   "CheeseBox_01_lid": {
+    "caras": 98,
+    "tris": 10,
+    "quads": 88,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_ClassicConsole_01": {
+  "objetos": {
+   "ClassicConsole_01": {
+    "caras": 7558,
+    "tris": 7550,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_ClassicNightstand_01": {
+  "objetos": {
+   "ClassicNightstand_01": {
+    "caras": 2002,
+    "tris": 2002,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_CoffeeCart_01": {
+  "objetos": {
+   "CoffeeCart_01_cart": {
+    "caras": 8970,
+    "tris": 8970,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "CoffeeCart_01_props": {
+    "caras": 16929,
+    "tris": 16929,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "CoffeeCart_01_mugs": {
+    "caras": 1760,
+    "tris": 1760,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_CoffeeTable_01": {
+  "objetos": {
+   "CoffeeTable_01": {
+    "caras": 5388,
+    "tris": 380,
+    "quads": 5000,
+    "ngons": 8,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_Drill_01": {
+  "objetos": {
+   "Drill_01": {
+    "caras": 1564,
+    "tris": 202,
+    "quads": 1362,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_GothicBed_01": {
+  "objetos": {
+   "GothicBed_01": {
+    "caras": 18740,
+    "tris": 18739,
+    "quads": 1,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_GothicCabinet_01": {
+  "objetos": {
+   "GothicCabinet_01_cabinet": {
+    "caras": 3718,
+    "tris": 3718,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GothicCabinet_01_door4": {
+    "caras": 2092,
+    "tris": 2079,
+    "quads": 12,
+    "ngons": 1,
+    "modificadores": []
+   },
+   "GothicCabinet_01_door3": {
+    "caras": 2103,
+    "tris": 2091,
+    "quads": 12,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GothicCabinet_01_door2": {
+    "caras": 2093,
+    "tris": 2081,
+    "quads": 11,
+    "ngons": 1,
+    "modificadores": []
+   },
+   "GothicCabinet_01_door1": {
+    "caras": 2104,
+    "tris": 2093,
+    "quads": 11,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_GothicCommode_01": {
+  "objetos": {
+   "GothicCommode_01": {
+    "caras": 1518,
+    "tris": 1518,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GothicCommode_01_door03": {
+    "caras": 628,
+    "tris": 628,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GothicCommode_01_door02": {
+    "caras": 628,
+    "tris": 628,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "GothicCommode_01_door01": {
+    "caras": 1123,
+    "tris": 1123,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_GreenChair_01": {
+  "objetos": {
+   "GreenChair_01": {
+    "caras": 4213,
+    "tris": 4213,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_Lantern_01": {
+  "objetos": {
+   "Lantern_01": {
+    "caras": 15716,
+    "tris": 624,
+    "quads": 15070,
+    "ngons": 22,
+    "modificadores": []
+   },
+   "Lantern_01_glass": {
+    "caras": 1536,
+    "tris": 0,
+    "quads": 1536,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_Megaphone_01": {
+  "objetos": {
+   "Megaphone_01": {
+    "caras": 15814,
+    "tris": 15814,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_Ottoman_01": {
+  "objetos": {
+   "Ottoman_01": {
+    "caras": 2120,
+    "tris": 0,
+    "quads": 2120,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_Rockingchair_01": {
+  "objetos": {
+   "Rockingchair_01": {
+    "caras": 5962,
+    "tris": 58,
+    "quads": 5904,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_SchoolChair_01": {
+  "objetos": {
+   "SchoolChair_01": {
+    "caras": 2616,
+    "tris": 160,
+    "quads": 2456,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_SchoolDesk_01": {
+  "objetos": {
+   "SchoolDesk_01": {
+    "caras": 2273,
+    "tris": 388,
+    "quads": 1881,
+    "ngons": 4,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_Shelf_01": {
+  "objetos": {
+   "Shelf_01": {
+    "caras": 91,
+    "tris": 0,
+    "quads": 91,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_Sofa_01": {
+  "objetos": {
+   "Sofa_01": {
+    "caras": 4100,
+    "tris": 4099,
+    "quads": 1,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_Television_01": {
+  "objetos": {
+   "Television_01": {
+    "caras": 1027,
+    "tris": 238,
+    "quads": 772,
+    "ngons": 17,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_Ukulele_01": {
+  "objetos": {
+   "Ukulele_01": {
+    "caras": 5317,
+    "tris": 1724,
+    "quads": 3591,
+    "ngons": 2,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_WetFloorSign_01": {
+  "objetos": {
+   "WetFloorSign_01": {
+    "caras": 136,
+    "tris": 44,
+    "quads": 92,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_WoodenChair_01": {
+  "objetos": {
+   "WoodenChair_01": {
+    "caras": 11564,
+    "tris": 3230,
+    "quads": 8253,
+    "ngons": 81,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_WoodenTable_01": {
+  "objetos": {
+   "WoodenTable_01": {
+    "caras": 587,
+    "tris": 222,
+    "quads": 365,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_WoodenTable_02": {
+  "objetos": {
+   "WoodenTable_02": {
+    "caras": 920,
+    "tris": 326,
+    "quads": 594,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_WoodenTable_03": {
+  "objetos": {
+   "WoodenTable_03_drawer02": {
+    "caras": 91,
+    "tris": 0,
+    "quads": 89,
+    "ngons": 2,
+    "modificadores": []
+   },
+   "WoodenTable_03_door": {
+    "caras": 131,
+    "tris": 2,
+    "quads": 124,
+    "ngons": 5,
+    "modificadores": []
+   },
+   "WoodenTable_03_body": {
+    "caras": 644,
+    "tris": 62,
+    "quads": 582,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "WoodenTable_03_drawer04": {
+    "caras": 91,
+    "tris": 0,
+    "quads": 89,
+    "ngons": 2,
+    "modificadores": []
+   },
+   "WoodenTable_03_drawer03": {
+    "caras": 91,
+    "tris": 0,
+    "quads": 89,
+    "ngons": 2,
+    "modificadores": []
+   },
+   "WoodenTable_03_drawer01": {
+    "caras": 91,
+    "tris": 0,
+    "quads": 89,
+    "ngons": 2,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_adjustable_wrench": {
+  "objetos": {
+   "adjustable_wrench_jaw": {
+    "caras": 1023,
+    "tris": 156,
+    "quads": 867,
+    "ngons": 0,
+    "modificadores": [
+     "TRIANGULATE",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "adjustable_wrench_nut": {
+    "caras": 160,
+    "tris": 64,
+    "quads": 96,
+    "ngons": 0,
+    "modificadores": [
+     "TRIANGULATE"
+    ]
+   },
+   "adjustable_wrench": {
+    "caras": 1835,
+    "tris": 426,
+    "quads": 1409,
+    "ngons": 0,
+    "modificadores": [
+     "TRIANGULATE"
+    ]
+   }
+  }
+ },
+ "ph_alarm_clock_01": {
+  "objetos": {
+   "alarm_clock_01": {
+    "caras": 4115,
+    "tris": 394,
+    "quads": 3720,
+    "ngons": 1,
+    "modificadores": [
+     "ARMATURE",
+     "TRIANGULATE",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "alarm_clock_01_hour_hand": {
+    "caras": 100,
+    "tris": 0,
+    "quads": 100,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE",
+     "NODES",
+     "TRIANGULATE",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "alarm_clock_01_minute_hand": {
+    "caras": 76,
+    "tris": 0,
+    "quads": 76,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE",
+     "NODES",
+     "TRIANGULATE",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "alarm_clock_01_second_hand": {
+    "caras": 37,
+    "tris": 1,
+    "quads": 36,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE",
+     "NODES",
+     "TRIANGULATE",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "alarm_clock_01_glass": {
+    "caras": 384,
+    "tris": 48,
+    "quads": 336,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE",
+     "TRIANGULATE",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_all_purpose_cleaner": {
+  "objetos": {
+   "all_purpose_cleaner": {
+    "caras": 2312,
+    "tris": 0,
+    "quads": 2312,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_american_football": {
+  "objetos": {
+   "american_football": {
+    "caras": 2328,
+    "tris": 176,
+    "quads": 2152,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_ammo_box": {
+  "objetos": {
+   "ammo_box_handle_ring_b": {
+    "caras": 140,
+    "tris": 0,
+    "quads": 140,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "ammo_box": {
+    "caras": 2030,
+    "tris": 666,
+    "quads": 1364,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "ammo_box_handle_ring_a": {
+    "caras": 140,
+    "tris": 0,
+    "quads": 140,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "ammo_box_latch": {
+    "caras": 140,
+    "tris": 0,
+    "quads": 140,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "ammo_box_handle": {
+    "caras": 90,
+    "tris": 32,
+    "quads": 58,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_anthurium_botany_01": {
+  "objetos": {
+   "anthurium_botany_01_a": {
+    "caras": 498,
+    "tris": 16,
+    "quads": 482,
+    "ngons": 0,
+    "modificadores": [
+     "DISPLACE",
+     "SUBSURF"
+    ]
+   },
+   "anthurium_botany_01_b": {
+    "caras": 492,
+    "tris": 25,
+    "quads": 467,
+    "ngons": 0,
+    "modificadores": [
+     "DISPLACE",
+     "SUBSURF"
+    ]
+   },
+   "anthurium_botany_04_d": {
+    "caras": 330,
+    "tris": 25,
+    "quads": 305,
+    "ngons": 0,
+    "modificadores": [
+     "DISPLACE",
+     "SUBSURF"
+    ]
+   },
+   "anthurium_botany_01_c": {
+    "caras": 288,
+    "tris": 18,
+    "quads": 270,
+    "ngons": 0,
+    "modificadores": [
+     "DISPLACE",
+     "SUBSURF"
+    ]
+   },
+   "anthurium_botany_05_e": {
+    "caras": 244,
+    "tris": 18,
+    "quads": 226,
+    "ngons": 0,
+    "modificadores": [
+     "DISPLACE",
+     "SUBSURF"
+    ]
+   },
+   "anthurium_botany_06_f": {
+    "caras": 278,
+    "tris": 24,
+    "quads": 254,
+    "ngons": 0,
+    "modificadores": [
+     "DISPLACE",
+     "SUBSURF"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,705 @@
+{
+ "ph_wine_bottles_01": {
+  "objetos": {
+   "wine_bottles_01_bordeaux": {
+    "caras": 3332,
+    "tris": 144,
+    "quads": 3188,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "wine_bottles_01_alsace": {
+    "caras": 3944,
+    "tris": 168,
+    "quads": 3776,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "wine_bottles_01_burgundy": {
+    "caras": 3288,
+    "tris": 168,
+    "quads": 3120,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "wine_bottles_01_champagne": {
+    "caras": 4184,
+    "tris": 168,
+    "quads": 4016,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_wooden_axe": {
+  "objetos": {
+   "wooden_axe": {
+    "caras": 1709,
+    "tris": 70,
+    "quads": 1639,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_wooden_axe_02": {
+  "objetos": {
+   "wooden_axe_02": {
+    "caras": 1130,
+    "tris": 42,
+    "quads": 1088,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_wooden_axe_03": {
+  "objetos": {
+   "wooden_axe_03": {
+    "caras": 1991,
+    "tris": 96,
+    "quads": 1895,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_wooden_barrels_01": {
+  "objetos": {
+   "wooden_barrels_01_barrel01": {
+    "caras": 6360,
+    "tris": 1601,
+    "quads": 4746,
+    "ngons": 13,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_barrels_01_barrel02": {
+    "caras": 6428,
+    "tris": 1639,
+    "quads": 4774,
+    "ngons": 15,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_barrels_01_piece01": {
+    "caras": 2392,
+    "tris": 624,
+    "quads": 1768,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_barrels_01_piece02": {
+    "caras": 1258,
+    "tris": 334,
+    "quads": 922,
+    "ngons": 2,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_barrels_01_piece03": {
+    "caras": 1289,
+    "tris": 364,
+    "quads": 919,
+    "ngons": 6,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_barrels_01_piece04": {
+    "caras": 129,
+    "tris": 61,
+    "quads": 67,
+    "ngons": 1,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_barrels_01_piece05": {
+    "caras": 127,
+    "tris": 55,
+    "quads": 69,
+    "ngons": 3,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_barrels_01_piece06": {
+    "caras": 133,
+    "tris": 62,
+    "quads": 69,
+    "ngons": 2,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_barrels_01_piece07": {
+    "caras": 102,
+    "tris": 54,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_barrels_01_piece08": {
+    "caras": 420,
+    "tris": 130,
+    "quads": 277,
+    "ngons": 13,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_barrels_01_piece09": {
+    "caras": 59,
+    "tris": 27,
+    "quads": 31,
+    "ngons": 1,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_barrels_01_piece10": {
+    "caras": 38,
+    "tris": 13,
+    "quads": 24,
+    "ngons": 1,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_barrels_01_piece11": {
+    "caras": 19,
+    "tris": 10,
+    "quads": 7,
+    "ngons": 2,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_barrels_01_piece12": {
+    "caras": 34,
+    "tris": 10,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_barrels_01_piece13": {
+    "caras": 28,
+    "tris": 11,
+    "quads": 15,
+    "ngons": 2,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_barrels_01_piece14": {
+    "caras": 12,
+    "tris": 1,
+    "quads": 8,
+    "ngons": 3,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_barrels_01_piece15": {
+    "caras": 36,
+    "tris": 4,
+    "quads": 32,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_barrels_01_piece16": {
+    "caras": 44,
+    "tris": 4,
+    "quads": 40,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_barrels_01_piece17": {
+    "caras": 59,
+    "tris": 2,
+    "quads": 57,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_wooden_bookshelf_worn": {
+  "objetos": {
+   "wooden_bookshelf_worn": {
+    "caras": 5510,
+    "tris": 914,
+    "quads": 4596,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_wooden_bowl_01": {
+  "objetos": {
+   "wooden_bowl_01": {
+    "caras": 14120,
+    "tris": 14118,
+    "quads": 2,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_wooden_bowl_02": {
+  "objetos": {
+   "wooden_bowl_02": {
+    "caras": 2333,
+    "tris": 0,
+    "quads": 2333,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_wooden_broom": {
+  "objetos": {
+   "wooden_broom_bristles": {
+    "caras": 736,
+    "tris": 0,
+    "quads": 736,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "wooden_broom_handle": {
+    "caras": 1898,
+    "tris": 394,
+    "quads": 1504,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "wooden_broom": {
+    "caras": 5584,
+    "tris": 1784,
+    "quads": 3800,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_wooden_bucket_01": {
+  "objetos": {
+   "wooden_bucket_01": {
+    "caras": 2435,
+    "tris": 387,
+    "quads": 2047,
+    "ngons": 1,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_bucket_01_handle": {
+    "caras": 316,
+    "tris": 0,
+    "quads": 316,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_wooden_bucket_02": {
+  "objetos": {
+   "wooden_bucket_02": {
+    "caras": 3655,
+    "tris": 744,
+    "quads": 2907,
+    "ngons": 4,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_bucket_02_handle_02": {
+    "caras": 170,
+    "tris": 0,
+    "quads": 170,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "wooden_bucket_02_handle_01": {
+    "caras": 170,
+    "tris": 0,
+    "quads": 170,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_wooden_candlestick": {
+  "objetos": {
+   "wooden_candlestick": {
+    "caras": 1664,
+    "tris": 0,
+    "quads": 1664,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   }
+  }
+ },
+ "ph_wooden_crate_01": {
+  "objetos": {
+   "wooden_crate_01_lid": {
+    "caras": 372,
+    "tris": 56,
+    "quads": 312,
+    "ngons": 4,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_crate_01": {
+    "caras": 2838,
+    "tris": 168,
+    "quads": 2670,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_crate_01_latch": {
+    "caras": 188,
+    "tris": 0,
+    "quads": 188,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_wooden_crate_02": {
+  "objetos": {
+   "wooden_crate_02_crate": {
+    "caras": 2360,
+    "tris": 236,
+    "quads": 2116,
+    "ngons": 8,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_crate_02_lid": {
+    "caras": 376,
+    "tris": 68,
+    "quads": 308,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_wooden_cutting_board": {
+  "objetos": {
+   "wooden_cutting_board": {
+    "caras": 1802,
+    "tris": 84,
+    "quads": 1718,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_wooden_display_shelves_01": {
+  "objetos": {
+   "wooden_display_shelves_01": {
+    "caras": 693,
+    "tris": 222,
+    "quads": 471,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_display_shelves_01_drawer_03": {
+    "caras": 377,
+    "tris": 84,
+    "quads": 293,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_display_shelves_01_drawer_02": {
+    "caras": 377,
+    "tris": 84,
+    "quads": 293,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_display_shelves_01_drawer_01": {
+    "caras": 377,
+    "tris": 84,
+    "quads": 293,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_wooden_hammer_01": {
+  "objetos": {
+   "wooden_hammer_01": {
+    "caras": 1839,
+    "tris": 62,
+    "quads": 1776,
+    "ngons": 1,
+    "modificadores": [
+     "NODES",
+     "TRIANGULATE",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_wooden_handle_saber": {
+  "objetos": {
+   "wooden_handle_saber": {
+    "caras": 2099,
+    "tris": 171,
+    "quads": 1924,
+    "ngons": 4,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_wooden_ladder": {
+  "objetos": {
+   "wooden_ladder_supports": {
+    "caras": 2890,
+    "tris": 972,
+    "quads": 1918,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "wooden_ladder_steps": {
+    "caras": 2165,
+    "tris": 646,
+    "quads": 1519,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_wooden_ladder_02": {
+  "objetos": {
+   "wooden_ladder_02": {
+    "caras": 3489,
+    "tris": 853,
+    "quads": 2635,
+    "ngons": 1,
+    "modificadores": [
+     "TRIANGULATE",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_wooden_lantern_01": {
+  "objetos": {
+   "wooden_lantern_01": {
+    "caras": 3108,
+    "tris": 597,
+    "quads": 2511,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_lantern_01_door": {
+    "caras": 1213,
+    "tris": 372,
+    "quads": 841,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_lantern_01_handle": {
+    "caras": 328,
+    "tris": 8,
+    "quads": 320,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_wooden_military_crate": {
+  "objetos": {
+   "wooden_military_crate": {
+    "caras": 7322,
+    "tris": 96,
+    "quads": 7226,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_military_crate_lid": {
+    "caras": 3499,
+    "tris": 0,
+    "quads": 3499,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wooden_military_crate_latch": {
+    "caras": 720,
+    "tris": 0,
+    "quads": 720,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_wooden_picnic_table": {
+  "objetos": {
+   "wooden_picnic_table": {
+    "caras": 5326,
+    "tris": 444,
+    "quads": 4880,
+    "ngons": 2,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_wooden_spoon": {
+  "objetos": {
+   "wooden_spoon": {
+    "caras": 3288,
+    "tris": 0,
+    "quads": 3288,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_wooden_stool_01": {
+  "objetos": {
+   "wooden_stool_01": {
+    "caras": 5767,
+    "tris": 588,
+    "quads": 5179,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_wooden_stool_02": {
+  "objetos": {
+   "wooden_stool_02": {
+    "caras": 5589,
+    "tris": 32,
+    "quads": 5557,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_wooden_table_02": {
+  "objetos": {
+   "wooden_table_02": {
+    "caras": 110,
+    "tris": 24,
+    "quads": 86,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_worn_metal_rack": {
+  "objetos": {
+   "worn_metal_rack": {
+    "caras": 3126,
+    "tris": 0,
+    "quads": 3062,
+    "ngons": 64,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_yellow_onion": {
+  "objetos": {
+   "yellow_onion": {
+    "caras": 2728,
+    "tris": 12,
+    "quads": 2716,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ }
+}

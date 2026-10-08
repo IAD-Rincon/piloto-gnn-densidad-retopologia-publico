@@ -1,0 +1,163 @@
+00:00.272  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/fire_hydrant.blend"
+00:00.299  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/fish_knife.blend"
+00:00.306  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/fishermans_hat.blend"
+00:00.314  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/flathead_screwdriver.blend"
+00:00.320  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/flower_empodium.blend"
+00:00.326  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/flower_gazania.blend"
+00:00.342  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/flower_heliophila.blend"
+00:00.414  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/flower_stinkkruid.blend"
+00:00.442  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/flower_ursinia.blend"
+00:00.456  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/folding_wooden_stool.blend"
+00:00.465  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/food_apple_01.blend"
+00:00.478  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/food_avocado_01.blend"
+00:00.509  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/food_ginger_01.blend"
+00:00.522  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/food_kiwi_01.blend"
+00:00.535  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/food_lime_01.blend"
+00:00.548  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/food_lychee_01.blend"
+00:00.560  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/food_pears_asian_01.blend"
+00:00.569  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/food_pomegranate_01.blend"
+00:00.582  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/football.blend"
+00:00.588  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/gallinera_chair.blend"
+00:00.597  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/gallinera_table.blend"
+00:00.605  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/gamepad.blend"
+00:00.613  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/gaming_console.blend"
+00:00.627  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/garden_gloves_01.blend"
+00:00.635  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/garden_gnome.blend"
+00:00.649  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/garden_hose_wall_mounted_01.blend"
+00:00.658  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/garden_sprinkler_01.blend"
+00:00.665  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/gate_latch_01.blend"
+00:00.672  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/gothic_coffee_table.blend"
+00:00.686  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/gothic_statue.blend"
+00:00.698  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/grass_bermuda_01.blend"
+00:00.711  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/grass_medium_01.blend"
+00:00.751  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/grass_medium_02.blend"
+00:00.778  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/hamburger_buns.blend"
+00:00.792  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/hand_plane_no4.blend"
+00:00.800  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/hand_truck.blend"
+00:00.808  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/handsaw_wood.blend"
+00:00.815  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/hanging_industrial_lamp.blend"
+00:00.822  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/hanging_picture_frame_01.blend"
+00:00.830  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/hanging_picture_frame_02.blend"
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_fire_hydrant.obj
+OBJ export of 'ph_fire_hydrant.obj' took 3.74 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_fish_knife.obj
+OBJ export of 'ph_fish_knife.obj' took 0.49 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_fishermans_hat.obj
+OBJ export of 'ph_fishermans_hat.obj' took 1.45 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_flathead_screwdriver.obj
+OBJ export of 'ph_flathead_screwdriver.obj' took 0.43 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_flower_empodium.obj
+OBJ export of 'ph_flower_empodium.obj' took 0.39 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_flower_gazania.obj
+OBJ export of 'ph_flower_gazania.obj' took 1.26 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_flower_heliophila.obj
+OBJ export of 'ph_flower_heliophila.obj' took 8.63 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_flower_stinkkruid.obj
+OBJ export of 'ph_flower_stinkkruid.obj' took 6.50 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_flower_ursinia.obj
+OBJ export of 'ph_flower_ursinia.obj' took 2.05 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_folding_wooden_stool.obj
+OBJ export of 'ph_folding_wooden_stool.obj' took 0.92 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_food_apple_01.obj
+OBJ export of 'ph_food_apple_01.obj' took 1.21 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_food_avocado_01.obj
+OBJ export of 'ph_food_avocado_01.obj' took 1.33 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_food_ginger_01.obj
+OBJ export of 'ph_food_ginger_01.obj' took 1.18 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_food_kiwi_01.obj
+OBJ export of 'ph_food_kiwi_01.obj' took 1.24 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_food_lime_01.obj
+OBJ export of 'ph_food_lime_01.obj' took 1.32 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_food_lychee_01.obj
+OBJ export of 'ph_food_lychee_01.obj' took 1.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_food_pears_asian_01.obj
+OBJ export of 'ph_food_pears_asian_01.obj' took 0.68 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_food_pomegranate_01.obj
+OBJ export of 'ph_food_pomegranate_01.obj' took 1.25 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_football.obj
+OBJ export of 'ph_football.obj' took 0.42 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_gallinera_chair.obj
+OBJ export of 'ph_gallinera_chair.obj' took 1.48 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_gallinera_table.obj
+OBJ export of 'ph_gallinera_table.obj' took 0.74 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_gamepad.obj
+OBJ export of 'ph_gamepad.obj' took 1.18 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_gaming_console.obj
+OBJ export of 'ph_gaming_console.obj' took 3.60 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_garden_gloves_01.obj
+OBJ export of 'ph_garden_gloves_01.obj' took 0.97 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_garden_gnome.obj
+OBJ export of 'ph_garden_gnome.obj' took 3.32 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_garden_hose_wall_mounted_01.obj
+OBJ export of 'ph_garden_hose_wall_mounted_01.obj' took 1.46 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_garden_sprinkler_01.obj
+OBJ export of 'ph_garden_sprinkler_01.obj' took 0.56 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_gate_latch_01.obj
+OBJ export of 'ph_gate_latch_01.obj' took 0.51 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_gothic_coffee_table.obj
+OBJ export of 'ph_gothic_coffee_table.obj' took 2.67 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_gothic_statue.obj
+OBJ export of 'ph_gothic_statue.obj' took 3.20 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_grass_bermuda_01.obj
+OBJ export of 'ph_grass_bermuda_01.obj' took 0.40 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_grass_medium_01.obj
+OBJ export of 'ph_grass_medium_01.obj' took 3.95 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_grass_medium_02.obj
+OBJ export of 'ph_grass_medium_02.obj' took 0.75 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_hamburger_buns.obj
+OBJ export of 'ph_hamburger_buns.obj' took 0.68 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_hand_plane_no4.obj
+OBJ export of 'ph_hand_plane_no4.obj' took 1.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_hand_truck.obj
+OBJ export of 'ph_hand_truck.obj' took 1.58 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_handsaw_wood.obj
+OBJ export of 'ph_handsaw_wood.obj' took 1.16 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_hanging_industrial_lamp.obj
+OBJ export of 'ph_hanging_industrial_lamp.obj' took 1.26 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_hanging_picture_frame_01.obj
+OBJ export of 'ph_hanging_picture_frame_01.obj' took 0.46 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_hanging_picture_frame_02.obj
+OBJ export of 'ph_hanging_picture_frame_02.obj' took 0.59 ms
+
+Blender quit

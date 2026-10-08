@@ -1,0 +1,41 @@
+{'polyhaven': 124.37577866693027, 'human_base_meshes': 6.417290624929592, 'objaverse_xl_github': 7.897866167011671}
+                       n  con_archivo           MB
+fuente                                            
+human_base_meshes      1            1    49.420489
+objaverse_xl_github   50           47    34.333164
+polyhaven            521          509  1063.703464
+                         id                                 estado
+110  ph_coast_land_rocks_02  fallo: ValueError('supera bytes_max')
+111  ph_coast_land_rocks_03  fallo: ValueError('supera bytes_max')
+112  ph_coast_land_rocks_04  fallo: ValueError('supera bytes_max')
+116       ph_coast_rocks_02  fallo: ValueError('supera bytes_max')
+120     ph_coastal_cliff_02  fallo: ValueError('supera bytes_max')
+121     ph_coastal_cliff_04  fallo: ValueError('supera bytes_max')
+165          ph_fir_tree_01  fallo: ValueError('supera bytes_max')
+221       ph_island_tree_03  fallo: ValueError('supera bytes_max')
+222       ph_jacaranda_tree  fallo: ValueError('supera bytes_max')
+339  ph_pine_sapling_medium  fallo: ValueError('supera bytes_max')
+341         ph_pine_tree_01  fallo: ValueError('supera bytes_max')
+457        ph_tree_small_02  fallo: ValueError('supera bytes_max')
+555         xl_ad513a075fe9    fallo: <HTTPError 404: 'Not Found'>
+556         xl_4feadabcc4cd    fallo: <HTTPError 404: 'Not Found'>
+557         xl_8332cf6c4838    fallo: <HTTPError 404: 'Not Found'>
+{
+ "github_total": 5236361,
+ "github_tipos": 3129802,
+ "github_tipos_licencia": 286180,
+ "por_licencia": {
+  "MIT License": 225998,
+  "Apache License 2.0": 31822,
+  "Creative Commons Zero v1.0 Universal": 12286,
+  "The Unlicense": 8430,
+  "BSD 3-Clause \"New\" or \"Revised\" License": 5048,
+  "BSD 2-Clause \"Simplified\" License": 2166,
+  "Creative Commons - Attribution": 430
+ },
+ "por_tipo": {
+  "obj": 181716,
+  "fbx": 104464
+ }
+}
+{True: 47, nan: 3} {'MIT License': 41, 'Apache License 2.0': 5, 'BSD 3-Clause "New" or "Revised" License': 2, 'Creative Commons Zero v1.0 Universal': 2} {'obj': 32, 'fbx': 18}

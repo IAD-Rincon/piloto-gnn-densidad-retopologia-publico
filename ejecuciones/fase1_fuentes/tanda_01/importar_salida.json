@@ -1,0 +1,383 @@
+{
+ "ph_antique_ceramic_vase_01": {
+  "objetos_malla": 1,
+  "caras": 4704,
+  "tris": 0,
+  "quads": 4704,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_antique_estoc": {
+  "objetos_malla": 1,
+  "caras": 4131,
+  "tris": 16,
+  "quads": 4115,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_antique_katana_01": {
+  "objetos_malla": 1,
+  "caras": 3434,
+  "tris": 198,
+  "quads": 3236,
+  "ngons": 0,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_bananas": {
+  "objetos_malla": 5,
+  "caras": 23434,
+  "tris": 0,
+  "quads": 23434,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_bar_chair_round_01": {
+  "objetos_malla": 1,
+  "caras": 7361,
+  "tris": 385,
+  "quads": 6968,
+  "ngons": 8,
+  "modificadores": []
+ },
+ "ph_bark_debris_01": {
+  "objetos_malla": 4,
+  "caras": 193405,
+  "tris": 193404,
+  "quads": 1,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_barrel_03": {
+  "objetos_malla": 1,
+  "caras": 774,
+  "tris": 75,
+  "quads": 699,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_barrel_stove": {
+  "objetos_malla": 1,
+  "caras": 5157,
+  "tris": 1120,
+  "quads": 4029,
+  "ngons": 8,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_baseball_01": {
+  "objetos_malla": 1,
+  "caras": 1356,
+  "tris": 0,
+  "quads": 1356,
+  "ngons": 0,
+  "modificadores": [
+   "SUBSURF"
+  ]
+ },
+ "ph_baseball_bat": {
+  "objetos_malla": 1,
+  "caras": 1368,
+  "tris": 64,
+  "quads": 1304,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_bench_vice_01": {
+  "objetos_malla": 4,
+  "caras": 1515,
+  "tris": 212,
+  "quads": 1297,
+  "ngons": 6,
+  "modificadores": [
+   "ARMATURE",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_binder_notebook": {
+  "objetos_malla": 2,
+  "caras": 9424,
+  "tris": 777,
+  "quads": 8641,
+  "ngons": 6,
+  "modificadores": []
+ },
+ "ph_binoculars": {
+  "objetos_malla": 4,
+  "caras": 10007,
+  "tris": 766,
+  "quads": 9241,
+  "ngons": 0,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_bleach_bottle": {
+  "objetos_malla": 1,
+  "caras": 2064,
+  "tris": 76,
+  "quads": 1988,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_bolt_action_rifle_7_62": {
+  "objetos_malla": 7,
+  "caras": 11675,
+  "tris": 3367,
+  "quads": 8306,
+  "ngons": 2,
+  "modificadores": [
+   "NODES",
+   "TRIANGULATE"
+  ]
+ },
+ "ph_bolt_cutters_01": {
+  "objetos_malla": 1,
+  "caras": 1976,
+  "tris": 543,
+  "quads": 1432,
+  "ngons": 1,
+  "modificadores": [
+   "ARMATURE"
+  ]
+ },
+ "ph_book_encyclopedia_set_01": {
+  "objetos_malla": 20,
+  "caras": 33653,
+  "tris": 0,
+  "quads": 33653,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_boombox": {
+  "objetos_malla": 1,
+  "caras": 8908,
+  "tris": 7668,
+  "quads": 1239,
+  "ngons": 1,
+  "modificadores": []
+ },
+ "ph_boulder_01": {
+  "objetos_malla": 4,
+  "caras": 123976,
+  "tris": 123976,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": [
+   "DATA_TRANSFER",
+   "NODES"
+  ]
+ },
+ "ph_brass_blowtorch": {
+  "objetos_malla": 1,
+  "caras": 6003,
+  "tris": 256,
+  "quads": 5747,
+  "ngons": 0,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_brass_candleholders": {
+  "objetos_malla": 3,
+  "caras": 21647,
+  "tris": 1368,
+  "quads": 20270,
+  "ngons": 9,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_brass_diya_lantern": {
+  "objetos_malla": 3,
+  "caras": 6688,
+  "tris": 637,
+  "quads": 6048,
+  "ngons": 3,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_brass_goblets": {
+  "objetos_malla": 3,
+  "caras": 4896,
+  "tris": 192,
+  "quads": 4704,
+  "ngons": 0,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_brass_pan_01": {
+  "objetos_malla": 1,
+  "caras": 2192,
+  "tris": 44,
+  "quads": 2148,
+  "ngons": 0,
+  "modificadores": [
+   "TRIANGULATE",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_brass_pot_01": {
+  "objetos_malla": 2,
+  "caras": 1984,
+  "tris": 208,
+  "quads": 1776,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "TRIANGULATE",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_brass_pot_02": {
+  "objetos_malla": 1,
+  "caras": 1720,
+  "tris": 96,
+  "quads": 1624,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "TRIANGULATE",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_brass_vase_01": {
+  "objetos_malla": 1,
+  "caras": 10752,
+  "tris": 64,
+  "quads": 10688,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_brass_vase_02": {
+  "objetos_malla": 1,
+  "caras": 3472,
+  "tris": 54,
+  "quads": 3418,
+  "ngons": 0,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_brass_vase_03": {
+  "objetos_malla": 1,
+  "caras": 1320,
+  "tris": 24,
+  "quads": 1296,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "TRIANGULATE",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_brass_vase_04": {
+  "objetos_malla": 1,
+  "caras": 1404,
+  "tris": 48,
+  "quads": 1356,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_bronze_ray_statue": {
+  "objetos_malla": 1,
+  "caras": 929,
+  "tris": 14,
+  "quads": 915,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_bronze_shark_statue": {
+  "objetos_malla": 1,
+  "caras": 3667,
+  "tris": 0,
+  "quads": 3667,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_bronze_whale_statue": {
+  "objetos_malla": 1,
+  "caras": 1928,
+  "tris": 40,
+  "quads": 1888,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_bull_head": {
+  "objetos_malla": 1,
+  "caras": 8637,
+  "tris": 126,
+  "quads": 8511,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_bunsen_burner": {
+  "objetos_malla": 2,
+  "caras": 4314,
+  "tris": 194,
+  "quads": 4120,
+  "ngons": 0,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_caged_hanging_light": {
+  "objetos_malla": 1,
+  "caras": 11955,
+  "tris": 1073,
+  "quads": 10866,
+  "ngons": 16,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_calathea_orbifolia_01": {
+  "objetos_malla": 5,
+  "caras": 8344,
+  "tris": 0,
+  "quads": 8344,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_can_rusted": {
+  "objetos_malla": 1,
+  "caras": 1776,
+  "tris": 32,
+  "quads": 1744,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_cannon_01": {
+  "objetos_malla": 10,
+  "caras": 22420,
+  "tris": 3398,
+  "quads": 19021,
+  "ngons": 1,
+  "modificadores": [
+   "ARMATURE",
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_cardboard_box_01": {
+  "objetos_malla": 1,
+  "caras": 8476,
+  "tris": 0,
+  "quads": 8476,
+  "ngons": 0,
+  "modificadores": []
+ }
+}

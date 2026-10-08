@@ -1,0 +1,230 @@
+00:00.267  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wine_bottles_01.blend"
+00:00.287  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_axe.blend"
+00:00.295  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_axe_02.blend"
+00:00.300  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_axe_03.blend"
+00:00.308  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_barrels_01.blend"
+00:00.336  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_bookshelf_worn.blend"
+00:00.346  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_bowl_01.blend"
+00:00.364  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_bowl_02.blend"
+00:00.370  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_broom.blend"
+00:00.382  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_bucket_01.blend"
+00:00.390  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_bucket_02.blend"
+00:00.400  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_candlestick.blend"
+00:00.408  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_crate_01.blend"
+00:00.417  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_crate_02.blend"
+00:00.426  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_cutting_board.blend"
+00:00.432  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_display_shelves_01.blend"
+00:00.440  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_hammer_01.blend"
+00:00.449  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_handle_saber.blend"
+00:00.456  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_ladder.blend"
+00:00.464  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_ladder_02.blend"
+00:00.475  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_lantern_01.blend"
+00:00.485  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_military_crate.blend"
+00:00.504  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_picnic_table.blend"
+00:00.514  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_spoon.blend"
+00:00.521  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_stool_01.blend"
+00:00.531  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_stool_02.blend"
+00:00.540  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_table_02.blend"
+00:00.545  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/worn_metal_rack.blend"
+00:00.552  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/yellow_onion.blend"
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wine_bottles_01/wine_bottles_01_bordeaux.obj
+OBJ export of 'wine_bottles_01_bordeaux.obj' took 0.92 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wine_bottles_01/wine_bottles_01_alsace.obj
+OBJ export of 'wine_bottles_01_alsace.obj' took 0.96 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wine_bottles_01/wine_bottles_01_burgundy.obj
+OBJ export of 'wine_bottles_01_burgundy.obj' took 0.81 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wine_bottles_01/wine_bottles_01_champagne.obj
+OBJ export of 'wine_bottles_01_champagne.obj' took 1.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_axe/wooden_axe.obj
+OBJ export of 'wooden_axe.obj' took 0.52 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_axe_02/wooden_axe_02.obj
+OBJ export of 'wooden_axe_02.obj' took 0.36 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_axe_03/wooden_axe_03.obj
+OBJ export of 'wooden_axe_03.obj' took 0.56 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_barrels_01/wooden_barrels_01_barrel01.obj
+OBJ export of 'wooden_barrels_01_barrel01.obj' took 1.47 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_barrels_01/wooden_barrels_01_barrel02.obj
+OBJ export of 'wooden_barrels_01_barrel02.obj' took 1.42 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_barrels_01/wooden_barrels_01_piece01.obj
+OBJ export of 'wooden_barrels_01_piece01.obj' took 0.58 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_barrels_01/wooden_barrels_01_piece02.obj
+OBJ export of 'wooden_barrels_01_piece02.obj' took 0.38 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_barrels_01/wooden_barrels_01_piece03.obj
+OBJ export of 'wooden_barrels_01_piece03.obj' took 0.36 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_barrels_01/wooden_barrels_01_piece04.obj
+OBJ export of 'wooden_barrels_01_piece04.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_barrels_01/wooden_barrels_01_piece05.obj
+OBJ export of 'wooden_barrels_01_piece05.obj' took 99167 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_barrels_01/wooden_barrels_01_piece06.obj
+OBJ export of 'wooden_barrels_01_piece06.obj' took 93750 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_barrels_01/wooden_barrels_01_piece07.obj
+OBJ export of 'wooden_barrels_01_piece07.obj' took 82167 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_barrels_01/wooden_barrels_01_piece08.obj
+OBJ export of 'wooden_barrels_01_piece08.obj' took 0.17 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_barrels_01/wooden_barrels_01_piece09.obj
+OBJ export of 'wooden_barrels_01_piece09.obj' took 74958 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_barrels_01/wooden_barrels_01_piece10.obj
+OBJ export of 'wooden_barrels_01_piece10.obj' took 63416 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_barrels_01/wooden_barrels_01_piece11.obj
+OBJ export of 'wooden_barrels_01_piece11.obj' took 63667 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_barrels_01/wooden_barrels_01_piece12.obj
+OBJ export of 'wooden_barrels_01_piece12.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_barrels_01/wooden_barrels_01_piece13.obj
+OBJ export of 'wooden_barrels_01_piece13.obj' took 95125 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_barrels_01/wooden_barrels_01_piece14.obj
+OBJ export of 'wooden_barrels_01_piece14.obj' took 0.24 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_barrels_01/wooden_barrels_01_piece15.obj
+OBJ export of 'wooden_barrels_01_piece15.obj' took 80291 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_barrels_01/wooden_barrels_01_piece16.obj
+OBJ export of 'wooden_barrels_01_piece16.obj' took 76792 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_barrels_01/wooden_barrels_01_piece17.obj
+OBJ export of 'wooden_barrels_01_piece17.obj' took 76833 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_bookshelf_worn/wooden_bookshelf_worn.obj
+OBJ export of 'wooden_bookshelf_worn.obj' took 1.40 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_bowl_01/wooden_bowl_01.obj
+OBJ export of 'wooden_bowl_01.obj' took 2.20 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_bowl_02/wooden_bowl_02.obj
+OBJ export of 'wooden_bowl_02.obj' took 0.66 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_broom/wooden_broom_bristles.obj
+OBJ export of 'wooden_broom_bristles.obj' took 0.56 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_broom/wooden_broom_handle.obj
+OBJ export of 'wooden_broom_handle.obj' took 0.51 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_broom/wooden_broom.obj
+OBJ export of 'wooden_broom.obj' took 1.27 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_bucket_01/wooden_bucket_01.obj
+OBJ export of 'wooden_bucket_01.obj' took 0.72 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_bucket_01/wooden_bucket_01_handle.obj
+OBJ export of 'wooden_bucket_01_handle.obj' took 0.19 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_bucket_02/wooden_bucket_02.obj
+OBJ export of 'wooden_bucket_02.obj' took 0.95 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_bucket_02/wooden_bucket_02_handle_02.obj
+OBJ export of 'wooden_bucket_02_handle_02.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_bucket_02/wooden_bucket_02_handle_01.obj
+OBJ export of 'wooden_bucket_02_handle_01.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_candlestick/wooden_candlestick.obj
+OBJ export of 'wooden_candlestick.obj' took 0.53 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_crate_01/wooden_crate_01_lid.obj
+OBJ export of 'wooden_crate_01_lid.obj' took 0.21 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_crate_01/wooden_crate_01.obj
+OBJ export of 'wooden_crate_01.obj' took 0.70 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_crate_01/wooden_crate_01_latch.obj
+OBJ export of 'wooden_crate_01_latch.obj' took 0.17 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_crate_02/wooden_crate_02_crate.obj
+OBJ export of 'wooden_crate_02_crate.obj' took 0.65 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_crate_02/wooden_crate_02_lid.obj
+OBJ export of 'wooden_crate_02_lid.obj' took 0.16 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_cutting_board/wooden_cutting_board.obj
+OBJ export of 'wooden_cutting_board.obj' took 0.52 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_display_shelves_01/wooden_display_shelves_01.obj
+OBJ export of 'wooden_display_shelves_01.obj' took 0.32 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_display_shelves_01/wooden_display_shelves_01_drawer_03.obj
+OBJ export of 'wooden_display_shelves_01_drawer_03.obj' took 0.21 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_display_shelves_01/wooden_display_shelves_01_drawer_02.obj
+OBJ export of 'wooden_display_shelves_01_drawer_02.obj' took 0.18 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_display_shelves_01/wooden_display_shelves_01_drawer_01.obj
+OBJ export of 'wooden_display_shelves_01_drawer_01.obj' took 0.19 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_hammer_01/wooden_hammer_01.obj
+OBJ export of 'wooden_hammer_01.obj' took 0.53 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_handle_saber/wooden_handle_saber.obj
+OBJ export of 'wooden_handle_saber.obj' took 0.59 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_ladder/wooden_ladder_supports.obj
+OBJ export of 'wooden_ladder_supports.obj' took 0.69 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_ladder/wooden_ladder_steps.obj
+OBJ export of 'wooden_ladder_steps.obj' took 0.52 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_ladder_02/wooden_ladder_02.obj
+OBJ export of 'wooden_ladder_02.obj' took 0.83 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_lantern_01/wooden_lantern_01.obj
+OBJ export of 'wooden_lantern_01.obj' took 0.80 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_lantern_01/wooden_lantern_01_door.obj
+OBJ export of 'wooden_lantern_01_door.obj' took 0.32 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_lantern_01/wooden_lantern_01_handle.obj
+OBJ export of 'wooden_lantern_01_handle.obj' took 0.19 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_military_crate/wooden_military_crate.obj
+OBJ export of 'wooden_military_crate.obj' took 1.70 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_military_crate/wooden_military_crate_lid.obj
+OBJ export of 'wooden_military_crate_lid.obj' took 2.29 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_military_crate/wooden_military_crate_latch.obj
+OBJ export of 'wooden_military_crate_latch.obj' took 0.28 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_picnic_table/wooden_picnic_table.obj
+OBJ export of 'wooden_picnic_table.obj' took 1.34 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_spoon/wooden_spoon.obj
+OBJ export of 'wooden_spoon.obj' took 0.88 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_stool_01/wooden_stool_01.obj
+OBJ export of 'wooden_stool_01.obj' took 1.29 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_stool_02/wooden_stool_02.obj
+OBJ export of 'wooden_stool_02.obj' took 1.30 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_wooden_table_02/wooden_table_02.obj
+OBJ export of 'wooden_table_02.obj' took 0.15 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_worn_metal_rack/worn_metal_rack.obj
+OBJ export of 'worn_metal_rack.obj' took 0.79 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_yellow_onion/yellow_onion.obj
+OBJ export of 'yellow_onion.obj' took 0.74 ms
+
+Blender quit

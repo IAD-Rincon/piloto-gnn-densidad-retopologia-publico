@@ -1,0 +1,18 @@
+{
+ "github_total": 5236361,
+ "github_tipos": 3129802,
+ "github_tipos_licencia": 286180,
+ "por_licencia": {
+  "MIT License": 225998,
+  "Apache License 2.0": 31822,
+  "Creative Commons Zero v1.0 Universal": 12286,
+  "The Unlicense": 8430,
+  "BSD 3-Clause \"New\" or \"Revised\" License": 5048,
+  "BSD 2-Clause \"Simplified\" License": 2166,
+  "Creative Commons - Attribution": 430
+ },
+ "por_tipo": {
+  "obj": 181716,
+  "fbx": 104464
+ }
+}

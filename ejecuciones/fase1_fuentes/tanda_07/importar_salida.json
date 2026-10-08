@@ -1,0 +1,370 @@
+{
+ "ph_moon_rock_06": {
+  "objetos_malla": 4,
+  "caras": 12974,
+  "tris": 12974,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_moon_rock_07": {
+  "objetos_malla": 4,
+  "caras": 12786,
+  "tris": 12786,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_moss_01": {
+  "objetos_malla": 37,
+  "caras": 769,
+  "tris": 212,
+  "quads": 557,
+  "ngons": 0,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_mountainside": {
+  "objetos_malla": 4,
+  "caras": 287755,
+  "tris": 287755,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_mounted_fluorescent_lights": {
+  "objetos_malla": 7,
+  "caras": 9432,
+  "tris": 1044,
+  "quads": 8388,
+  "ngons": 0,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_mousetrap": {
+  "objetos_malla": 1,
+  "caras": 2866,
+  "tris": 596,
+  "quads": 2270,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_multi_cleaner_5_litre": {
+  "objetos_malla": 2,
+  "caras": 2246,
+  "tris": 160,
+  "quads": 2086,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_multi_cleaner_bottle": {
+  "objetos_malla": 2,
+  "caras": 3487,
+  "tris": 182,
+  "quads": 3305,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_namaqualand_boulder_02": {
+  "objetos_malla": 1,
+  "caras": 97964,
+  "tris": 97964,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_namaqualand_boulder_03": {
+  "objetos_malla": 1,
+  "caras": 64763,
+  "tris": 64700,
+  "quads": 63,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_namaqualand_boulder_04": {
+  "objetos_malla": 1,
+  "caras": 59066,
+  "tris": 59066,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_namaqualand_boulder_05": {
+  "objetos_malla": 1,
+  "caras": 89618,
+  "tris": 89618,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_namaqualand_boulder_06": {
+  "objetos_malla": 1,
+  "caras": 109114,
+  "tris": 109114,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_namaqualand_boulders_01": {
+  "objetos_malla": 2,
+  "caras": 40850,
+  "tris": 40850,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_namaqualand_cliff_01": {
+  "objetos_malla": 1,
+  "caras": 94369,
+  "tris": 94369,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_namaqualand_cliff_02": {
+  "objetos_malla": 1,
+  "caras": 194080,
+  "tris": 194080,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_namaqualand_rocks_01": {
+  "objetos_malla": 4,
+  "caras": 85716,
+  "tris": 85716,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_namaqualand_stones_01": {
+  "objetos_malla": 5,
+  "caras": 70124,
+  "tris": 70124,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_nettle_plant": {
+  "objetos_malla": 6,
+  "caras": 15652,
+  "tris": 0,
+  "quads": 15652,
+  "ngons": 0,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_ocean_buoy": {
+  "objetos_malla": 1,
+  "caras": 6905,
+  "tris": 1572,
+  "quads": 5331,
+  "ngons": 2,
+  "modificadores": [
+   "NODES",
+   "TRIANGULATE"
+  ]
+ },
+ "ph_office_notepads": {
+  "objetos_malla": 10,
+  "caras": 333,
+  "tris": 0,
+  "quads": 333,
+  "ngons": 0,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_oil_tin": {
+  "objetos_malla": 2,
+  "caras": 1638,
+  "tris": 442,
+  "quads": 1196,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_old_bed_frame": {
+  "objetos_malla": 1,
+  "caras": 25087,
+  "tris": 184,
+  "quads": 24903,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_old_drill_press": {
+  "objetos_malla": 2,
+  "caras": 12072,
+  "tris": 2328,
+  "quads": 9740,
+  "ngons": 4,
+  "modificadores": []
+ },
+ "ph_old_gas_mask": {
+  "objetos_malla": 1,
+  "caras": 9642,
+  "tris": 384,
+  "quads": 9258,
+  "ngons": 0,
+  "modificadores": [
+   "TRIANGULATE",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_old_military_compressor": {
+  "objetos_malla": 1,
+  "caras": 40868,
+  "tris": 2711,
+  "quads": 38142,
+  "ngons": 15,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_old_military_crate": {
+  "objetos_malla": 10,
+  "caras": 15936,
+  "tris": 10976,
+  "quads": 4904,
+  "ngons": 56,
+  "modificadores": []
+ },
+ "ph_old_tyre": {
+  "objetos_malla": 1,
+  "caras": 1632,
+  "tris": 384,
+  "quads": 1248,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_ornate_medieval_dagger": {
+  "objetos_malla": 2,
+  "caras": 3374,
+  "tris": 486,
+  "quads": 2864,
+  "ngons": 24,
+  "modificadores": []
+ },
+ "ph_ornate_medieval_mace": {
+  "objetos_malla": 1,
+  "caras": 7622,
+  "tris": 488,
+  "quads": 7128,
+  "ngons": 6,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_ornate_mirror_01": {
+  "objetos_malla": 1,
+  "caras": 7427,
+  "tris": 618,
+  "quads": 6799,
+  "ngons": 10,
+  "modificadores": [
+   "NODES",
+   "SUBSURF",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_ornate_war_hammer": {
+  "objetos_malla": 1,
+  "caras": 2688,
+  "tris": 184,
+  "quads": 2504,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_othonna_cerarioides": {
+  "objetos_malla": 28,
+  "caras": 353635,
+  "tris": 55629,
+  "quads": 298006,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_outdoor_table_chair_set_01": {
+  "objetos_malla": 3,
+  "caras": 5188,
+  "tris": 584,
+  "quads": 4592,
+  "ngons": 12,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_overhead_crane": {
+  "objetos_malla": 3,
+  "caras": 51044,
+  "tris": 12124,
+  "quads": 38920,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_pachira_aquatica_01": {
+  "objetos_malla": 8,
+  "caras": 40455,
+  "tris": 3997,
+  "quads": 36457,
+  "ngons": 1,
+  "modificadores": []
+ },
+ "ph_painted_wooden_bench": {
+  "objetos_malla": 1,
+  "caras": 374,
+  "tris": 118,
+  "quads": 256,
+  "ngons": 0,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_painted_wooden_cabinet": {
+  "objetos_malla": 5,
+  "caras": 1335,
+  "tris": 443,
+  "quads": 892,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_painted_wooden_cabinet_02": {
+  "objetos_malla": 3,
+  "caras": 568,
+  "tris": 170,
+  "quads": 398,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_painted_wooden_chair_01": {
+  "objetos_malla": 1,
+  "caras": 380,
+  "tris": 36,
+  "quads": 344,
+  "ngons": 0,
+  "modificadores": []
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "objetos": 2640,
+ "activos": 509,
+ "objetos_que_pasan": 211,
+ "ic95_wilson": [
+  0.07017991205681888,
+  0.0908892993363045
+ ],
+ "activos_con_al_menos_uno": 117,
+ "motivos_rechazo": {
+  "área de la componente principal": 1145,
+  "número de caras": 813,
+  "proporción de quads": 413,
+  "no manifold ni reparable sin cambiar la forma": 40,
+  "error de lectura": 18
+ }
+}

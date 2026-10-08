@@ -1,0 +1,2122 @@
+{
+ "ph_fire_hydrant": {
+  "objetos": {
+   "fire_hydrant": {
+    "caras": 11690,
+    "tris": 492,
+    "quads": 11198,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "fire_hydrant_cap_01": {
+    "caras": 1105,
+    "tris": 6,
+    "quads": 1099,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "fire_hydrant_cap_02": {
+    "caras": 913,
+    "tris": 6,
+    "quads": 907,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "fire_hydrant_cap_03": {
+    "caras": 913,
+    "tris": 6,
+    "quads": 907,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "fire_hydrant_chain": {
+    "caras": 7234,
+    "tris": 42,
+    "quads": 7192,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "fire_hydrant_aged": {
+    "caras": 11690,
+    "tris": 492,
+    "quads": 11198,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "fire_hydrant_cap_01_aged": {
+    "caras": 1105,
+    "tris": 6,
+    "quads": 1099,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "fire_hydrant_cap_02_aged": {
+    "caras": 913,
+    "tris": 6,
+    "quads": 907,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "fire_hydrant_cap_03_aged": {
+    "caras": 913,
+    "tris": 6,
+    "quads": 907,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "fire_hydrant_chain_aged": {
+    "caras": 7234,
+    "tris": 42,
+    "quads": 7192,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_fish_knife": {
+  "objetos": {
+   "fish_knife_handle": {
+    "caras": 1629,
+    "tris": 816,
+    "quads": 812,
+    "ngons": 1,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "fish_knife_blade": {
+    "caras": 201,
+    "tris": 110,
+    "quads": 91,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_fishermans_hat": {
+  "objetos": {
+   "fishermans_hat": {
+    "caras": 5220,
+    "tris": 164,
+    "quads": 5041,
+    "ngons": 15,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_flathead_screwdriver": {
+  "objetos": {
+   "flathead_screwdriver": {
+    "caras": 1180,
+    "tris": 112,
+    "quads": 1056,
+    "ngons": 12,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_flower_empodium": {
+  "objetos": {
+   "flower_empodium_a_LOD0": {
+    "caras": 395,
+    "tris": 32,
+    "quads": 363,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_empodium_b_LOD0": {
+    "caras": 396,
+    "tris": 34,
+    "quads": 362,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_empodium_c_LOD0": {
+    "caras": 491,
+    "tris": 49,
+    "quads": 442,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_empodium_d_LOD0": {
+    "caras": 180,
+    "tris": 0,
+    "quads": 180,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_empodium_e_LOD0": {
+    "caras": 122,
+    "tris": 0,
+    "quads": 122,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_flower_gazania": {
+  "objetos": {
+   "flower_gazania_a_LOD0": {
+    "caras": 208,
+    "tris": 0,
+    "quads": 208,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_b_LOD0": {
+    "caras": 224,
+    "tris": 0,
+    "quads": 224,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_c_LOD0": {
+    "caras": 376,
+    "tris": 0,
+    "quads": 376,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_d_LOD0": {
+    "caras": 676,
+    "tris": 4,
+    "quads": 672,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_h_LOD0": {
+    "caras": 1782,
+    "tris": 24,
+    "quads": 1758,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_g_LOD0": {
+    "caras": 1514,
+    "tris": 24,
+    "quads": 1490,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_f_LOD0": {
+    "caras": 1370,
+    "tris": 12,
+    "quads": 1358,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_e_LOD0": {
+    "caras": 1056,
+    "tris": 8,
+    "quads": 1048,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_a_LOD1": {
+    "caras": 104,
+    "tris": 0,
+    "quads": 104,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_b_LOD1": {
+    "caras": 112,
+    "tris": 0,
+    "quads": 112,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_c_LOD1": {
+    "caras": 188,
+    "tris": 0,
+    "quads": 188,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_d_LOD1": {
+    "caras": 408,
+    "tris": 4,
+    "quads": 404,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_h_LOD1": {
+    "caras": 796,
+    "tris": 24,
+    "quads": 772,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_g_LOD1": {
+    "caras": 672,
+    "tris": 24,
+    "quads": 648,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_f_LOD1": {
+    "caras": 542,
+    "tris": 12,
+    "quads": 530,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_e_LOD1": {
+    "caras": 408,
+    "tris": 8,
+    "quads": 400,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_a_LOD2": {
+    "caras": 82,
+    "tris": 60,
+    "quads": 22,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_b_LOD2": {
+    "caras": 84,
+    "tris": 56,
+    "quads": 28,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_c_LOD2": {
+    "caras": 142,
+    "tris": 96,
+    "quads": 46,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_d_LOD2": {
+    "caras": 280,
+    "tris": 155,
+    "quads": 125,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_h_LOD2": {
+    "caras": 547,
+    "tris": 310,
+    "quads": 237,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_g_LOD2": {
+    "caras": 452,
+    "tris": 244,
+    "quads": 208,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_f_LOD2": {
+    "caras": 377,
+    "tris": 218,
+    "quads": 159,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_e_LOD2": {
+    "caras": 287,
+    "tris": 171,
+    "quads": 116,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_a_LOD3": {
+    "caras": 47,
+    "tris": 44,
+    "quads": 3,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_b_LOD3": {
+    "caras": 45,
+    "tris": 37,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_c_LOD3": {
+    "caras": 72,
+    "tris": 57,
+    "quads": 15,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_d_LOD3": {
+    "caras": 193,
+    "tris": 146,
+    "quads": 47,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_h_LOD3": {
+    "caras": 382,
+    "tris": 282,
+    "quads": 100,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_g_LOD3": {
+    "caras": 330,
+    "tris": 238,
+    "quads": 92,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_f_LOD3": {
+    "caras": 267,
+    "tris": 207,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_gazania_e_LOD3": {
+    "caras": 194,
+    "tris": 150,
+    "quads": 44,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_flower_heliophila": {
+  "objetos": {
+   "flower_heliophila_medium_LOD0": {
+    "caras": 17592,
+    "tris": 2673,
+    "quads": 14919,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_heliophila_large_LOD0": {
+    "caras": 27785,
+    "tris": 4053,
+    "quads": 23732,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_heliophila_small_LOD0": {
+    "caras": 9443,
+    "tris": 1293,
+    "quads": 8150,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_heliophila_medium_LOD1": {
+    "caras": 17036,
+    "tris": 2260,
+    "quads": 14776,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_heliophila_small_LOD1": {
+    "caras": 8909,
+    "tris": 1056,
+    "quads": 7853,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_heliophila_large_LOD1": {
+    "caras": 29021,
+    "tris": 3742,
+    "quads": 25279,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_heliophila_medium_LOD2": {
+    "caras": 13460,
+    "tris": 1602,
+    "quads": 11858,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_heliophila_small_LOD2": {
+    "caras": 7941,
+    "tris": 826,
+    "quads": 7115,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_heliophila_large_LOD2": {
+    "caras": 22817,
+    "tris": 2566,
+    "quads": 20251,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_heliophila_medium_LOD3": {
+    "caras": 9244,
+    "tris": 6740,
+    "quads": 2504,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_heliophila_small_LOD3": {
+    "caras": 5071,
+    "tris": 3607,
+    "quads": 1464,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_heliophila_large_LOD3": {
+    "caras": 14597,
+    "tris": 10500,
+    "quads": 4097,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_flower_stinkkruid": {
+  "objetos": {
+   "flower_stinkkruid_a_LOD0": {
+    "caras": 20501,
+    "tris": 1091,
+    "quads": 19410,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_stinkkruid_b_LOD0": {
+    "caras": 16294,
+    "tris": 907,
+    "quads": 15387,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_stinkkruid_c_LOD0": {
+    "caras": 2142,
+    "tris": 121,
+    "quads": 2021,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_stinkkruid_d_LOD0": {
+    "caras": 2527,
+    "tris": 93,
+    "quads": 2434,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_flower_ursinia": {
+  "objetos": {
+   "flower_ursinia_a_LOD0": {
+    "caras": 5558,
+    "tris": 481,
+    "quads": 5077,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_ursinia_b_LOD0": {
+    "caras": 3026,
+    "tris": 244,
+    "quads": 2782,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_ursinia_c_LOD0": {
+    "caras": 2243,
+    "tris": 227,
+    "quads": 2016,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_ursinia_d_LOD0": {
+    "caras": 1156,
+    "tris": 45,
+    "quads": 1111,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "flower_ursinia_e_LOD0": {
+    "caras": 996,
+    "tris": 28,
+    "quads": 968,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_folding_wooden_stool": {
+  "objetos": {
+   "folding_wooden_stool": {
+    "caras": 3290,
+    "tris": 256,
+    "quads": 3034,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_food_apple_01": {
+  "objetos": {
+   "food_apple_01": {
+    "caras": 7012,
+    "tris": 7012,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_food_avocado_01": {
+  "objetos": {
+   "food_avocado_01": {
+    "caras": 7743,
+    "tris": 7743,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_food_ginger_01": {
+  "objetos": {
+   "food_ginger_01": {
+    "caras": 7183,
+    "tris": 7161,
+    "quads": 22,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_food_kiwi_01": {
+  "objetos": {
+   "food_kiwi_01": {
+    "caras": 7746,
+    "tris": 7744,
+    "quads": 2,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_food_lime_01": {
+  "objetos": {
+   "food_lime_01": {
+    "caras": 8100,
+    "tris": 8100,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_food_lychee_01": {
+  "objetos": {
+   "food_lychee_01": {
+    "caras": 6783,
+    "tris": 6783,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_food_pears_asian_01": {
+  "objetos": {
+   "food_pears_asian_01_b": {
+    "caras": 1334,
+    "tris": 0,
+    "quads": 1334,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "food_pears_asian_01_c": {
+    "caras": 1270,
+    "tris": 0,
+    "quads": 1270,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "food_pears_asian_01_e": {
+    "caras": 1174,
+    "tris": 0,
+    "quads": 1174,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "food_pears_asian_01_d": {
+    "caras": 1206,
+    "tris": 0,
+    "quads": 1206,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "food_pears_asian_01_a": {
+    "caras": 1302,
+    "tris": 0,
+    "quads": 1302,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_food_pomegranate_01": {
+  "objetos": {
+   "food_pomegranate_01": {
+    "caras": 8142,
+    "tris": 8142,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_football": {
+  "objetos": {
+   "football_deflated": {
+    "caras": 1386,
+    "tris": 396,
+    "quads": 990,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "football_inflated": {
+    "caras": 960,
+    "tris": 0,
+    "quads": 960,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_gallinera_chair": {
+  "objetos": {
+   "gallinera_chair": {
+    "caras": 5930,
+    "tris": 302,
+    "quads": 5626,
+    "ngons": 2,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_gallinera_table": {
+  "objetos": {
+   "gallinera_table": {
+    "caras": 2436,
+    "tris": 48,
+    "quads": 2388,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "gallinera_table_door_a": {
+    "caras": 176,
+    "tris": 0,
+    "quads": 176,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "gallinera_table_door_b": {
+    "caras": 176,
+    "tris": 0,
+    "quads": 176,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_gamepad": {
+  "objetos": {
+   "gamepad": {
+    "caras": 4776,
+    "tris": 8,
+    "quads": 4766,
+    "ngons": 2,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_gaming_console": {
+  "objetos": {
+   "gaming_console": {
+    "caras": 16377,
+    "tris": 1066,
+    "quads": 15311,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL"
+    ]
+   },
+   "gaming_console_lid": {
+    "caras": 11,
+    "tris": 0,
+    "quads": 11,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL"
+    ]
+   }
+  }
+ },
+ "ph_garden_gloves_01": {
+  "objetos": {
+   "garden_gloves_01": {
+    "caras": 3411,
+    "tris": 0,
+    "quads": 3411,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_garden_gnome": {
+  "objetos": {
+   "garden_gnome": {
+    "caras": 15098,
+    "tris": 1338,
+    "quads": 13760,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_garden_hose_wall_mounted_01": {
+  "objetos": {
+   "garden_hose_wall_bracket": {
+    "caras": 213,
+    "tris": 82,
+    "quads": 131,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "garden_hose": {
+    "caras": 5676,
+    "tris": 12,
+    "quads": 5664,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_garden_sprinkler_01": {
+  "objetos": {
+   "garden_sprinkler_01_spinner": {
+    "caras": 368,
+    "tris": 88,
+    "quads": 280,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "garden_sprinkler_01_nozel_left": {
+    "caras": 812,
+    "tris": 158,
+    "quads": 654,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "garden_sprinkler_01_nozel_right": {
+    "caras": 812,
+    "tris": 158,
+    "quads": 654,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "garden_sprinkler_01_body_main": {
+    "caras": 1801,
+    "tris": 502,
+    "quads": 1299,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "garden_sprinkler_01_wheels": {
+    "caras": 830,
+    "tris": 148,
+    "quads": 682,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_gate_latch_01": {
+  "objetos": {
+   "gate_latch_01_frame": {
+    "caras": 1478,
+    "tris": 0,
+    "quads": 1478,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "gate_latch_01_latch": {
+    "caras": 672,
+    "tris": 0,
+    "quads": 672,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "gate_latch_01_hook": {
+    "caras": 590,
+    "tris": 0,
+    "quads": 590,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_gothic_coffee_table": {
+  "objetos": {
+   "gothic_coffee_table": {
+    "caras": 12350,
+    "tris": 864,
+    "quads": 11486,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_gothic_statue": {
+  "objetos": {
+   "gothic_statue": {
+    "caras": 14890,
+    "tris": 2041,
+    "quads": 12849,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_grass_bermuda_01": {
+  "objetos": {
+   "grass_bermuda_01_geometry_dead_a": {
+    "caras": 7,
+    "tris": 2,
+    "quads": 5,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_dead_b": {
+    "caras": 7,
+    "tris": 2,
+    "quads": 5,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_flattened_a": {
+    "caras": 11,
+    "tris": 3,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_medium_a": {
+    "caras": 10,
+    "tris": 3,
+    "quads": 7,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_medium_b": {
+    "caras": 4,
+    "tris": 0,
+    "quads": 4,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_medium_c": {
+    "caras": 12,
+    "tris": 4,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_medium_d": {
+    "caras": 9,
+    "tris": 4,
+    "quads": 5,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_medium_e": {
+    "caras": 14,
+    "tris": 4,
+    "quads": 10,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_medium_f": {
+    "caras": 18,
+    "tris": 6,
+    "quads": 12,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_seedling_a": {
+    "caras": 86,
+    "tris": 25,
+    "quads": 61,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_seedling_b": {
+    "caras": 82,
+    "tris": 24,
+    "quads": 58,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_seedling_c": {
+    "caras": 76,
+    "tris": 24,
+    "quads": 52,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_seedling_d": {
+    "caras": 158,
+    "tris": 48,
+    "quads": 110,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_single_a": {
+    "caras": 8,
+    "tris": 1,
+    "quads": 7,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_single_b": {
+    "caras": 8,
+    "tris": 1,
+    "quads": 7,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_small_a": {
+    "caras": 7,
+    "tris": 2,
+    "quads": 5,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_small_b": {
+    "caras": 7,
+    "tris": 2,
+    "quads": 5,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_small_c": {
+    "caras": 10,
+    "tris": 2,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_small_d": {
+    "caras": 6,
+    "tris": 2,
+    "quads": 4,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_small_e": {
+    "caras": 6,
+    "tris": 2,
+    "quads": 4,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_small_f": {
+    "caras": 6,
+    "tris": 2,
+    "quads": 4,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_geometry_nodes": {
+    "caras": 512,
+    "tris": 64,
+    "quads": 448,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "grass_bermuda_01_dead_a": {
+    "caras": 7,
+    "tris": 2,
+    "quads": 5,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_dead_b": {
+    "caras": 7,
+    "tris": 2,
+    "quads": 5,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_flattened_a": {
+    "caras": 11,
+    "tris": 3,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_medium_a": {
+    "caras": 10,
+    "tris": 3,
+    "quads": 7,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_medium_b": {
+    "caras": 4,
+    "tris": 0,
+    "quads": 4,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_medium_c": {
+    "caras": 12,
+    "tris": 4,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_medium_d": {
+    "caras": 9,
+    "tris": 4,
+    "quads": 5,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_medium_e": {
+    "caras": 14,
+    "tris": 4,
+    "quads": 10,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_medium_f": {
+    "caras": 18,
+    "tris": 6,
+    "quads": 12,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_seedling_a": {
+    "caras": 86,
+    "tris": 25,
+    "quads": 61,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_seedling_b": {
+    "caras": 82,
+    "tris": 24,
+    "quads": 58,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_seedling_c": {
+    "caras": 76,
+    "tris": 24,
+    "quads": 52,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_seedling_d": {
+    "caras": 158,
+    "tris": 48,
+    "quads": 110,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_single_a": {
+    "caras": 8,
+    "tris": 1,
+    "quads": 7,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_single_b": {
+    "caras": 8,
+    "tris": 1,
+    "quads": 7,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_small_a": {
+    "caras": 7,
+    "tris": 2,
+    "quads": 5,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_small_b": {
+    "caras": 7,
+    "tris": 2,
+    "quads": 5,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_small_c": {
+    "caras": 10,
+    "tris": 2,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_small_d": {
+    "caras": 6,
+    "tris": 2,
+    "quads": 4,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_small_e": {
+    "caras": 6,
+    "tris": 2,
+    "quads": 4,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_bermuda_01_small_f": {
+    "caras": 6,
+    "tris": 2,
+    "quads": 4,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_grass_medium_01": {
+  "objetos": {
+   "grass_medium_01_geonodes_small_a_LOD0": {
+    "caras": 433,
+    "tris": 33,
+    "quads": 400,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_large_b_LOD0": {
+    "caras": 2399,
+    "tris": 172,
+    "quads": 2227,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_mid_b_LOD0": {
+    "caras": 637,
+    "tris": 17,
+    "quads": 620,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tall_b_LOD0": {
+    "caras": 161,
+    "tris": 12,
+    "quads": 149,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tall_a_LOD0": {
+    "caras": 147,
+    "tris": 4,
+    "quads": 143,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tall_c_LOD0": {
+    "caras": 175,
+    "tris": 10,
+    "quads": 165,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_small_b_LOD0": {
+    "caras": 338,
+    "tris": 23,
+    "quads": 315,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_mid_c_LOD0": {
+    "caras": 752,
+    "tris": 38,
+    "quads": 714,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_mid_a_LOD0": {
+    "caras": 1148,
+    "tris": 9,
+    "quads": 1139,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_large_a_LOD0": {
+    "caras": 3277,
+    "tris": 132,
+    "quads": 3145,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_large_c_LOD0": {
+    "caras": 3048,
+    "tris": 151,
+    "quads": 2897,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tiny_c_LOD0": {
+    "caras": 20,
+    "tris": 0,
+    "quads": 20,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tiny_a_LOD0": {
+    "caras": 40,
+    "tris": 1,
+    "quads": 39,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tiny_b_LOD0": {
+    "caras": 15,
+    "tris": 2,
+    "quads": 13,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tiny_d_LOD0": {
+    "caras": 16,
+    "tris": 0,
+    "quads": 16,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tiny_e_LOD0": {
+    "caras": 32,
+    "tris": 2,
+    "quads": 30,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tiny_f_LOD0": {
+    "caras": 32,
+    "tris": 4,
+    "quads": 28,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_mid_c_LOD1": {
+    "caras": 338,
+    "tris": 21,
+    "quads": 317,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_large_c_LOD1": {
+    "caras": 1205,
+    "tris": 74,
+    "quads": 1131,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_large_b_LOD1": {
+    "caras": 1282,
+    "tris": 117,
+    "quads": 1165,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_mid_b_LOD1": {
+    "caras": 342,
+    "tris": 22,
+    "quads": 320,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_mid_a_LOD1": {
+    "caras": 664,
+    "tris": 19,
+    "quads": 645,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_large_a_LOD1": {
+    "caras": 1181,
+    "tris": 61,
+    "quads": 1120,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_small_a_LOD1": {
+    "caras": 347,
+    "tris": 33,
+    "quads": 314,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tall_b_LOD1": {
+    "caras": 113,
+    "tris": 11,
+    "quads": 102,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tall_a_LOD1": {
+    "caras": 82,
+    "tris": 1,
+    "quads": 81,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tall_c_LOD1": {
+    "caras": 113,
+    "tris": 7,
+    "quads": 106,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_small_b_LOD1": {
+    "caras": 211,
+    "tris": 19,
+    "quads": 192,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tiny_c_LOD1": {
+    "caras": 15,
+    "tris": 0,
+    "quads": 15,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tiny_a_LOD1": {
+    "caras": 30,
+    "tris": 1,
+    "quads": 29,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tiny_b_LOD1": {
+    "caras": 11,
+    "tris": 2,
+    "quads": 9,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tiny_d_LOD1": {
+    "caras": 13,
+    "tris": 0,
+    "quads": 13,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tiny_e_LOD1": {
+    "caras": 23,
+    "tris": 2,
+    "quads": 21,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tiny_f_LOD1": {
+    "caras": 24,
+    "tris": 4,
+    "quads": 20,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_mid_c_LOD2": {
+    "caras": 184,
+    "tris": 20,
+    "quads": 164,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_large_c_LOD2": {
+    "caras": 539,
+    "tris": 46,
+    "quads": 493,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_large_b_LOD2": {
+    "caras": 474,
+    "tris": 58,
+    "quads": 416,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_mid_b_LOD2": {
+    "caras": 177,
+    "tris": 20,
+    "quads": 157,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_mid_a_LOD2": {
+    "caras": 337,
+    "tris": 15,
+    "quads": 322,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_large_a_LOD2": {
+    "caras": 527,
+    "tris": 43,
+    "quads": 484,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_small_a_LOD2": {
+    "caras": 268,
+    "tris": 43,
+    "quads": 225,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tall_b_LOD2": {
+    "caras": 88,
+    "tris": 12,
+    "quads": 76,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tall_a_LOD2": {
+    "caras": 63,
+    "tris": 5,
+    "quads": 58,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tall_c_LOD2": {
+    "caras": 85,
+    "tris": 8,
+    "quads": 77,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_small_b_LOD2": {
+    "caras": 151,
+    "tris": 19,
+    "quads": 132,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tiny_c_LOD2": {
+    "caras": 9,
+    "tris": 0,
+    "quads": 9,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tiny_a_LOD2": {
+    "caras": 18,
+    "tris": 1,
+    "quads": 17,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tiny_b_LOD2": {
+    "caras": 8,
+    "tris": 3,
+    "quads": 5,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tiny_d_LOD2": {
+    "caras": 8,
+    "tris": 2,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tiny_e_LOD2": {
+    "caras": 19,
+    "tris": 4,
+    "quads": 15,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geonodes_tiny_f_LOD2": {
+    "caras": 21,
+    "tris": 5,
+    "quads": 16,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_geometry_nodes": {
+    "caras": 512,
+    "tris": 64,
+    "quads": 448,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "grass_medium_01_small_a_LOD0": {
+    "caras": 433,
+    "tris": 33,
+    "quads": 400,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_large_b_LOD0": {
+    "caras": 2399,
+    "tris": 172,
+    "quads": 2227,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_mid_b_LOD0": {
+    "caras": 637,
+    "tris": 17,
+    "quads": 620,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tall_b_LOD0": {
+    "caras": 161,
+    "tris": 12,
+    "quads": 149,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tall_a_LOD0": {
+    "caras": 147,
+    "tris": 4,
+    "quads": 143,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tall_c_LOD0": {
+    "caras": 175,
+    "tris": 10,
+    "quads": 165,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_small_b_LOD0": {
+    "caras": 338,
+    "tris": 23,
+    "quads": 315,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_mid_c_LOD0": {
+    "caras": 752,
+    "tris": 38,
+    "quads": 714,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_mid_a_LOD0": {
+    "caras": 1148,
+    "tris": 9,
+    "quads": 1139,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_large_a_LOD0": {
+    "caras": 3277,
+    "tris": 132,
+    "quads": 3145,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_large_c_LOD0": {
+    "caras": 3048,
+    "tris": 151,
+    "quads": 2897,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tiny_c_LOD0": {
+    "caras": 20,
+    "tris": 0,
+    "quads": 20,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tiny_a_LOD0": {
+    "caras": 40,
+    "tris": 1,
+    "quads": 39,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tiny_b_LOD0": {
+    "caras": 15,
+    "tris": 2,
+    "quads": 13,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tiny_d_LOD0": {
+    "caras": 16,
+    "tris": 0,
+    "quads": 16,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tiny_e_LOD0": {
+    "caras": 32,
+    "tris": 2,
+    "quads": 30,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tiny_f_LOD0": {
+    "caras": 32,
+    "tris": 4,
+    "quads": 28,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_mid_c_LOD1": {
+    "caras": 338,
+    "tris": 21,
+    "quads": 317,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_large_c_LOD1": {
+    "caras": 1205,
+    "tris": 74,
+    "quads": 1131,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_large_b_LOD1": {
+    "caras": 1282,
+    "tris": 117,
+    "quads": 1165,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_mid_b_LOD1": {
+    "caras": 342,
+    "tris": 22,
+    "quads": 320,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_mid_a_LOD1": {
+    "caras": 664,
+    "tris": 19,
+    "quads": 645,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_large_a_LOD1": {
+    "caras": 1181,
+    "tris": 61,
+    "quads": 1120,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_small_a_LOD1": {
+    "caras": 347,
+    "tris": 33,
+    "quads": 314,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tall_b_LOD1": {
+    "caras": 113,
+    "tris": 11,
+    "quads": 102,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tall_a_LOD1": {
+    "caras": 82,
+    "tris": 1,
+    "quads": 81,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tall_c_LOD1": {
+    "caras": 113,
+    "tris": 7,
+    "quads": 106,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_small_b_LOD1": {
+    "caras": 211,
+    "tris": 19,
+    "quads": 192,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tiny_c_LOD1": {
+    "caras": 15,
+    "tris": 0,
+    "quads": 15,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tiny_a_LOD1": {
+    "caras": 30,
+    "tris": 1,
+    "quads": 29,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tiny_b_LOD1": {
+    "caras": 11,
+    "tris": 2,
+    "quads": 9,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tiny_d_LOD1": {
+    "caras": 13,
+    "tris": 0,
+    "quads": 13,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tiny_e_LOD1": {
+    "caras": 23,
+    "tris": 2,
+    "quads": 21,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tiny_f_LOD1": {
+    "caras": 24,
+    "tris": 4,
+    "quads": 20,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_mid_c_LOD2": {
+    "caras": 184,
+    "tris": 20,
+    "quads": 164,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_large_c_LOD2": {
+    "caras": 539,
+    "tris": 46,
+    "quads": 493,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_large_b_LOD2": {
+    "caras": 474,
+    "tris": 58,
+    "quads": 416,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_mid_b_LOD2": {
+    "caras": 177,
+    "tris": 20,
+    "quads": 157,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_mid_a_LOD2": {
+    "caras": 337,
+    "tris": 15,
+    "quads": 322,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_large_a_LOD2": {
+    "caras": 527,
+    "tris": 43,
+    "quads": 484,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_small_a_LOD2": {
+    "caras": 268,
+    "tris": 43,
+    "quads": 225,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tall_b_LOD2": {
+    "caras": 88,
+    "tris": 12,
+    "quads": 76,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tall_a_LOD2": {
+    "caras": 63,
+    "tris": 5,
+    "quads": 58,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tall_c_LOD2": {
+    "caras": 85,
+    "tris": 8,
+    "quads": 77,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tiny_c_LOD2": {
+    "caras": 9,
+    "tris": 0,
+    "quads": 9,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tiny_a_LOD2": {
+    "caras": 18,
+    "tris": 1,
+    "quads": 17,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tiny_b_LOD2": {
+    "caras": 8,
+    "tris": 3,
+    "quads": 5,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tiny_d_LOD2": {
+    "caras": 8,
+    "tris": 2,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tiny_e_LOD2": {
+    "caras": 19,
+    "tris": 4,
+    "quads": 15,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_tiny_f_LOD2": {
+    "caras": 21,
+    "tris": 5,
+    "quads": 16,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_01_small_b_LOD2": {
+    "caras": 151,
+    "tris": 19,
+    "quads": 132,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_grass_medium_02": {
+  "objetos": {
+   "grass_medium_02_geometry_nodes": {
+    "caras": 512,
+    "tris": 64,
+    "quads": 448,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "grass_medium_02_a": {
+    "caras": 365,
+    "tris": 16,
+    "quads": 349,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_02_b": {
+    "caras": 900,
+    "tris": 40,
+    "quads": 860,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_02_c": {
+    "caras": 622,
+    "tris": 29,
+    "quads": 593,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_02_d": {
+    "caras": 1274,
+    "tris": 59,
+    "quads": 1215,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "grass_medium_02_e": {
+    "caras": 853,
+    "tris": 42,
+    "quads": 811,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_hamburger_buns": {
+  "objetos": {
+   "hamburger_buns_01": {
+    "caras": 1944,
+    "tris": 0,
+    "quads": 1944,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "hamburger_buns_02": {
+    "caras": 1975,
+    "tris": 0,
+    "quads": 1975,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "hamburger_buns_03": {
+    "caras": 1875,
+    "tris": 0,
+    "quads": 1875,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_hand_plane_no4": {
+  "objetos": {
+   "hand_plane_no4": {
+    "caras": 4099,
+    "tris": 8,
+    "quads": 4075,
+    "ngons": 16,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_hand_truck": {
+  "objetos": {
+   "hand_truck": {
+    "caras": 6728,
+    "tris": 236,
+    "quads": 6492,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_handsaw_wood": {
+  "objetos": {
+   "handsaw_wood": {
+    "caras": 1274,
+    "tris": 31,
+    "quads": 1220,
+    "ngons": 23,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_hanging_industrial_lamp": {
+  "objetos": {
+   "hanging_industrial_lamp": {
+    "caras": 4931,
+    "tris": 344,
+    "quads": 4586,
+    "ngons": 1,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_hanging_picture_frame_01": {
+  "objetos": {
+   "hanging_picture_frame_01": {
+    "caras": 1357,
+    "tris": 128,
+    "quads": 1229,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_hanging_picture_frame_02": {
+  "objetos": {
+   "hanging_picture_frame_02": {
+    "caras": 1895,
+    "tris": 112,
+    "quads": 1783,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ }
+}

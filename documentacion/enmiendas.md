@@ -55,3 +55,15 @@ Con N = 10,000 el sesgo llega a +1.05 % (toro), del mismo orden que el CV; con N
 - **Calibración (C3), parámetros fijados antes de correr en `config/fase1_proxy.yaml`:** P = 20 mallas quad sintéticas (por instrucción de Iván del 2026-10-06: "probemos con puros datos sintéticos, después revisamos con otro dataset"; `referencias/control_quads/` está vacía); N1 = 20 objetos "scanned"; N2 = las mismas 20 formas de P remalladas isotrópicamente. Criterio prefijado: AUC ≥ 0.90 en P vs (N1 ∪ N2) y especificidad ≥ 0.85 en el umbral de Youden, con la configuración por defecto de Blender (40°/40°).
 - **Resultado:** el criterio NO se cumple. Configuración primaria: AUC = 0.644, especificidad = 0.725 en el umbral de Youden (0.789). Alternativas: estricta (25°/25°) AUC = 0.771; permisiva (60°/60°) AUC = 0.781. Fuente: `metricas/fase1_calibracion_proxy_resumen.json`.
 - **Estado:** el proxy no se usa como filtro. Conforme a la instrucción de C3, no se propuso otro proxy. El filtro de quads queda sin sustituto hasta que Iván decida (ver Pendientes del reporte de datos). C5 y C6 quedan en espera.
+
+## E-006 · Fuentes que conservan quads en lugar de Objaverse 1.0 / Objaverse++ (2026-10-08) — PROPUESTA, lote piloto hecho
+
+- **Protocolo:** conjunto proxy de Objaverse++ / Objaverse 1.0 (GLB).
+- **Problema:** los GLB solo contienen triángulos y el proxy de quads no pasó la calibración (E-005).
+- **Cambio propuesto:** usar fuentes cuyos archivos conservan las caras poligonales del artista y aplicar el filtro de quads del protocolo tal cual (quads / caras de la componente principal > 0.8):
+  1. Poly Haven (CC0; `.blend`), 2. Blender Human Base Meshes (CC0; `.blend`), 3. Objaverse-XL, parte de GitHub (`.obj` y `.fbx`; licencia del repositorio).
+- **Instrucción de Iván (2026-10-08):** "Usa los datasets que mejor se adapten a lo que necesitamos". La selección de fuentes es de Claude Code.
+- **Parámetros** (`config/fase1_fuentes_quads.yaml`, fijados antes de descargar): quads > 0.8; caras poligonales de la componente principal en [1,000, 30,000]; `umbral_area_principal` = 0.75 (sigue TENTATIVO); reparación con E95 ≤ 1e-4.
+- **Desviaciones que implica y que requieren confirmación:** (a) en Objaverse-XL/GitHub no existen las anotaciones de calidad, escena, multiobjeto ni transparencia de Objaverse++; (b) las licencias de GitHub no son CC-BY/CC0 en su mayoría: se propone admitir licencias permisivas (MIT, Apache-2.0, BSD, Unlicense, CC0, CC-BY); (c) no se abren `.blend` de repositorios arbitrarios.
+- **Resultado del lote piloto:** `metricas/fase1_fuentes_quads_resumen.json`. Pasan todos los filtros: Poly Haven 71/509, Human Base Meshes 11/382 objetos, Objaverse-XL/GitHub 3/47.
+- **Estado:** pendiente de aprobación de Iván antes de la descarga masiva.

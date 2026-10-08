@@ -1,0 +1,375 @@
+{
+ "ph_fire_hydrant": {
+  "objetos_malla": 10,
+  "caras": 43710,
+  "tris": 1104,
+  "quads": 42606,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_fish_knife": {
+  "objetos_malla": 2,
+  "caras": 1830,
+  "tris": 926,
+  "quads": 903,
+  "ngons": 1,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_fishermans_hat": {
+  "objetos_malla": 1,
+  "caras": 5220,
+  "tris": 164,
+  "quads": 5041,
+  "ngons": 15,
+  "modificadores": []
+ },
+ "ph_flathead_screwdriver": {
+  "objetos_malla": 1,
+  "caras": 1180,
+  "tris": 112,
+  "quads": 1056,
+  "ngons": 12,
+  "modificadores": []
+ },
+ "ph_flower_empodium": {
+  "objetos_malla": 5,
+  "caras": 1584,
+  "tris": 115,
+  "quads": 1469,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_flower_gazania": {
+  "objetos_malla": 32,
+  "caras": 14217,
+  "tris": 2615,
+  "quads": 11602,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_flower_heliophila": {
+  "objetos_malla": 12,
+  "caras": 182916,
+  "tris": 40918,
+  "quads": 141998,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_flower_stinkkruid": {
+  "objetos_malla": 4,
+  "caras": 41464,
+  "tris": 2212,
+  "quads": 39252,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_flower_ursinia": {
+  "objetos_malla": 5,
+  "caras": 12979,
+  "tris": 1025,
+  "quads": 11954,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_folding_wooden_stool": {
+  "objetos_malla": 1,
+  "caras": 3290,
+  "tris": 256,
+  "quads": 3034,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_food_apple_01": {
+  "objetos_malla": 1,
+  "caras": 7012,
+  "tris": 7012,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_food_avocado_01": {
+  "objetos_malla": 1,
+  "caras": 7743,
+  "tris": 7743,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_food_ginger_01": {
+  "objetos_malla": 1,
+  "caras": 7183,
+  "tris": 7161,
+  "quads": 22,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_food_kiwi_01": {
+  "objetos_malla": 1,
+  "caras": 7746,
+  "tris": 7744,
+  "quads": 2,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_food_lime_01": {
+  "objetos_malla": 1,
+  "caras": 8100,
+  "tris": 8100,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_food_lychee_01": {
+  "objetos_malla": 1,
+  "caras": 6783,
+  "tris": 6783,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_food_pears_asian_01": {
+  "objetos_malla": 5,
+  "caras": 6286,
+  "tris": 0,
+  "quads": 6286,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_food_pomegranate_01": {
+  "objetos_malla": 1,
+  "caras": 8142,
+  "tris": 8142,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_football": {
+  "objetos_malla": 2,
+  "caras": 2346,
+  "tris": 396,
+  "quads": 1950,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_gallinera_chair": {
+  "objetos_malla": 1,
+  "caras": 5930,
+  "tris": 302,
+  "quads": 5626,
+  "ngons": 2,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_gallinera_table": {
+  "objetos_malla": 3,
+  "caras": 2788,
+  "tris": 48,
+  "quads": 2740,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_gamepad": {
+  "objetos_malla": 1,
+  "caras": 4776,
+  "tris": 8,
+  "quads": 4766,
+  "ngons": 2,
+  "modificadores": []
+ },
+ "ph_gaming_console": {
+  "objetos_malla": 2,
+  "caras": 16388,
+  "tris": 1066,
+  "quads": 15322,
+  "ngons": 0,
+  "modificadores": [
+   "BEVEL"
+  ]
+ },
+ "ph_garden_gloves_01": {
+  "objetos_malla": 1,
+  "caras": 3411,
+  "tris": 0,
+  "quads": 3411,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_garden_gnome": {
+  "objetos_malla": 1,
+  "caras": 15098,
+  "tris": 1338,
+  "quads": 13760,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_garden_hose_wall_mounted_01": {
+  "objetos_malla": 2,
+  "caras": 5889,
+  "tris": 94,
+  "quads": 5795,
+  "ngons": 0,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_garden_sprinkler_01": {
+  "objetos_malla": 5,
+  "caras": 4623,
+  "tris": 1054,
+  "quads": 3569,
+  "ngons": 0,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_gate_latch_01": {
+  "objetos_malla": 3,
+  "caras": 2740,
+  "tris": 0,
+  "quads": 2740,
+  "ngons": 0,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_gothic_coffee_table": {
+  "objetos_malla": 1,
+  "caras": 12350,
+  "tris": 864,
+  "quads": 11486,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_gothic_statue": {
+  "objetos_malla": 1,
+  "caras": 14890,
+  "tris": 2041,
+  "quads": 12849,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_grass_bermuda_01": {
+  "objetos_malla": 43,
+  "caras": 1616,
+  "tris": 390,
+  "quads": 1226,
+  "ngons": 0,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_grass_medium_01": {
+  "objetos_malla": 103,
+  "caras": 43792,
+  "tris": 2680,
+  "quads": 41112,
+  "ngons": 0,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_grass_medium_02": {
+  "objetos_malla": 6,
+  "caras": 4526,
+  "tris": 250,
+  "quads": 4276,
+  "ngons": 0,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_hamburger_buns": {
+  "objetos_malla": 3,
+  "caras": 5794,
+  "tris": 0,
+  "quads": 5794,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_hand_plane_no4": {
+  "objetos_malla": 1,
+  "caras": 4099,
+  "tris": 8,
+  "quads": 4075,
+  "ngons": 16,
+  "modificadores": []
+ },
+ "ph_hand_truck": {
+  "objetos_malla": 1,
+  "caras": 6728,
+  "tris": 236,
+  "quads": 6492,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_handsaw_wood": {
+  "objetos_malla": 1,
+  "caras": 1274,
+  "tris": 31,
+  "quads": 1220,
+  "ngons": 23,
+  "modificadores": []
+ },
+ "ph_hanging_industrial_lamp": {
+  "objetos_malla": 1,
+  "caras": 4931,
+  "tris": 344,
+  "quads": 4586,
+  "ngons": 1,
+  "modificadores": []
+ },
+ "ph_hanging_picture_frame_01": {
+  "objetos_malla": 1,
+  "caras": 1357,
+  "tris": 128,
+  "quads": 1229,
+  "ngons": 0,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_hanging_picture_frame_02": {
+  "objetos_malla": 1,
+  "caras": 1895,
+  "tris": 112,
+  "quads": 1783,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ }
+}

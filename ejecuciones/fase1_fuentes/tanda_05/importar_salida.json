@@ -1,0 +1,380 @@
+{
+ "ph_hanging_picture_frame_03": {
+  "objetos_malla": 2,
+  "caras": 12574,
+  "tris": 840,
+  "quads": 11694,
+  "ngons": 40,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_hatchet": {
+  "objetos_malla": 1,
+  "caras": 2699,
+  "tris": 148,
+  "quads": 2551,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_horse_head": {
+  "objetos_malla": 1,
+  "caras": 6062,
+  "tris": 56,
+  "quads": 6006,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_horse_statue_01": {
+  "objetos_malla": 1,
+  "caras": 11219,
+  "tris": 50,
+  "quads": 11169,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_industrial_caged_sconce": {
+  "objetos_malla": 11,
+  "caras": 14199,
+  "tris": 1822,
+  "quads": 12377,
+  "ngons": 0,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_industrial_coffee_table": {
+  "objetos_malla": 1,
+  "caras": 20770,
+  "tris": 240,
+  "quads": 20530,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_industrial_microscope": {
+  "objetos_malla": 2,
+  "caras": 9371,
+  "tris": 2146,
+  "quads": 7224,
+  "ngons": 1,
+  "modificadores": []
+ },
+ "ph_industrial_pastic_container": {
+  "objetos_malla": 3,
+  "caras": 4051,
+  "tris": 1004,
+  "quads": 3043,
+  "ngons": 4,
+  "modificadores": []
+ },
+ "ph_industrial_pipe_lamp": {
+  "objetos_malla": 3,
+  "caras": 4593,
+  "tris": 560,
+  "quads": 4033,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "TRIANGULATE"
+  ]
+ },
+ "ph_industrial_storage_cart": {
+  "objetos_malla": 1,
+  "caras": 10049,
+  "tris": 1196,
+  "quads": 8853,
+  "ngons": 0,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_industrial_wall_lamp": {
+  "objetos_malla": 1,
+  "caras": 2486,
+  "tris": 526,
+  "quads": 1960,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_industrial_wall_sconce": {
+  "objetos_malla": 1,
+  "caras": 4971,
+  "tris": 148,
+  "quads": 4791,
+  "ngons": 32,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_island_tree_01": {
+  "objetos_malla": 17,
+  "caras": 1327344,
+  "tris": 489612,
+  "quads": 837732,
+  "ngons": 0,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_island_tree_02": {
+  "objetos_malla": 3,
+  "caras": 874784,
+  "tris": 328007,
+  "quads": 546777,
+  "ngons": 0,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_jug_01": {
+  "objetos_malla": 1,
+  "caras": 2936,
+  "tris": 104,
+  "quads": 2830,
+  "ngons": 2,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_katana_stand_01": {
+  "objetos_malla": 1,
+  "caras": 1892,
+  "tris": 4,
+  "quads": 1888,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_kite_shield": {
+  "objetos_malla": 3,
+  "caras": 5374,
+  "tris": 465,
+  "quads": 4888,
+  "ngons": 21,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_korean_fire_extinguisher_01": {
+  "objetos_malla": 1,
+  "caras": 6258,
+  "tris": 2611,
+  "quads": 3639,
+  "ngons": 8,
+  "modificadores": []
+ },
+ "ph_korean_public_payphone_01": {
+  "objetos_malla": 1,
+  "caras": 48132,
+  "tris": 48132,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_ladder_sectioned_01": {
+  "objetos_malla": 4,
+  "caras": 15867,
+  "tris": 2695,
+  "quads": 13149,
+  "ngons": 23,
+  "modificadores": [
+   "EDGE_SPLIT"
+  ]
+ },
+ "ph_lambis_shell": {
+  "objetos_malla": 1,
+  "caras": 6249,
+  "tris": 0,
+  "quads": 6249,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_lantern_chandelier_01": {
+  "objetos_malla": 1,
+  "caras": 5861,
+  "tris": 5759,
+  "quads": 101,
+  "ngons": 1,
+  "modificadores": []
+ },
+ "ph_large_castle_door": {
+  "objetos_malla": 3,
+  "caras": 6639,
+  "tris": 790,
+  "quads": 5830,
+  "ngons": 19,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_large_iron_gate": {
+  "objetos_malla": 4,
+  "caras": 19142,
+  "tris": 144,
+  "quads": 18998,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_lateral_sea_marker": {
+  "objetos_malla": 1,
+  "caras": 6624,
+  "tris": 234,
+  "quads": 6390,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_leather_cleaner_can": {
+  "objetos_malla": 1,
+  "caras": 1176,
+  "tris": 56,
+  "quads": 1120,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_leipoldtia_schultzei": {
+  "objetos_malla": 9,
+  "caras": 404338,
+  "tris": 154764,
+  "quads": 249406,
+  "ngons": 168,
+  "modificadores": []
+ },
+ "ph_lemon": {
+  "objetos_malla": 1,
+  "caras": 2006,
+  "tris": 0,
+  "quads": 2006,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_life_jacket": {
+  "objetos_malla": 1,
+  "caras": 4924,
+  "tris": 880,
+  "quads": 4044,
+  "ngons": 0,
+  "modificadores": [
+   "TRIANGULATE"
+  ]
+ },
+ "ph_lifebuoy": {
+  "objetos_malla": 1,
+  "caras": 5364,
+  "tris": 0,
+  "quads": 5364,
+  "ngons": 0,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_lightbulb_01": {
+  "objetos_malla": 1,
+  "caras": 2192,
+  "tris": 12,
+  "quads": 2180,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_lightbulb_led": {
+  "objetos_malla": 1,
+  "caras": 3216,
+  "tris": 12,
+  "quads": 3204,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_lion_head": {
+  "objetos_malla": 1,
+  "caras": 23645,
+  "tris": 76,
+  "quads": 23569,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_long_life_food": {
+  "objetos_malla": 4,
+  "caras": 2410,
+  "tris": 120,
+  "quads": 2286,
+  "ngons": 4,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_lubricant_spray": {
+  "objetos_malla": 3,
+  "caras": 2787,
+  "tris": 102,
+  "quads": 2681,
+  "ngons": 4,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_machete": {
+  "objetos_malla": 1,
+  "caras": 1540,
+  "tris": 48,
+  "quads": 1492,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "SUBSURF"
+  ]
+ },
+ "ph_magnifying_glass_01": {
+  "objetos_malla": 1,
+  "caras": 3716,
+  "tris": 192,
+  "quads": 3524,
+  "ngons": 0,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_mantel_clock_01": {
+  "objetos_malla": 2,
+  "caras": 12906,
+  "tris": 91,
+  "quads": 12815,
+  "ngons": 0,
+  "modificadores": [
+   "ARMATURE",
+   "SUBSURF",
+   "TRIANGULATE"
+  ]
+ },
+ "ph_marble_bust_01": {
+  "objetos_malla": 1,
+  "caras": 8786,
+  "tris": 116,
+  "quads": 8670,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_measuring_tape_01": {
+  "objetos_malla": 1,
+  "caras": 1645,
+  "tris": 422,
+  "quads": 1223,
+  "ngons": 0,
+  "modificadores": []
+ }
+}

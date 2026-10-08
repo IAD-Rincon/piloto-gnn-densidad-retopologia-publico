@@ -1,0 +1,23 @@
+# Fase 1 (enmienda E-006): fuentes que conservan las caras poligonales originales. Fijado antes de descargar.
+semilla_global: 20261008
+filtros_malla:                      # los del protocolo, con componente principal (E-004)
+  proporcion_quads_min: 0.8         # quads / caras poligonales de la componente principal
+  caras_min: 1000                   # caras poligonales de la componente principal
+  caras_max: 30000
+  umbral_area_principal: 0.75       # TENTATIVO (pendiente de Iván)
+  tol_e95_reparacion: 1.0e-4
+polyhaven:
+  api: https://api.polyhaven.com
+  agente: piloto-tesis-upchiapas/0.1
+  resolucion: 1k                    # la geometría no depende de la resolución de textura
+  bytes_max: 60000000
+human_base_meshes:
+  url: https://download.blender.org/demo/asset-bundles/human-base-meshes/human-base-meshes-bundle-v1.4.1.zip   # la URL de blender.org/download/demo es una página intermedia
+objaverse_xl_github:
+  tipos: [obj, fbx]                 # sin .blend de repositorios arbitrarios
+  licencias: ["Creative Commons Zero v1.0 Universal", "The Unlicense", "Creative Commons - Attribution",
+              "MIT License", "Apache License 2.0", 'BSD 3-Clause "New" or "Revised" License',
+              'BSD 2-Clause "Simplified" License']   # permisivas; a confirmar por Iván
+  n_lote: 50
+  semilla: 4
+  bytes_max: 50000000

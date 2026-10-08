@@ -1,0 +1,959 @@
+{
+ "ph_hanging_picture_frame_03": {
+  "objetos": {
+   "hanging_picture_frame_03": {
+    "caras": 11550,
+    "tris": 840,
+    "quads": 10670,
+    "ngons": 40,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "hanging_picture_frame_03_glass": {
+    "caras": 1024,
+    "tris": 0,
+    "quads": 1024,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_hatchet": {
+  "objetos": {
+   "hatchet": {
+    "caras": 2699,
+    "tris": 148,
+    "quads": 2551,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_horse_head": {
+  "objetos": {
+   "horse_head": {
+    "caras": 6062,
+    "tris": 56,
+    "quads": 6006,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_horse_statue_01": {
+  "objetos": {
+   "horse_statue_01": {
+    "caras": 11219,
+    "tris": 50,
+    "quads": 11169,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_industrial_caged_sconce": {
+  "objetos": {
+   "industrial_caged_sconce_b": {
+    "caras": 2441,
+    "tris": 266,
+    "quads": 2175,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "industrial_caged_sconce_a": {
+    "caras": 2621,
+    "tris": 306,
+    "quads": 2315,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "industrial_caged_sconce_c": {
+    "caras": 5494,
+    "tris": 730,
+    "quads": 4764,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "industrial_caged_sconce_mount": {
+    "caras": 644,
+    "tris": 82,
+    "quads": 562,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "industrial_caged_sconce_elbow": {
+    "caras": 262,
+    "tris": 40,
+    "quads": 222,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "industrial_caged_sconce_light": {
+    "caras": 1319,
+    "tris": 94,
+    "quads": 1225,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "industrial_caged_sconce_pipe_long": {
+    "caras": 50,
+    "tris": 20,
+    "quads": 30,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "industrial_caged_sconce_pipe_short": {
+    "caras": 40,
+    "tris": 16,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "industrial_caged_sconce_base_b": {
+    "caras": 658,
+    "tris": 130,
+    "quads": 528,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "industrial_caged_sconce_base_a": {
+    "caras": 478,
+    "tris": 90,
+    "quads": 388,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "industrial_caged_sconce_pipe_t": {
+    "caras": 192,
+    "tris": 48,
+    "quads": 144,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_industrial_coffee_table": {
+  "objetos": {
+   "industrial_coffee_table": {
+    "caras": 20770,
+    "tris": 240,
+    "quads": 20530,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_industrial_microscope": {
+  "objetos": {
+   "industrial_microscope_cable": {
+    "caras": 1060,
+    "tris": 90,
+    "quads": 970,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "industrial_microscope": {
+    "caras": 8311,
+    "tris": 2056,
+    "quads": 6254,
+    "ngons": 1,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_industrial_pastic_container": {
+  "objetos": {
+   "industrial_pastic_container": {
+    "caras": 1436,
+    "tris": 480,
+    "quads": 956,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "industrial_pastic_container_lid_a": {
+    "caras": 1282,
+    "tris": 250,
+    "quads": 1028,
+    "ngons": 4,
+    "modificadores": []
+   },
+   "industrial_pastic_container_lid_b": {
+    "caras": 1333,
+    "tris": 274,
+    "quads": 1059,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_industrial_pipe_lamp": {
+  "objetos": {
+   "industrial_pipe_lamp": {
+    "caras": 4056,
+    "tris": 506,
+    "quads": 3550,
+    "ngons": 0,
+    "modificadores": [
+     "TRIANGULATE"
+    ]
+   },
+   "industrial_pipe_lamp_bulb": {
+    "caras": 433,
+    "tris": 28,
+    "quads": 405,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "TRIANGULATE"
+    ]
+   },
+   "industrial_pipe_lamp_switch": {
+    "caras": 104,
+    "tris": 26,
+    "quads": 78,
+    "ngons": 0,
+    "modificadores": [
+     "TRIANGULATE"
+    ]
+   }
+  }
+ },
+ "ph_industrial_storage_cart": {
+  "objetos": {
+   "industrial_storage_cart": {
+    "caras": 10049,
+    "tris": 1196,
+    "quads": 8853,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_industrial_wall_lamp": {
+  "objetos": {
+   "industrial_wall_lamp": {
+    "caras": 2486,
+    "tris": 526,
+    "quads": 1960,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_industrial_wall_sconce": {
+  "objetos": {
+   "industrial_wall_sconce": {
+    "caras": 4971,
+    "tris": 148,
+    "quads": 4791,
+    "ngons": 32,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_island_tree_01": {
+  "objetos": {
+   "island_tree_01_branches_b_LOD0": {
+    "caras": 238,
+    "tris": 25,
+    "quads": 213,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "island_tree_01_branches_c_LOD0": {
+    "caras": 462,
+    "tris": 42,
+    "quads": 420,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "island_tree_01_branches_a_LOD0": {
+    "caras": 299,
+    "tris": 28,
+    "quads": 271,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "island_tree_01_branches_d_LOD0": {
+    "caras": 448,
+    "tris": 45,
+    "quads": 403,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "island_tree_01_leaves_b_LOD0": {
+    "caras": 778,
+    "tris": 25,
+    "quads": 753,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "island_tree_01_leaves_c_LOD0": {
+    "caras": 1506,
+    "tris": 42,
+    "quads": 1464,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "island_tree_01_leaves_a_LOD0": {
+    "caras": 645,
+    "tris": 22,
+    "quads": 623,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "island_tree_01_leaves_b_LOD1": {
+    "caras": 458,
+    "tris": 457,
+    "quads": 1,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "island_tree_01_leaves_c_LOD1": {
+    "caras": 888,
+    "tris": 885,
+    "quads": 3,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "island_tree_01_leaves_a_LOD1": {
+    "caras": 376,
+    "tris": 372,
+    "quads": 4,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "island_tree_01_branches_b_LOD1": {
+    "caras": 118,
+    "tris": 101,
+    "quads": 17,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "island_tree_01_branches_c_LOD1": {
+    "caras": 242,
+    "tris": 220,
+    "quads": 22,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "island_tree_01_branches_a_LOD1": {
+    "caras": 161,
+    "tris": 151,
+    "quads": 10,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "island_tree_01_branches_d_LOD1": {
+    "caras": 235,
+    "tris": 216,
+    "quads": 19,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "island_tree_01_geometry_nodes": {
+    "caras": 17401,
+    "tris": 15,
+    "quads": 17386,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "island_tree_01_LOD0": {
+    "caras": 812532,
+    "tris": 25661,
+    "quads": 786871,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "island_tree_01_LOD1": {
+    "caras": 490557,
+    "tris": 461305,
+    "quads": 29252,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_island_tree_02": {
+  "objetos": {
+   "island_tree_02_geometry_nodes": {
+    "caras": 13654,
+    "tris": 10,
+    "quads": 13644,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "island_tree_02_LOD1": {
+    "caras": 316491,
+    "tris": 310932,
+    "quads": 5559,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "island_tree_02_LOD0": {
+    "caras": 544639,
+    "tris": 17065,
+    "quads": 527574,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_jug_01": {
+  "objetos": {
+   "jug_01": {
+    "caras": 2936,
+    "tris": 104,
+    "quads": 2830,
+    "ngons": 2,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_katana_stand_01": {
+  "objetos": {
+   "katana_stand_01": {
+    "caras": 1892,
+    "tris": 4,
+    "quads": 1888,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_kite_shield": {
+  "objetos": {
+   "kite_shield_body": {
+    "caras": 1614,
+    "tris": 84,
+    "quads": 1530,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "kite_shield_metal_trim": {
+    "caras": 1054,
+    "tris": 0,
+    "quads": 1054,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "kite_shield_clamps_and_bolts": {
+    "caras": 2706,
+    "tris": 381,
+    "quads": 2304,
+    "ngons": 21,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_korean_fire_extinguisher_01": {
+  "objetos": {
+   "korean_fire_extinguisher_01": {
+    "caras": 6258,
+    "tris": 2611,
+    "quads": 3639,
+    "ngons": 8,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_korean_public_payphone_01": {
+  "objetos": {
+   "korean_public_payphone_01": {
+    "caras": 48132,
+    "tris": 48132,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_ladder_sectioned_01": {
+  "objetos": {
+   "ladder_section_01": {
+    "caras": 5887,
+    "tris": 1031,
+    "quads": 4851,
+    "ngons": 5,
+    "modificadores": [
+     "EDGE_SPLIT"
+    ]
+   },
+   "ladder_section_02": {
+    "caras": 5331,
+    "tris": 802,
+    "quads": 4519,
+    "ngons": 10,
+    "modificadores": [
+     "EDGE_SPLIT"
+    ]
+   },
+   "ladder_section_03": {
+    "caras": 4341,
+    "tris": 562,
+    "quads": 3771,
+    "ngons": 8,
+    "modificadores": [
+     "EDGE_SPLIT"
+    ]
+   },
+   "ladder_ribbon": {
+    "caras": 308,
+    "tris": 300,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_lambis_shell": {
+  "objetos": {
+   "lambis_shell": {
+    "caras": 6249,
+    "tris": 0,
+    "quads": 6249,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_lantern_chandelier_01": {
+  "objetos": {
+   "lantern_chandelier_01": {
+    "caras": 5861,
+    "tris": 5759,
+    "quads": 101,
+    "ngons": 1,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_large_castle_door": {
+  "objetos": {
+   "large_castle_door_frame": {
+    "caras": 492,
+    "tris": 104,
+    "quads": 388,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "large_castle_door_right": {
+    "caras": 3306,
+    "tris": 387,
+    "quads": 2907,
+    "ngons": 12,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "large_castle_door_left": {
+    "caras": 2841,
+    "tris": 299,
+    "quads": 2535,
+    "ngons": 7,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_large_iron_gate": {
+  "objetos": {
+   "large_iron_gate_right_door": {
+    "caras": 9532,
+    "tris": 72,
+    "quads": 9460,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "large_iron_gate_bolt": {
+    "caras": 204,
+    "tris": 0,
+    "quads": 204,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "large_iron_gate_left_door": {
+    "caras": 9118,
+    "tris": 72,
+    "quads": 9046,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "large_iron_gate": {
+    "caras": 288,
+    "tris": 0,
+    "quads": 288,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_lateral_sea_marker": {
+  "objetos": {
+   "lateral_sea_marker": {
+    "caras": 6624,
+    "tris": 234,
+    "quads": 6390,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_leather_cleaner_can": {
+  "objetos": {
+   "leather_cleaner_can": {
+    "caras": 1176,
+    "tris": 56,
+    "quads": 1120,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_leipoldtia_schultzei": {
+  "objetos": {
+   "leipoldtia_schultzei_Large_LOD0": {
+    "caras": 155998,
+    "tris": 83028,
+    "quads": 72946,
+    "ngons": 24,
+    "modificadores": []
+   },
+   "leipoldtia_schultzei_Small_LOD0": {
+    "caras": 29356,
+    "tris": 4812,
+    "quads": 24524,
+    "ngons": 20,
+    "modificadores": []
+   },
+   "leipoldtia_schultzei_Medium_LOD0": {
+    "caras": 69876,
+    "tris": 37172,
+    "quads": 32692,
+    "ngons": 12,
+    "modificadores": []
+   },
+   "leipoldtia_schultzei_Large_LOD1": {
+    "caras": 39610,
+    "tris": 8464,
+    "quads": 31122,
+    "ngons": 24,
+    "modificadores": []
+   },
+   "leipoldtia_schultzei_Small_LOD1": {
+    "caras": 21612,
+    "tris": 3508,
+    "quads": 18084,
+    "ngons": 20,
+    "modificadores": []
+   },
+   "leipoldtia_schultzei_Medium_LOD1": {
+    "caras": 18376,
+    "tris": 4076,
+    "quads": 14288,
+    "ngons": 12,
+    "modificadores": []
+   },
+   "leipoldtia_schultzei_Large_LOD2": {
+    "caras": 34886,
+    "tris": 7376,
+    "quads": 27486,
+    "ngons": 24,
+    "modificadores": []
+   },
+   "leipoldtia_schultzei_Small_LOD1_001": {
+    "caras": 19968,
+    "tris": 3244,
+    "quads": 16704,
+    "ngons": 20,
+    "modificadores": []
+   },
+   "leipoldtia_schultzei_Medium_LOD2": {
+    "caras": 14656,
+    "tris": 3084,
+    "quads": 11560,
+    "ngons": 12,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_lemon": {
+  "objetos": {
+   "lemon": {
+    "caras": 2006,
+    "tris": 0,
+    "quads": 2006,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_life_jacket": {
+  "objetos": {
+   "life_jacket": {
+    "caras": 4924,
+    "tris": 880,
+    "quads": 4044,
+    "ngons": 0,
+    "modificadores": [
+     "TRIANGULATE"
+    ]
+   }
+  }
+ },
+ "ph_lifebuoy": {
+  "objetos": {
+   "lifebuoy": {
+    "caras": 5364,
+    "tris": 0,
+    "quads": 5364,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_lightbulb_01": {
+  "objetos": {
+   "lightbulb_01": {
+    "caras": 2192,
+    "tris": 12,
+    "quads": 2180,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_lightbulb_led": {
+  "objetos": {
+   "lightbulb_led": {
+    "caras": 3216,
+    "tris": 12,
+    "quads": 3204,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_lion_head": {
+  "objetos": {
+   "lion_head": {
+    "caras": 23645,
+    "tris": 76,
+    "quads": 23569,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_long_life_food": {
+  "objetos": {
+   "long_life_food_milk": {
+    "caras": 54,
+    "tris": 4,
+    "quads": 46,
+    "ngons": 4,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "long_life_food_tomatoes": {
+    "caras": 756,
+    "tris": 0,
+    "quads": 756,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "long_life_food_beans": {
+    "caras": 756,
+    "tris": 0,
+    "quads": 756,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "long_life_food_sardines": {
+    "caras": 844,
+    "tris": 116,
+    "quads": 728,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_lubricant_spray": {
+  "objetos": {
+   "lubricant_spray_pipe": {
+    "caras": 182,
+    "tris": 0,
+    "quads": 182,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "lubricant_spray_tape": {
+    "caras": 347,
+    "tris": 0,
+    "quads": 347,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "lubricant_spray_tin": {
+    "caras": 2258,
+    "tris": 102,
+    "quads": 2152,
+    "ngons": 4,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_machete": {
+  "objetos": {
+   "machete": {
+    "caras": 1540,
+    "tris": 48,
+    "quads": 1492,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "SUBSURF"
+    ]
+   }
+  }
+ },
+ "ph_magnifying_glass_01": {
+  "objetos": {
+   "magnifying_glass_01": {
+    "caras": 3716,
+    "tris": 192,
+    "quads": 3524,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_mantel_clock_01": {
+  "objetos": {
+   "mantel_clock_01": {
+    "caras": 12650,
+    "tris": 59,
+    "quads": 12591,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE",
+     "SUBSURF",
+     "TRIANGULATE"
+    ]
+   },
+   "mantel_clock_01_glass": {
+    "caras": 256,
+    "tris": 32,
+    "quads": 224,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE",
+     "TRIANGULATE"
+    ]
+   }
+  }
+ },
+ "ph_marble_bust_01": {
+  "objetos": {
+   "marble_bust_01": {
+    "caras": 8786,
+    "tris": 116,
+    "quads": 8670,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_measuring_tape_01": {
+  "objetos": {
+   "measuring_tape_01": {
+    "caras": 1645,
+    "tris": 422,
+    "quads": 1223,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ }
+}

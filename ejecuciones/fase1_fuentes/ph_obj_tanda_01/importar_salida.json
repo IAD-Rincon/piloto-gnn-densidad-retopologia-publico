@@ -1,0 +1,1084 @@
+{
+ "ph_antique_ceramic_vase_01": {
+  "objetos": {
+   "antique_ceramic_vase_01": {
+    "caras": 4704,
+    "tris": 0,
+    "quads": 4704,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_antique_estoc": {
+  "objetos": {
+   "antique_estoc": {
+    "caras": 4131,
+    "tris": 16,
+    "quads": 4115,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_antique_katana_01": {
+  "objetos": {
+   "antique_katana_01": {
+    "caras": 3434,
+    "tris": 198,
+    "quads": 3236,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_bananas": {
+  "objetos": {
+   "bananas_bunch": {
+    "caras": 12938,
+    "tris": 0,
+    "quads": 12938,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "bananas_c": {
+    "caras": 2616,
+    "tris": 0,
+    "quads": 2616,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "bananas_d": {
+    "caras": 2930,
+    "tris": 0,
+    "quads": 2930,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "bananas_a": {
+    "caras": 2442,
+    "tris": 0,
+    "quads": 2442,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "bananas_b": {
+    "caras": 2508,
+    "tris": 0,
+    "quads": 2508,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_bar_chair_round_01": {
+  "objetos": {
+   "bar_chair_round_01": {
+    "caras": 7361,
+    "tris": 385,
+    "quads": 6968,
+    "ngons": 8,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_bark_debris_01": {
+  "objetos": {
+   "bark_debris_01_d_LOD0": {
+    "caras": 41234,
+    "tris": 41234,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "bark_debris_01_a_LOD0": {
+    "caras": 38488,
+    "tris": 38488,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "bark_debris_01_b_LOD0": {
+    "caras": 48622,
+    "tris": 48622,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "bark_debris_01_c_LOD0": {
+    "caras": 65061,
+    "tris": 65060,
+    "quads": 1,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_barrel_03": {
+  "objetos": {
+   "barrel_03": {
+    "caras": 774,
+    "tris": 75,
+    "quads": 699,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_barrel_stove": {
+  "objetos": {
+   "barrel_stove": {
+    "caras": 5157,
+    "tris": 1120,
+    "quads": 4029,
+    "ngons": 8,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_baseball_01": {
+  "objetos": {
+   "baseball_01": {
+    "caras": 1356,
+    "tris": 0,
+    "quads": 1356,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   }
+  }
+ },
+ "ph_baseball_bat": {
+  "objetos": {
+   "baseball_bat": {
+    "caras": 1368,
+    "tris": 64,
+    "quads": 1304,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_bench_vice_01": {
+  "objetos": {
+   "bench_vice_frame": {
+    "caras": 821,
+    "tris": 126,
+    "quads": 692,
+    "ngons": 3,
+    "modificadores": [
+     "ARMATURE",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "bench_vice_clamp": {
+    "caras": 439,
+    "tris": 36,
+    "quads": 403,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "bench_vice_dial": {
+    "caras": 99,
+    "tris": 26,
+    "quads": 70,
+    "ngons": 3,
+    "modificadores": [
+     "ARMATURE",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "bench_vice_bar": {
+    "caras": 156,
+    "tris": 24,
+    "quads": 132,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_binder_notebook": {
+  "objetos": {
+   "binder_notebook": {
+    "caras": 4735,
+    "tris": 452,
+    "quads": 4280,
+    "ngons": 3,
+    "modificadores": []
+   },
+   "binder_notebook_closed": {
+    "caras": 4689,
+    "tris": 325,
+    "quads": 4361,
+    "ngons": 3,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_binoculars": {
+  "objetos": {
+   "binoculars_left": {
+    "caras": 3480,
+    "tris": 286,
+    "quads": 3194,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "binoculars_right": {
+    "caras": 3479,
+    "tris": 284,
+    "quads": 3195,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "binoculars_column": {
+    "caras": 1472,
+    "tris": 96,
+    "quads": 1376,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "binoculars_strap": {
+    "caras": 1576,
+    "tris": 100,
+    "quads": 1476,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_bleach_bottle": {
+  "objetos": {
+   "bleach_bottle": {
+    "caras": 2064,
+    "tris": 76,
+    "quads": 1988,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_bolt_action_rifle_7_62": {
+  "objetos": {
+   "bolt_action_rifle_7_62_scope": {
+    "caras": 4072,
+    "tris": 1360,
+    "quads": 2710,
+    "ngons": 2,
+    "modificadores": [
+     "NODES",
+     "TRIANGULATE"
+    ]
+   },
+   "bolt_action_rifle_7_62_wrap": {
+    "caras": 939,
+    "tris": 42,
+    "quads": 897,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "TRIANGULATE"
+    ]
+   },
+   "bolt_action_rifle_7_62": {
+    "caras": 4639,
+    "tris": 1634,
+    "quads": 3005,
+    "ngons": 0,
+    "modificadores": [
+     "TRIANGULATE"
+    ]
+   },
+   "bolt_action_rifle_7_62_bolt_b": {
+    "caras": 611,
+    "tris": 133,
+    "quads": 478,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "TRIANGULATE"
+    ]
+   },
+   "bolt_action_rifle_7_62_bolt_a": {
+    "caras": 1021,
+    "tris": 136,
+    "quads": 885,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "TRIANGULATE"
+    ]
+   },
+   "bolt_action_rifle_7_62_bullet_54mm": {
+    "caras": 334,
+    "tris": 48,
+    "quads": 286,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "TRIANGULATE"
+    ]
+   },
+   "bolt_action_rifle_7_62_trigger": {
+    "caras": 59,
+    "tris": 14,
+    "quads": 45,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "TRIANGULATE"
+    ]
+   }
+  }
+ },
+ "ph_bolt_cutters_01": {
+  "objetos": {
+   "bolt_cutters_01": {
+    "caras": 1976,
+    "tris": 543,
+    "quads": 1432,
+    "ngons": 1,
+    "modificadores": [
+     "ARMATURE"
+    ]
+   }
+  }
+ },
+ "ph_book_encyclopedia_set_01": {
+  "objetos": {
+   "book_encyclopedia_set_01_book01": {
+    "caras": 1696,
+    "tris": 0,
+    "quads": 1696,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "book_encyclopedia_set_01_book02": {
+    "caras": 1682,
+    "tris": 0,
+    "quads": 1682,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "book_encyclopedia_set_01_book03": {
+    "caras": 1682,
+    "tris": 0,
+    "quads": 1682,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "book_encyclopedia_set_01_book04": {
+    "caras": 1682,
+    "tris": 0,
+    "quads": 1682,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "book_encyclopedia_set_01_book05": {
+    "caras": 1681,
+    "tris": 0,
+    "quads": 1681,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "book_encyclopedia_set_01_book06": {
+    "caras": 1682,
+    "tris": 0,
+    "quads": 1682,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "book_encyclopedia_set_01_book07": {
+    "caras": 1682,
+    "tris": 0,
+    "quads": 1682,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "book_encyclopedia_set_01_book08": {
+    "caras": 1682,
+    "tris": 0,
+    "quads": 1682,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "book_encyclopedia_set_01_book09": {
+    "caras": 1682,
+    "tris": 0,
+    "quads": 1682,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "book_encyclopedia_set_01_book10": {
+    "caras": 1682,
+    "tris": 0,
+    "quads": 1682,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "book_encyclopedia_set_01_book11": {
+    "caras": 1682,
+    "tris": 0,
+    "quads": 1682,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "book_encyclopedia_set_01_book12": {
+    "caras": 1682,
+    "tris": 0,
+    "quads": 1682,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "book_encyclopedia_set_01_book13": {
+    "caras": 1682,
+    "tris": 0,
+    "quads": 1682,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "book_encyclopedia_set_01_book14": {
+    "caras": 1682,
+    "tris": 0,
+    "quads": 1682,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "book_encyclopedia_set_01_book15": {
+    "caras": 1682,
+    "tris": 0,
+    "quads": 1682,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "book_encyclopedia_set_01_book16": {
+    "caras": 1682,
+    "tris": 0,
+    "quads": 1682,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "book_encyclopedia_set_01_book17": {
+    "caras": 1682,
+    "tris": 0,
+    "quads": 1682,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "book_encyclopedia_set_01_book18": {
+    "caras": 1682,
+    "tris": 0,
+    "quads": 1682,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "book_encyclopedia_set_01_book19": {
+    "caras": 1682,
+    "tris": 0,
+    "quads": 1682,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "book_encyclopedia_set_01_book20": {
+    "caras": 1682,
+    "tris": 0,
+    "quads": 1682,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_boombox": {
+  "objetos": {
+   "boombox": {
+    "caras": 8908,
+    "tris": 7668,
+    "quads": 1239,
+    "ngons": 1,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_boulder_01": {
+  "objetos": {
+   "boulder_01_LOD0": {
+    "caras": 66122,
+    "tris": 66122,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "boulder_01_LOD1": {
+    "caras": 33060,
+    "tris": 33060,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": [
+     "DATA_TRANSFER",
+     "NODES"
+    ]
+   },
+   "boulder_01_LOD2": {
+    "caras": 16530,
+    "tris": 16530,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": [
+     "DATA_TRANSFER",
+     "NODES"
+    ]
+   },
+   "boulder_01_LOD3": {
+    "caras": 8264,
+    "tris": 8264,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": [
+     "DATA_TRANSFER",
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_brass_blowtorch": {
+  "objetos": {
+   "brass_blowtorch": {
+    "caras": 6003,
+    "tris": 256,
+    "quads": 5747,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_brass_candleholders": {
+  "objetos": {
+   "brass_candleholder_03": {
+    "caras": 16511,
+    "tris": 864,
+    "quads": 15646,
+    "ngons": 1,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "brass_candleholder_02": {
+    "caras": 3908,
+    "tris": 420,
+    "quads": 3480,
+    "ngons": 8,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "brass_candleholder_01": {
+    "caras": 1228,
+    "tris": 84,
+    "quads": 1144,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_brass_diya_lantern": {
+  "objetos": {
+   "brass_diya_lantern_connection": {
+    "caras": 294,
+    "tris": 0,
+    "quads": 294,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "brass_diya_lantern": {
+    "caras": 4210,
+    "tris": 625,
+    "quads": 3582,
+    "ngons": 3,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "brass_diya_lantern_chain": {
+    "caras": 2184,
+    "tris": 12,
+    "quads": 2172,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_brass_goblets": {
+  "objetos": {
+   "brass_goblet_01": {
+    "caras": 1568,
+    "tris": 64,
+    "quads": 1504,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "brass_goblet_02": {
+    "caras": 1664,
+    "tris": 64,
+    "quads": 1600,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "brass_goblet_03": {
+    "caras": 1664,
+    "tris": 64,
+    "quads": 1600,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_brass_pan_01": {
+  "objetos": {
+   "brass_pan_01": {
+    "caras": 2192,
+    "tris": 44,
+    "quads": 2148,
+    "ngons": 0,
+    "modificadores": [
+     "TRIANGULATE",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_brass_pot_01": {
+  "objetos": {
+   "brass_pot_01": {
+    "caras": 960,
+    "tris": 96,
+    "quads": 864,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "TRIANGULATE",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "brass_pot_01_lid": {
+    "caras": 1024,
+    "tris": 112,
+    "quads": 912,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "TRIANGULATE",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_brass_pot_02": {
+  "objetos": {
+   "brass_pot_02": {
+    "caras": 1720,
+    "tris": 96,
+    "quads": 1624,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "TRIANGULATE",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_brass_vase_01": {
+  "objetos": {
+   "brass_vase_01": {
+    "caras": 10752,
+    "tris": 64,
+    "quads": 10688,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_brass_vase_02": {
+  "objetos": {
+   "brass_vase_02": {
+    "caras": 3472,
+    "tris": 54,
+    "quads": 3418,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_brass_vase_03": {
+  "objetos": {
+   "brass_vase_03": {
+    "caras": 1320,
+    "tris": 24,
+    "quads": 1296,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "TRIANGULATE",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_brass_vase_04": {
+  "objetos": {
+   "brass_vase_04": {
+    "caras": 1404,
+    "tris": 48,
+    "quads": 1356,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_bronze_ray_statue": {
+  "objetos": {
+   "bronze_ray_statue": {
+    "caras": 929,
+    "tris": 14,
+    "quads": 915,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_bronze_shark_statue": {
+  "objetos": {
+   "bronze_shark_statue": {
+    "caras": 3667,
+    "tris": 0,
+    "quads": 3667,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_bronze_whale_statue": {
+  "objetos": {
+   "bronze_whale_statue": {
+    "caras": 1928,
+    "tris": 40,
+    "quads": 1888,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_bull_head": {
+  "objetos": {
+   "bull_head": {
+    "caras": 8637,
+    "tris": 126,
+    "quads": 8511,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_bunsen_burner": {
+  "objetos": {
+   "bunsen_burner": {
+    "caras": 2714,
+    "tris": 66,
+    "quads": 2648,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "burner_stand": {
+    "caras": 1600,
+    "tris": 128,
+    "quads": 1472,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_caged_hanging_light": {
+  "objetos": {
+   "caged_hanging_light": {
+    "caras": 11955,
+    "tris": 1073,
+    "quads": 10866,
+    "ngons": 16,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_calathea_orbifolia_01": {
+  "objetos": {
+   "calathea_orbifolia_01_a": {
+    "caras": 2952,
+    "tris": 0,
+    "quads": 2952,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "calathea_orbifolia_01_b": {
+    "caras": 1723,
+    "tris": 0,
+    "quads": 1723,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "calathea_orbifolia_01_c": {
+    "caras": 1771,
+    "tris": 0,
+    "quads": 1771,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "calathea_orbifolia_01_d": {
+    "caras": 901,
+    "tris": 0,
+    "quads": 901,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "calathea_orbifolia_01_e": {
+    "caras": 997,
+    "tris": 0,
+    "quads": 997,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_can_rusted": {
+  "objetos": {
+   "can_rusted": {
+    "caras": 1776,
+    "tris": 32,
+    "quads": 1744,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_cannon_01": {
+  "objetos": {
+   "cannon_01_frame": {
+    "caras": 16694,
+    "tris": 2916,
+    "quads": 13777,
+    "ngons": 1,
+    "modificadores": [
+     "ARMATURE",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cannon_01_pusherblock": {
+    "caras": 280,
+    "tris": 44,
+    "quads": 236,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cannon_01_barrel": {
+    "caras": 2702,
+    "tris": 134,
+    "quads": 2568,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cannon_01_wheel_04": {
+    "caras": 398,
+    "tris": 76,
+    "quads": 322,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cannon_01_ball_01": {
+    "caras": 384,
+    "tris": 0,
+    "quads": 384,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cannon_01_ball_02": {
+    "caras": 384,
+    "tris": 0,
+    "quads": 384,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cannon_01_ball_03": {
+    "caras": 384,
+    "tris": 0,
+    "quads": 384,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cannon_01_wheel_01": {
+    "caras": 398,
+    "tris": 76,
+    "quads": 322,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cannon_01_wheel_02": {
+    "caras": 398,
+    "tris": 76,
+    "quads": 322,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cannon_01_wheel_03": {
+    "caras": 398,
+    "tris": 76,
+    "quads": 322,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_cardboard_box_01": {
+  "objetos": {
+   "cardboard_box_01": {
+    "caras": 8476,
+    "tris": 0,
+    "quads": 8476,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ }
+}

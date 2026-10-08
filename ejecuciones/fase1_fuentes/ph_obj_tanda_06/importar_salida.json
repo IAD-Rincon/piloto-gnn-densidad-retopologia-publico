@@ -1,0 +1,7967 @@
+{
+ "ph_medical_box": {
+  "objetos": {
+   "medical_box_latch": {
+    "caras": 474,
+    "tris": 108,
+    "quads": 366,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "medical_box_latch_rings": {
+    "caras": 216,
+    "tris": 0,
+    "quads": 216,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "medical_box_lid": {
+    "caras": 506,
+    "tris": 72,
+    "quads": 434,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "medical_box": {
+    "caras": 698,
+    "tris": 106,
+    "quads": 592,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "medical_box_handle": {
+    "caras": 108,
+    "tris": 0,
+    "quads": 108,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_medical_tape": {
+  "objetos": {
+   "medical_tape": {
+    "caras": 704,
+    "tris": 0,
+    "quads": 704,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_metal_detector": {
+  "objetos": {
+   "metal_detector": {
+    "caras": 8862,
+    "tris": 2206,
+    "quads": 6656,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_metal_jerrycan": {
+  "objetos": {
+   "metal_jerrycan": {
+    "caras": 10020,
+    "tris": 18,
+    "quads": 10002,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_metal_jerrycan_green": {
+  "objetos": {
+   "metal_jerrycan_green_pin": {
+    "caras": 274,
+    "tris": 32,
+    "quads": 240,
+    "ngons": 2,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "metal_jerrycan_green_cap": {
+    "caras": 574,
+    "tris": 100,
+    "quads": 474,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "metal_jerrycan_green_body": {
+    "caras": 2042,
+    "tris": 142,
+    "quads": 1900,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "metal_jerrycan_green_latch": {
+    "caras": 1666,
+    "tris": 214,
+    "quads": 1452,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "metal_jerrycan_green_fastener": {
+    "caras": 538,
+    "tris": 66,
+    "quads": 472,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_metal_jug": {
+  "objetos": {
+   "metal_jug": {
+    "caras": 3094,
+    "tris": 148,
+    "quads": 2946,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_metal_office_desk": {
+  "objetos": {
+   "metal_office_desk_drawer_06": {
+    "caras": 184,
+    "tris": 0,
+    "quads": 184,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "metal_office_desk_tray_01": {
+    "caras": 142,
+    "tris": 32,
+    "quads": 110,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "metal_office_desk": {
+    "caras": 2169,
+    "tris": 152,
+    "quads": 2017,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "metal_office_desk_drawer_04": {
+    "caras": 184,
+    "tris": 0,
+    "quads": 184,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "metal_office_desk_drawer_03": {
+    "caras": 184,
+    "tris": 0,
+    "quads": 184,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "metal_office_desk_drawer_05": {
+    "caras": 184,
+    "tris": 0,
+    "quads": 184,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "metal_office_desk_drawer_02": {
+    "caras": 184,
+    "tris": 0,
+    "quads": 184,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "metal_office_desk_drawer_01": {
+    "caras": 184,
+    "tris": 0,
+    "quads": 184,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "metal_office_desk_tray_02": {
+    "caras": 142,
+    "tris": 32,
+    "quads": 110,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_metal_stool_01": {
+  "objetos": {
+   "metal_stool_01": {
+    "caras": 4381,
+    "tris": 428,
+    "quads": 3953,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_metal_stool_02": {
+  "objetos": {
+   "metal_stool_02": {
+    "caras": 3454,
+    "tris": 376,
+    "quads": 3078,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_metal_stool_03": {
+  "objetos": {
+   "metal_stool_03": {
+    "caras": 3297,
+    "tris": 20,
+    "quads": 3275,
+    "ngons": 2,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_metal_tool_chest": {
+  "objetos": {
+   "metal_tool_chest": {
+    "caras": 2989,
+    "tris": 68,
+    "quads": 2921,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE"
+    ]
+   },
+   "metal_tool_chest_hinge_chest": {
+    "caras": 614,
+    "tris": 10,
+    "quads": 604,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE"
+    ]
+   },
+   "metal_tool_chest_lid": {
+    "caras": 1256,
+    "tris": 36,
+    "quads": 1220,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE"
+    ]
+   },
+   "metal_tool_chest_handle_left": {
+    "caras": 288,
+    "tris": 0,
+    "quads": 288,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE"
+    ]
+   },
+   "metal_tool_chest_lock": {
+    "caras": 518,
+    "tris": 0,
+    "quads": 518,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE",
+     "MASK"
+    ]
+   },
+   "metal_tool_chest_hinge_lid": {
+    "caras": 808,
+    "tris": 28,
+    "quads": 780,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE"
+    ]
+   },
+   "metal_tool_chest_handle_right": {
+    "caras": 288,
+    "tris": 0,
+    "quads": 288,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE"
+    ]
+   }
+  }
+ },
+ "ph_metal_toolbox": {
+  "objetos": {
+   "metal_toolbox": {
+    "caras": 2306,
+    "tris": 637,
+    "quads": 1669,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "TRIANGULATE"
+    ]
+   },
+   "metal_toolbox_tray": {
+    "caras": 86,
+    "tris": 36,
+    "quads": 50,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "TRIANGULATE"
+    ]
+   },
+   "metal_toolbox_lid": {
+    "caras": 3570,
+    "tris": 1089,
+    "quads": 2481,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "TRIANGULATE"
+    ]
+   },
+   "metal_toolbox_handle": {
+    "caras": 1844,
+    "tris": 6,
+    "quads": 1838,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "TRIANGULATE"
+    ]
+   },
+   "metal_toolbox_handle_latch_l": {
+    "caras": 110,
+    "tris": 28,
+    "quads": 82,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "TRIANGULATE"
+    ]
+   },
+   "metal_toolbox_handle_latch_r": {
+    "caras": 110,
+    "tris": 28,
+    "quads": 82,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "TRIANGULATE"
+    ]
+   }
+  }
+ },
+ "ph_metal_trash_can": {
+  "objetos": {
+   "metal_trash_can_handle_left": {
+    "caras": 208,
+    "tris": 0,
+    "quads": 208,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "metal_trash_can_lid": {
+    "caras": 824,
+    "tris": 100,
+    "quads": 724,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "metal_trash_can": {
+    "caras": 2096,
+    "tris": 144,
+    "quads": 1952,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "metal_trash_can_handle_right": {
+    "caras": 208,
+    "tris": 0,
+    "quads": 208,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "metal_trash_can_rust": {
+    "caras": 2536,
+    "tris": 144,
+    "quads": 2392,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "metal_trash_can_rust_handle_left": {
+    "caras": 224,
+    "tris": 0,
+    "quads": 224,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "metal_trash_can_rust_handle_right": {
+    "caras": 224,
+    "tris": 0,
+    "quads": 224,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "metal_trash_can_rust_lid": {
+    "caras": 904,
+    "tris": 100,
+    "quads": 804,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_mid_century_lounge_chair": {
+  "objetos": {
+   "mid_century_lounge_chair": {
+    "caras": 3161,
+    "tris": 180,
+    "quads": 2977,
+    "ngons": 4,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_modern_arm_chair_01": {
+  "objetos": {
+   "modern_arm_chair_01": {
+    "caras": 4470,
+    "tris": 24,
+    "quads": 4446,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_modern_ceiling_lamp_01": {
+  "objetos": {
+   "modern_ceiling_lamp_01": {
+    "caras": 2885,
+    "tris": 176,
+    "quads": 2708,
+    "ngons": 1,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   }
+  }
+ },
+ "ph_modern_coffee_table_01": {
+  "objetos": {
+   "modern_coffee_table_01": {
+    "caras": 2252,
+    "tris": 0,
+    "quads": 2252,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_modern_coffee_table_02": {
+  "objetos": {
+   "modern_coffee_table_02": {
+    "caras": 6956,
+    "tris": 290,
+    "quads": 6644,
+    "ngons": 22,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_modern_wooden_cabinet": {
+  "objetos": {
+   "modern_wooden_cabinet_body": {
+    "caras": 9814,
+    "tris": 1228,
+    "quads": 8586,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "modern_wooden_cabinet_door_l": {
+    "caras": 1948,
+    "tris": 608,
+    "quads": 1340,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "modern_wooden_cabinet_door_r": {
+    "caras": 1948,
+    "tris": 608,
+    "quads": 1340,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_modified_thermos": {
+  "objetos": {
+   "modified_thermos": {
+    "caras": 5971,
+    "tris": 390,
+    "quads": 5559,
+    "ngons": 22,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_modular_airduct_circular_01": {
+  "objetos": {
+   "modular_airduct_rectangular_vent_fan": {
+    "caras": 1710,
+    "tris": 104,
+    "quads": 1572,
+    "ngons": 34,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_rectangular_converter": {
+    "caras": 812,
+    "tris": 76,
+    "quads": 736,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_circular_single": {
+    "caras": 256,
+    "tris": 0,
+    "quads": 256,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_circular_smooth_single": {
+    "caras": 224,
+    "tris": 0,
+    "quads": 224,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_circular_smooth_bend_half": {
+    "caras": 256,
+    "tris": 0,
+    "quads": 254,
+    "ngons": 2,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_circular_smooth_bend_quater": {
+    "caras": 256,
+    "tris": 0,
+    "quads": 256,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_circular_fan": {
+    "caras": 1578,
+    "tris": 32,
+    "quads": 1512,
+    "ngons": 34,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_circular_brace_extention_wires": {
+    "caras": 72,
+    "tris": 48,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_circular_brace": {
+    "caras": 382,
+    "tris": 24,
+    "quads": 358,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "modular_airduct_circular_brace_extention": {
+    "caras": 58,
+    "tris": 24,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "modular_airduct_circular_triple": {
+    "caras": 256,
+    "tris": 0,
+    "quads": 256,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_circular_double": {
+    "caras": 256,
+    "tris": 0,
+    "quads": 256,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_circular_smooth_double": {
+    "caras": 224,
+    "tris": 0,
+    "quads": 224,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_circular_smooth_triple": {
+    "caras": 224,
+    "tris": 0,
+    "quads": 224,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_circular_bend_half": {
+    "caras": 256,
+    "tris": 0,
+    "quads": 254,
+    "ngons": 2,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_circular_bend_quater": {
+    "caras": 256,
+    "tris": 0,
+    "quads": 256,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_modular_airduct_rectangular_01": {
+  "objetos": {
+   "modular_airduct_rectangular_01_single_01": {
+    "caras": 1764,
+    "tris": 400,
+    "quads": 1364,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_rectangular_01_double_01": {
+    "caras": 1776,
+    "tris": 400,
+    "quads": 1376,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_rectangular_01_tripple_01": {
+    "caras": 1788,
+    "tris": 400,
+    "quads": 1388,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_rectangular_01_corner_01": {
+    "caras": 1800,
+    "tris": 400,
+    "quads": 1400,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_rectangular_01_corner_02": {
+    "caras": 1800,
+    "tris": 400,
+    "quads": 1400,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_rectangular_01_bend_02": {
+    "caras": 1916,
+    "tris": 440,
+    "quads": 1476,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_rectangular_01_bend_01": {
+    "caras": 1902,
+    "tris": 412,
+    "quads": 1490,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_rectangular_01_transition_double_01": {
+    "caras": 1836,
+    "tris": 400,
+    "quads": 1436,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_rectangular_01_transition_double_02": {
+    "caras": 1956,
+    "tris": 400,
+    "quads": 1556,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_rectangular_01_splitter_01": {
+    "caras": 3554,
+    "tris": 800,
+    "quads": 2754,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_rectangular_01_half_01": {
+    "caras": 1764,
+    "tris": 400,
+    "quads": 1364,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_rectangular_01_connector_01": {
+    "caras": 1024,
+    "tris": 240,
+    "quads": 784,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_rectangular_01_vent_01": {
+    "caras": 211,
+    "tris": 32,
+    "quads": 179,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_rectangular_01_vent_02": {
+    "caras": 285,
+    "tris": 32,
+    "quads": 253,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_rectangular_01_vent_closed_01": {
+    "caras": 137,
+    "tris": 40,
+    "quads": 97,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_rectangular_01_brace_01": {
+    "caras": 58,
+    "tris": 24,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_rectangular_01_brace_wire_01": {
+    "caras": 72,
+    "tris": 48,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_airduct_rectangular_01_fastener_01_025": {
+    "caras": 1728,
+    "tris": 384,
+    "quads": 1344,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_modular_chainlink_fence": {
+  "objetos": {
+   "modular_chainlink_fence_door_latch": {
+    "caras": 390,
+    "tris": 100,
+    "quads": 290,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_chainlink_fence_door_gate": {
+    "caras": 2277,
+    "tris": 0,
+    "quads": 2277,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_chainlink_fence_corner_outer": {
+    "caras": 7915,
+    "tris": 1262,
+    "quads": 6626,
+    "ngons": 27,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_chainlink_fence_start_01_corner_01": {
+    "caras": 2839,
+    "tris": 574,
+    "quads": 2262,
+    "ngons": 3,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_chainlink_post_middle": {
+    "caras": 2791,
+    "tris": 526,
+    "quads": 2262,
+    "ngons": 3,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_chainlink_fence_end_01": {
+    "caras": 2165,
+    "tris": 326,
+    "quads": 1836,
+    "ngons": 3,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_chainlink_fence_end_02": {
+    "caras": 2165,
+    "tris": 326,
+    "quads": 1836,
+    "ngons": 3,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_chainlink_fence_door_frame": {
+    "caras": 10440,
+    "tris": 1084,
+    "quads": 9304,
+    "ngons": 52,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_chainlink_fence_bar_bracket_01": {
+    "caras": 190,
+    "tris": 28,
+    "quads": 162,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_chainlink_fence_post_bracket_02": {
+    "caras": 276,
+    "tris": 56,
+    "quads": 220,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_chainlink_fence_bar_bracket_02": {
+    "caras": 272,
+    "tris": 56,
+    "quads": 216,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_chainlink_fence_post_bracket_01": {
+    "caras": 204,
+    "tris": 36,
+    "quads": 168,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_chainlink_fence_double": {
+    "caras": 1629,
+    "tris": 216,
+    "quads": 1401,
+    "ngons": 12,
+    "modificadores": []
+   },
+   "modular_chainlink_fence": {
+    "caras": 1616,
+    "tris": 216,
+    "quads": 1388,
+    "ngons": 12,
+    "modificadores": []
+   },
+   "modular_chainlink_fence_post_bracket_03": {
+    "caras": 282,
+    "tris": 72,
+    "quads": 210,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_chainlink_fence_bar_bracket_03": {
+    "caras": 278,
+    "tris": 56,
+    "quads": 222,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_chainlink_fence_post": {
+    "caras": 603,
+    "tris": 78,
+    "quads": 522,
+    "ngons": 3,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_chainlink_fence_corner_support": {
+    "caras": 922,
+    "tris": 128,
+    "quads": 794,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_chainlink_fence_corner_inner": {
+    "caras": 7855,
+    "tris": 1178,
+    "quads": 6650,
+    "ngons": 27,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_chainlink_fence_start_01_corner_02": {
+    "caras": 2779,
+    "tris": 490,
+    "quads": 2286,
+    "ngons": 3,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_modular_electric_cables": {
+  "objetos": {
+   "cable_straight_medium": {
+    "caras": 206,
+    "tris": 56,
+    "quads": 150,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_straight_short": {
+    "caras": 206,
+    "tris": 56,
+    "quads": 150,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_mount": {
+    "caras": 194,
+    "tris": 56,
+    "quads": 138,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_end": {
+    "caras": 166,
+    "tris": 28,
+    "quads": 138,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_straight_long": {
+    "caras": 606,
+    "tris": 168,
+    "quads": 438,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_scurve_1": {
+    "caras": 302,
+    "tris": 56,
+    "quads": 246,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_scurve_4": {
+    "caras": 302,
+    "tris": 56,
+    "quads": 246,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_turn_long": {
+    "caras": 326,
+    "tris": 56,
+    "quads": 270,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_turn_short": {
+    "caras": 284,
+    "tris": 56,
+    "quads": 228,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_corner_towards": {
+    "caras": 284,
+    "tris": 56,
+    "quads": 228,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_10cm": {
+    "caras": 12,
+    "tris": 0,
+    "quads": 12,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_5cm": {
+    "caras": 6,
+    "tris": 0,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_2cm": {
+    "caras": 6,
+    "tris": 0,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_scurve_2": {
+    "caras": 302,
+    "tris": 56,
+    "quads": 246,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_scurve_3": {
+    "caras": 302,
+    "tris": 56,
+    "quads": 246,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_bridge_2": {
+    "caras": 290,
+    "tris": 56,
+    "quads": 234,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_bridge_3": {
+    "caras": 290,
+    "tris": 56,
+    "quads": 234,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_bridge_1": {
+    "caras": 290,
+    "tris": 56,
+    "quads": 234,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_corner_away": {
+    "caras": 284,
+    "tris": 56,
+    "quads": 228,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_3way_junction": {
+    "caras": 788,
+    "tris": 112,
+    "quads": 676,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_double": {
+    "caras": 234,
+    "tris": 56,
+    "quads": 178,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_double_10cm": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_double_alt_long": {
+    "caras": 810,
+    "tris": 0,
+    "quads": 810,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_double_alt_short": {
+    "caras": 302,
+    "tris": 0,
+    "quads": 302,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_double_alt_turn": {
+    "caras": 398,
+    "tris": 0,
+    "quads": 398,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_double_end": {
+    "caras": 332,
+    "tris": 56,
+    "quads": 276,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_double_junction": {
+    "caras": 550,
+    "tris": 112,
+    "quads": 438,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_double_mount": {
+    "caras": 210,
+    "tris": 56,
+    "quads": 154,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_double_scurve": {
+    "caras": 402,
+    "tris": 56,
+    "quads": 346,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_double_turn_long": {
+    "caras": 684,
+    "tris": 112,
+    "quads": 572,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_double_turn_short": {
+    "caras": 474,
+    "tris": 56,
+    "quads": 418,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_double_uturn": {
+    "caras": 132,
+    "tris": 0,
+    "quads": 132,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_to_double_1": {
+    "caras": 294,
+    "tris": 56,
+    "quads": 238,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_to_double_2": {
+    "caras": 354,
+    "tris": 56,
+    "quads": 298,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_to_double_3": {
+    "caras": 306,
+    "tris": 56,
+    "quads": 250,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_to_double_4": {
+    "caras": 390,
+    "tris": 56,
+    "quads": 334,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_box_3way": {
+    "caras": 853,
+    "tris": 186,
+    "quads": 667,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_box_4way": {
+    "caras": 995,
+    "tris": 210,
+    "quads": 785,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_box_double": {
+    "caras": 995,
+    "tris": 210,
+    "quads": 785,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_box_double_to_single": {
+    "caras": 853,
+    "tris": 186,
+    "quads": 667,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_box_double_to_single_2": {
+    "caras": 853,
+    "tris": 186,
+    "quads": 667,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_box_turn": {
+    "caras": 711,
+    "tris": 162,
+    "quads": 549,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_lightswitch": {
+    "caras": 470,
+    "tris": 88,
+    "quads": 382,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_lightswitch_2": {
+    "caras": 493,
+    "tris": 134,
+    "quads": 359,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_lightswitch_double": {
+    "caras": 700,
+    "tris": 144,
+    "quads": 556,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_plug_4x": {
+    "caras": 1735,
+    "tris": 804,
+    "quads": 931,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_plug_covered": {
+    "caras": 786,
+    "tris": 260,
+    "quads": 526,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_plug_covered_2": {
+    "caras": 909,
+    "tris": 252,
+    "quads": 657,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "cable_switch": {
+    "caras": 1856,
+    "tris": 382,
+    "quads": 1474,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_modular_electricity_poles": {
+  "objetos": {
+   "preset_03_bolt_small_01": {
+    "caras": 58,
+    "tris": 24,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_03_bolt_small_02": {
+    "caras": 58,
+    "tris": 24,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_03_bolt_small_03": {
+    "caras": 58,
+    "tris": 24,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_03_bolt_small_04": {
+    "caras": 58,
+    "tris": 24,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_03_bolt_small_05": {
+    "caras": 58,
+    "tris": 24,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_03_bolt_small_06": {
+    "caras": 58,
+    "tris": 24,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_03_cap": {
+    "caras": 86,
+    "tris": 8,
+    "quads": 78,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_03_connection_large_offset_01": {
+    "caras": 7700,
+    "tris": 1622,
+    "quads": 6078,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_03_connection_single_01": {
+    "caras": 524,
+    "tris": 94,
+    "quads": 430,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_03_connection_small_01_02": {
+    "caras": 5538,
+    "tris": 1258,
+    "quads": 4280,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_03_fuse_01": {
+    "caras": 1256,
+    "tris": 120,
+    "quads": 1136,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_03_nail_bent": {
+    "caras": 114,
+    "tris": 30,
+    "quads": 84,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_03_pole": {
+    "caras": 200,
+    "tris": 40,
+    "quads": 160,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "preset_03_ring_large_01": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_03_ring_large_02": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_03_ring_small_01": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_03_ring_small_02": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_03_ring_small_03": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_03_ring_small_04": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_03_transformer_01": {
+    "caras": 3290,
+    "tris": 504,
+    "quads": 2786,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_02_cap": {
+    "caras": 86,
+    "tris": 8,
+    "quads": 78,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_02_connection_large_01": {
+    "caras": 7430,
+    "tris": 1484,
+    "quads": 5946,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_02_connection_single_01": {
+    "caras": 524,
+    "tris": 94,
+    "quads": 430,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_02_connection_single_01_02": {
+    "caras": 524,
+    "tris": 94,
+    "quads": 430,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_02_connection_small_01": {
+    "caras": 5538,
+    "tris": 1258,
+    "quads": 4280,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_02_pole": {
+    "caras": 200,
+    "tris": 40,
+    "quads": 160,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "preset_02_ring_large": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_02_ring_large_02": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_02_ring_small_01": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_02_ring_small_02": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_02_ring_small_03": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_02_ring_small_04": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_02_ring_small_05": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_bolt_small_01": {
+    "caras": 58,
+    "tris": 24,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_bolt_small_02": {
+    "caras": 58,
+    "tris": 24,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_bolt_small_03": {
+    "caras": 58,
+    "tris": 24,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_bolt_small_04": {
+    "caras": 58,
+    "tris": 24,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_bolt_small_05": {
+    "caras": 58,
+    "tris": 24,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_bolt_small_06": {
+    "caras": 58,
+    "tris": 24,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_bolt_small_07": {
+    "caras": 58,
+    "tris": 24,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_bolt_small_08": {
+    "caras": 58,
+    "tris": 24,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_bolt_small_09": {
+    "caras": 58,
+    "tris": 24,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_cap": {
+    "caras": 86,
+    "tris": 8,
+    "quads": 78,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_connection_large_02": {
+    "caras": 4321,
+    "tris": 906,
+    "quads": 3415,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_connection_single_01": {
+    "caras": 524,
+    "tris": 94,
+    "quads": 430,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_connection_small_02": {
+    "caras": 3166,
+    "tris": 712,
+    "quads": 2454,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_fastener": {
+    "caras": 981,
+    "tris": 160,
+    "quads": 821,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_fastener_connection": {
+    "caras": 212,
+    "tris": 58,
+    "quads": 154,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_fastener_loop": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_fuse_01": {
+    "caras": 1256,
+    "tris": 120,
+    "quads": 1136,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_fuse_02": {
+    "caras": 1920,
+    "tris": 180,
+    "quads": 1740,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_nail_bent": {
+    "caras": 114,
+    "tris": 30,
+    "quads": 84,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_pole": {
+    "caras": 200,
+    "tris": 40,
+    "quads": 160,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "preset_01_ring_large": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_ring_small": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_ring_small_01": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_ring_small_02": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_ring_small_03": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_transformer_01": {
+    "caras": 3290,
+    "tris": 504,
+    "quads": 2786,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "preset_01_transformer_02": {
+    "caras": 540,
+    "tris": 48,
+    "quads": 492,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "bolt_large": {
+    "caras": 78,
+    "tris": 34,
+    "quads": 44,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "bolt_small": {
+    "caras": 58,
+    "tris": 24,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cap": {
+    "caras": 86,
+    "tris": 8,
+    "quads": 78,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "connection_large_01": {
+    "caras": 7430,
+    "tris": 1484,
+    "quads": 5946,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "connection_large_02": {
+    "caras": 4321,
+    "tris": 906,
+    "quads": 3415,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "connection_large_offset_01": {
+    "caras": 7700,
+    "tris": 1622,
+    "quads": 6078,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "connection_large_offset_02": {
+    "caras": 4321,
+    "tris": 906,
+    "quads": 3415,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "connection_single_01": {
+    "caras": 524,
+    "tris": 94,
+    "quads": 430,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "connection_single_02": {
+    "caras": 524,
+    "tris": 94,
+    "quads": 430,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "connection_single_03": {
+    "caras": 674,
+    "tris": 190,
+    "quads": 484,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "connection_small_01": {
+    "caras": 5538,
+    "tris": 1258,
+    "quads": 4280,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "connection_small_02": {
+    "caras": 3166,
+    "tris": 712,
+    "quads": 2454,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "fastener": {
+    "caras": 981,
+    "tris": 160,
+    "quads": 821,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "fastener_bolt": {
+    "caras": 114,
+    "tris": 64,
+    "quads": 50,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "fastener_connection": {
+    "caras": 212,
+    "tris": 58,
+    "quads": 154,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "fastener_loop": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "fastener_nut": {
+    "caras": 156,
+    "tris": 74,
+    "quads": 82,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "fuse_01": {
+    "caras": 1256,
+    "tris": 120,
+    "quads": 1136,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "fuse_02": {
+    "caras": 1920,
+    "tris": 180,
+    "quads": 1740,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "insulator_01": {
+    "caras": 1155,
+    "tris": 194,
+    "quads": 961,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "insulator_02": {
+    "caras": 1155,
+    "tris": 194,
+    "quads": 961,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "insulator_03": {
+    "caras": 1155,
+    "tris": 194,
+    "quads": 961,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "insulator_cable_01": {
+    "caras": 124,
+    "tris": 0,
+    "quads": 124,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "insulator_cable_02": {
+    "caras": 116,
+    "tris": 0,
+    "quads": 116,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "insulator_cable_03": {
+    "caras": 124,
+    "tris": 0,
+    "quads": 124,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "insulators_large": {
+    "caras": 3465,
+    "tris": 582,
+    "quads": 2883,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "insulators_small": {
+    "caras": 2310,
+    "tris": 388,
+    "quads": 1922,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "nail": {
+    "caras": 72,
+    "tris": 30,
+    "quads": 42,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "nail_bent": {
+    "caras": 114,
+    "tris": 30,
+    "quads": 84,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "nut": {
+    "caras": 60,
+    "tris": 24,
+    "quads": 36,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "pole": {
+    "caras": 200,
+    "tris": 40,
+    "quads": 160,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "pole_large": {
+    "caras": 220,
+    "tris": 40,
+    "quads": 180,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "pole_small": {
+    "caras": 162,
+    "tris": 36,
+    "quads": 126,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "ring_large": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "ring_small": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "support_large_01": {
+    "caras": 1330,
+    "tris": 530,
+    "quads": 800,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "support_large_02": {
+    "caras": 856,
+    "tris": 324,
+    "quads": 532,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "support_large_offset_01": {
+    "caras": 1330,
+    "tris": 530,
+    "quads": 800,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "support_large_offset_02": {
+    "caras": 856,
+    "tris": 324,
+    "quads": 532,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "support_small_01": {
+    "caras": 1286,
+    "tris": 530,
+    "quads": 756,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "support_small_02": {
+    "caras": 856,
+    "tris": 324,
+    "quads": 532,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "transformer_01": {
+    "caras": 3290,
+    "tris": 504,
+    "quads": 2786,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "transformer_02": {
+    "caras": 540,
+    "tris": 48,
+    "quads": 492,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_modular_factory_facade": {
+  "objetos": {
+   "crown_standard_standard_01": {
+    "caras": 16,
+    "tris": 0,
+    "quads": 16,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_end_01": {
+    "caras": 32,
+    "tris": 0,
+    "quads": 32,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_end_02": {
+    "caras": 32,
+    "tris": 0,
+    "quads": 32,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_standard_corner_small_01": {
+    "caras": 32,
+    "tris": 0,
+    "quads": 32,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_standard_corner_large_01": {
+    "caras": 32,
+    "tris": 0,
+    "quads": 32,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_standard_corner_large_02": {
+    "caras": 32,
+    "tris": 0,
+    "quads": 32,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_standard_corner_small_02": {
+    "caras": 32,
+    "tris": 0,
+    "quads": 32,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_pier_corner_01": {
+    "caras": 122,
+    "tris": 8,
+    "quads": 114,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_pier_corner_02": {
+    "caras": 62,
+    "tris": 0,
+    "quads": 62,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_pier_pedestal_01": {
+    "caras": 62,
+    "tris": 0,
+    "quads": 62,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice01_standard_standard_01": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice01_standard_corner_large_01": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice01_standard_corner_small_02": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice01_pier_standard_01": {
+    "caras": 48,
+    "tris": 4,
+    "quads": 44,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice01_pier_corner_02": {
+    "caras": 38,
+    "tris": 2,
+    "quads": 36,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice01_end_01": {
+    "caras": 24,
+    "tris": 2,
+    "quads": 22,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice01_end_02": {
+    "caras": 24,
+    "tris": 2,
+    "quads": 22,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice01_pier_corner_01": {
+    "caras": 72,
+    "tris": 4,
+    "quads": 68,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice01_standard_corner_large_02": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice01_standard_corner_small_01": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice02_standard_standard_01": {
+    "caras": 14,
+    "tris": 0,
+    "quads": 14,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice02_end_01": {
+    "caras": 14,
+    "tris": 2,
+    "quads": 12,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice02_end_02": {
+    "caras": 14,
+    "tris": 2,
+    "quads": 12,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice02_standard_corner_small_01": {
+    "caras": 14,
+    "tris": 0,
+    "quads": 14,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice02_standard_corner_large_01": {
+    "caras": 14,
+    "tris": 0,
+    "quads": 14,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice02_standard_corner_large_02": {
+    "caras": 14,
+    "tris": 0,
+    "quads": 14,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice02_standard_corner_small_02": {
+    "caras": 14,
+    "tris": 0,
+    "quads": 14,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice02_pier_corner_01": {
+    "caras": 72,
+    "tris": 12,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice02_pier_corner_02": {
+    "caras": 76,
+    "tris": 12,
+    "quads": 64,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice02_pier_standard_01": {
+    "caras": 48,
+    "tris": 8,
+    "quads": 40,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice03_standard_standard_01": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice03_standard_corner_small_01": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice03_standard_corner_large_01": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice03_standard_corner_large_02": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice03_standard_corner_small_02": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_standard_standard_01": {
+    "caras": 576,
+    "tris": 0,
+    "quads": 576,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_centered_large_01": {
+    "caras": 372,
+    "tris": 0,
+    "quads": 372,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_tall_large_05": {
+    "caras": 474,
+    "tris": 0,
+    "quads": 474,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_large_01": {
+    "caras": 484,
+    "tris": 0,
+    "quads": 484,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_medium_01": {
+    "caras": 538,
+    "tris": 0,
+    "quads": 538,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_large_02": {
+    "caras": 554,
+    "tris": 0,
+    "quads": 554,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_medium_02": {
+    "caras": 600,
+    "tris": 0,
+    "quads": 600,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_small_02": {
+    "caras": 580,
+    "tris": 0,
+    "quads": 580,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_small_01": {
+    "caras": 574,
+    "tris": 0,
+    "quads": 574,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_recessed_small_01": {
+    "caras": 634,
+    "tris": 0,
+    "quads": 634,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_centered_small_01": {
+    "caras": 432,
+    "tris": 0,
+    "quads": 432,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_recessed_large_01": {
+    "caras": 606,
+    "tris": 0,
+    "quads": 606,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_large_05": {
+    "caras": 806,
+    "tris": 0,
+    "quads": 806,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_medium_05": {
+    "caras": 768,
+    "tris": 0,
+    "quads": 768,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_tall_large_06": {
+    "caras": 754,
+    "tris": 0,
+    "quads": 754,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_tall_large_010": {
+    "caras": 762,
+    "tris": 0,
+    "quads": 762,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_tall_large_08": {
+    "caras": 612,
+    "tris": 0,
+    "quads": 612,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_tall_large_07": {
+    "caras": 720,
+    "tris": 0,
+    "quads": 720,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_tall_large_01": {
+    "caras": 430,
+    "tris": 0,
+    "quads": 430,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_tall_large_03": {
+    "caras": 288,
+    "tris": 0,
+    "quads": 288,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_tall_large_02": {
+    "caras": 288,
+    "tris": 0,
+    "quads": 288,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_tall_large_04": {
+    "caras": 474,
+    "tris": 0,
+    "quads": 474,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_tall_large_09": {
+    "caras": 870,
+    "tris": 0,
+    "quads": 870,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_tall_small_05": {
+    "caras": 582,
+    "tris": 0,
+    "quads": 582,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_tall_small_010": {
+    "caras": 774,
+    "tris": 0,
+    "quads": 774,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_tall_small_03": {
+    "caras": 432,
+    "tris": 0,
+    "quads": 432,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_tall_small_08": {
+    "caras": 648,
+    "tris": 0,
+    "quads": 648,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_tall_small_06": {
+    "caras": 724,
+    "tris": 0,
+    "quads": 724,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_tall_small_01": {
+    "caras": 508,
+    "tris": 0,
+    "quads": 508,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_tall_small_02": {
+    "caras": 432,
+    "tris": 0,
+    "quads": 432,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_tall_small_07": {
+    "caras": 720,
+    "tris": 0,
+    "quads": 720,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_tall_small_04": {
+    "caras": 582,
+    "tris": 0,
+    "quads": 582,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_tall_small_09": {
+    "caras": 846,
+    "tris": 0,
+    "quads": 846,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_garage_door_02": {
+    "caras": 904,
+    "tris": 0,
+    "quads": 904,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_garage_door_01": {
+    "caras": 904,
+    "tris": 0,
+    "quads": 904,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_garage_centered_01": {
+    "caras": 846,
+    "tris": 0,
+    "quads": 846,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_medium_03": {
+    "caras": 574,
+    "tris": 0,
+    "quads": 574,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_large_03": {
+    "caras": 556,
+    "tris": 0,
+    "quads": 556,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_medium_04": {
+    "caras": 622,
+    "tris": 0,
+    "quads": 622,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_large_04": {
+    "caras": 610,
+    "tris": 0,
+    "quads": 610,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_medium_06": {
+    "caras": 718,
+    "tris": 0,
+    "quads": 718,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_large_06": {
+    "caras": 754,
+    "tris": 0,
+    "quads": 754,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_small_04": {
+    "caras": 592,
+    "tris": 0,
+    "quads": 592,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_small_03": {
+    "caras": 586,
+    "tris": 0,
+    "quads": 586,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_double_02": {
+    "caras": 584,
+    "tris": 0,
+    "quads": 584,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_double_01": {
+    "caras": 572,
+    "tris": 0,
+    "quads": 572,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_double_04": {
+    "caras": 608,
+    "tris": 0,
+    "quads": 608,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_double_03": {
+    "caras": 594,
+    "tris": 0,
+    "quads": 593,
+    "ngons": 1,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_offset_small_02": {
+    "caras": 574,
+    "tris": 0,
+    "quads": 574,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_offset_small_04": {
+    "caras": 580,
+    "tris": 0,
+    "quads": 580,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_offset_small_06": {
+    "caras": 586,
+    "tris": 0,
+    "quads": 586,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_offset_small_08": {
+    "caras": 592,
+    "tris": 0,
+    "quads": 592,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_offset_small_03": {
+    "caras": 580,
+    "tris": 0,
+    "quads": 580,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_offset_small_01": {
+    "caras": 574,
+    "tris": 0,
+    "quads": 574,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_offset_small_07": {
+    "caras": 592,
+    "tris": 0,
+    "quads": 592,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_offset_small_05": {
+    "caras": 586,
+    "tris": 0,
+    "quads": 586,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_centered_small_02": {
+    "caras": 432,
+    "tris": 0,
+    "quads": 432,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_garage_double_01": {
+    "caras": 1116,
+    "tris": 0,
+    "quads": 1116,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_window_small_01": {
+    "caras": 430,
+    "tris": 0,
+    "quads": 430,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_window_small_03": {
+    "caras": 436,
+    "tris": 0,
+    "quads": 436,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_window_small_05": {
+    "caras": 442,
+    "tris": 0,
+    "quads": 442,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_window_small_07": {
+    "caras": 448,
+    "tris": 0,
+    "quads": 448,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_window_small_04": {
+    "caras": 436,
+    "tris": 0,
+    "quads": 436,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_window_small_06": {
+    "caras": 442,
+    "tris": 0,
+    "quads": 442,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_window_small_08": {
+    "caras": 448,
+    "tris": 0,
+    "quads": 448,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_window_small_02": {
+    "caras": 430,
+    "tris": 0,
+    "quads": 430,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_recessed_small_02": {
+    "caras": 634,
+    "tris": 0,
+    "quads": 634,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_standard_corner_large_01": {
+    "caras": 1152,
+    "tris": 0,
+    "quads": 1152,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_standard_corner_large_02": {
+    "caras": 1152,
+    "tris": 0,
+    "quads": 1152,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_standard_corner_small_01": {
+    "caras": 768,
+    "tris": 0,
+    "quads": 768,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_standard_corner_small_02": {
+    "caras": 768,
+    "tris": 0,
+    "quads": 768,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_pier_corner_01": {
+    "caras": 144,
+    "tris": 0,
+    "quads": 144,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_pier_corner_02": {
+    "caras": 96,
+    "tris": 0,
+    "quads": 96,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_pier_standard_01": {
+    "caras": 96,
+    "tris": 0,
+    "quads": 96,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_medium_03": {
+    "caras": 247,
+    "tris": 0,
+    "quads": 247,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_medium_02": {
+    "caras": 352,
+    "tris": 22,
+    "quads": 330,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_large_02": {
+    "caras": 485,
+    "tris": 23,
+    "quads": 462,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_large_03": {
+    "caras": 319,
+    "tris": 0,
+    "quads": 319,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_medium_04": {
+    "caras": 238,
+    "tris": 22,
+    "quads": 216,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_large_04": {
+    "caras": 314,
+    "tris": 23,
+    "quads": 291,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_tall_large_01": {
+    "caras": 584,
+    "tris": 4,
+    "quads": 580,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_tall_small_01": {
+    "caras": 384,
+    "tris": 4,
+    "quads": 380,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_small_03": {
+    "caras": 190,
+    "tris": 0,
+    "quads": 190,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_small_04": {
+    "caras": 158,
+    "tris": 0,
+    "quads": 158,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_small_01": {
+    "caras": 262,
+    "tris": 0,
+    "quads": 262,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_medium_01": {
+    "caras": 367,
+    "tris": 0,
+    "quads": 367,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_large_01": {
+    "caras": 511,
+    "tris": 0,
+    "quads": 511,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_small_02": {
+    "caras": 226,
+    "tris": 0,
+    "quads": 226,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_tall_large_05": {
+    "caras": 603,
+    "tris": 23,
+    "quads": 580,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_tall_large_010": {
+    "caras": 29,
+    "tris": 0,
+    "quads": 29,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_tall_large_08": {
+    "caras": 29,
+    "tris": 0,
+    "quads": 29,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_tall_large_03": {
+    "caras": 653,
+    "tris": 0,
+    "quads": 653,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_tall_large_02": {
+    "caras": 816,
+    "tris": 0,
+    "quads": 816,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_tall_large_04": {
+    "caras": 790,
+    "tris": 23,
+    "quads": 767,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_tall_large_06": {
+    "caras": 72,
+    "tris": 4,
+    "quads": 68,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_tall_small_05": {
+    "caras": 405,
+    "tris": 22,
+    "quads": 383,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_tall_small_010": {
+    "caras": 29,
+    "tris": 0,
+    "quads": 29,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_tall_small_03": {
+    "caras": 421,
+    "tris": 0,
+    "quads": 421,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_tall_small_08": {
+    "caras": 29,
+    "tris": 0,
+    "quads": 29,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_tall_small_02": {
+    "caras": 512,
+    "tris": 0,
+    "quads": 512,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_tall_small_04": {
+    "caras": 512,
+    "tris": 22,
+    "quads": 490,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_tall_small_06": {
+    "caras": 60,
+    "tris": 4,
+    "quads": 56,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_double_03": {
+    "caras": 380,
+    "tris": 0,
+    "quads": 380,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_double_04": {
+    "caras": 316,
+    "tris": 0,
+    "quads": 316,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_double_01": {
+    "caras": 524,
+    "tris": 0,
+    "quads": 524,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_double_02": {
+    "caras": 452,
+    "tris": 0,
+    "quads": 452,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_offset_small_06": {
+    "caras": 190,
+    "tris": 0,
+    "quads": 190,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_offset_small_08": {
+    "caras": 158,
+    "tris": 0,
+    "quads": 158,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_offset_small_02": {
+    "caras": 262,
+    "tris": 0,
+    "quads": 262,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_offset_small_04": {
+    "caras": 226,
+    "tris": 0,
+    "quads": 226,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_offset_small_05": {
+    "caras": 190,
+    "tris": 0,
+    "quads": 190,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_offset_small_07": {
+    "caras": 158,
+    "tris": 0,
+    "quads": 158,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_offset_small_01": {
+    "caras": 262,
+    "tris": 0,
+    "quads": 262,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_offset_small_03": {
+    "caras": 226,
+    "tris": 0,
+    "quads": 226,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_recessed_large_01": {
+    "caras": 464,
+    "tris": 122,
+    "quads": 342,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_centered_large_01": {
+    "caras": 395,
+    "tris": 122,
+    "quads": 273,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_recessed_small_01": {
+    "caras": 468,
+    "tris": 90,
+    "quads": 378,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_centered_small_01": {
+    "caras": 399,
+    "tris": 90,
+    "quads": 309,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_centered_small_02": {
+    "caras": 332,
+    "tris": 90,
+    "quads": 242,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_garage_door_02": {
+    "caras": 702,
+    "tris": 90,
+    "quads": 612,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_garage_door_01": {
+    "caras": 702,
+    "tris": 90,
+    "quads": 612,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_garage_centered_01": {
+    "caras": 234,
+    "tris": 0,
+    "quads": 234,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_garage_double_01": {
+    "caras": 468,
+    "tris": 0,
+    "quads": 468,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_window_small_01": {
+    "caras": 594,
+    "tris": 90,
+    "quads": 504,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_window_small_03": {
+    "caras": 558,
+    "tris": 90,
+    "quads": 468,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_window_small_05": {
+    "caras": 522,
+    "tris": 90,
+    "quads": 432,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_window_small_07": {
+    "caras": 490,
+    "tris": 90,
+    "quads": 400,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_recessed_small_02": {
+    "caras": 401,
+    "tris": 90,
+    "quads": 311,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_window_small_02": {
+    "caras": 594,
+    "tris": 90,
+    "quads": 504,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_window_small_04": {
+    "caras": 558,
+    "tris": 90,
+    "quads": 468,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_window_small_06": {
+    "caras": 522,
+    "tris": 90,
+    "quads": 432,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_window_small_08": {
+    "caras": 490,
+    "tris": 90,
+    "quads": 400,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_standard_corner_large_01": {
+    "caras": 6,
+    "tris": 0,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_end_02": {
+    "caras": 14,
+    "tris": 5,
+    "quads": 9,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_end_01": {
+    "caras": 14,
+    "tris": 5,
+    "quads": 9,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_standard_standard_01": {
+    "caras": 3,
+    "tris": 0,
+    "quads": 3,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_door_centered_large_01": {
+    "caras": 34,
+    "tris": 10,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_door_recessed_large_01": {
+    "caras": 28,
+    "tris": 10,
+    "quads": 18,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_garage_door_01": {
+    "caras": 56,
+    "tris": 20,
+    "quads": 36,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_garage_centered_01": {
+    "caras": 40,
+    "tris": 10,
+    "quads": 30,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_garage_door_02": {
+    "caras": 56,
+    "tris": 20,
+    "quads": 36,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_door_recessed_small_01": {
+    "caras": 34,
+    "tris": 10,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_garage_double_01": {
+    "caras": 62,
+    "tris": 20,
+    "quads": 42,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_door_centered_small_01": {
+    "caras": 34,
+    "tris": 10,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_standard_corner_small_01": {
+    "caras": 6,
+    "tris": 0,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_standard_corner_large_02": {
+    "caras": 6,
+    "tris": 0,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_standard_corner_small_02": {
+    "caras": 6,
+    "tris": 0,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_pier_corner_01": {
+    "caras": 30,
+    "tris": 6,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_pier_corner_02": {
+    "caras": 36,
+    "tris": 8,
+    "quads": 28,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_pier_pedestal_01": {
+    "caras": 20,
+    "tris": 4,
+    "quads": 16,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "base_standard_corner_large_01": {
+    "caras": 8,
+    "tris": 0,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "base_end_02": {
+    "caras": 8,
+    "tris": 2,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "base_standard_standard_01": {
+    "caras": 4,
+    "tris": 0,
+    "quads": 4,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "base_end_01": {
+    "caras": 8,
+    "tris": 2,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "base_standard_corner_small_01": {
+    "caras": 8,
+    "tris": 0,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "base_standard_corner_large_02": {
+    "caras": 8,
+    "tris": 0,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "base_standard_corner_small_02": {
+    "caras": 8,
+    "tris": 0,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_modular_fire_escape": {
+  "objetos": {
+   "modular_fire_escape_railing_middle": {
+    "caras": 470,
+    "tris": 8,
+    "quads": 462,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "modular_fire_escape_platform_railing": {
+    "caras": 356,
+    "tris": 0,
+    "quads": 356,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "modular_fire_escape_platform_middle": {
+    "caras": 622,
+    "tris": 0,
+    "quads": 622,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_fire_escape_stairs": {
+    "caras": 3075,
+    "tris": 340,
+    "quads": 2735,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_fire_escape_ladder_bottom": {
+    "caras": 316,
+    "tris": 0,
+    "quads": 316,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_fire_escape_railing_bottom": {
+    "caras": 527,
+    "tris": 18,
+    "quads": 509,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL"
+    ]
+   },
+   "modular_fire_escape_platform_bottom": {
+    "caras": 478,
+    "tris": 0,
+    "quads": 478,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_modular_fort_01": {
+  "objetos": {
+   "modular_fort_01_wall_thick_corner_02": {
+    "caras": 146,
+    "tris": 0,
+    "quads": 146,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_tower_round": {
+    "caras": 1440,
+    "tris": 44,
+    "quads": 1396,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "TRIANGULATE",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_wall_thick_straight_01": {
+    "caras": 482,
+    "tris": 0,
+    "quads": 482,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_wall_thick_end_02": {
+    "caras": 105,
+    "tris": 0,
+    "quads": 105,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_wall_thick_corner_01": {
+    "caras": 160,
+    "tris": 0,
+    "quads": 160,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_wall_thick_thin_transition_01": {
+    "caras": 55,
+    "tris": 4,
+    "quads": 51,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_wall_thin_straight_01": {
+    "caras": 138,
+    "tris": 0,
+    "quads": 138,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_wall_thin_corner_01": {
+    "caras": 103,
+    "tris": 0,
+    "quads": 103,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_wall_thin_corner_02": {
+    "caras": 114,
+    "tris": 0,
+    "quads": 114,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_wall_thin_straight_02": {
+    "caras": 284,
+    "tris": 0,
+    "quads": 284,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_wall_thin_straight_04": {
+    "caras": 75,
+    "tris": 0,
+    "quads": 75,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_wall_thick_end_01": {
+    "caras": 73,
+    "tris": 0,
+    "quads": 73,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_wall_thin_gate_01": {
+    "caras": 216,
+    "tris": 2,
+    "quads": 214,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_wall_thin_corner_03": {
+    "caras": 71,
+    "tris": 0,
+    "quads": 71,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_wall_thin_straight_03": {
+    "caras": 63,
+    "tris": 0,
+    "quads": 63,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_wall_walkway_straight_01": {
+    "caras": 478,
+    "tris": 10,
+    "quads": 468,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_wall_walkway_corner_01": {
+    "caras": 50,
+    "tris": 0,
+    "quads": 50,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_wall_stairs_straight_01": {
+    "caras": 270,
+    "tris": 0,
+    "quads": 270,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_wall_walkway_corner_02": {
+    "caras": 14,
+    "tris": 0,
+    "quads": 14,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_wall_thick_straight_02": {
+    "caras": 2006,
+    "tris": 12,
+    "quads": 1994,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_wall_walkway_straight_02": {
+    "caras": 26,
+    "tris": 0,
+    "quads": 26,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_fort_01_wall_walkway_end_01": {
+    "caras": 26,
+    "tris": 0,
+    "quads": 26,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_modular_industrial_pipes_01": {
+  "objetos": {
+   "modular_industrial_pipes_01_pipe01": {
+    "caras": 360,
+    "tris": 120,
+    "quads": 240,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "modular_industrial_pipes_01_pipe02": {
+    "caras": 384,
+    "tris": 120,
+    "quads": 264,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "modular_industrial_pipes_01_pipe03": {
+    "caras": 552,
+    "tris": 120,
+    "quads": 432,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "modular_industrial_pipes_01_pipe05": {
+    "caras": 552,
+    "tris": 120,
+    "quads": 432,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "modular_industrial_pipes_01_pipe06": {
+    "caras": 636,
+    "tris": 184,
+    "quads": 452,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "modular_industrial_pipes_01_pipe07": {
+    "caras": 824,
+    "tris": 240,
+    "quads": 584,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "modular_industrial_pipes_01_pipe08": {
+    "caras": 3066,
+    "tris": 344,
+    "quads": 2722,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "modular_industrial_pipes_01_pipe04": {
+    "caras": 480,
+    "tris": 120,
+    "quads": 360,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_modular_metal_gutter": {
+  "objetos": {
+   "modular_metal_gutter_outlet": {
+    "caras": 703,
+    "tris": 2,
+    "quads": 701,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_metal_gutter_coupler": {
+    "caras": 364,
+    "tris": 0,
+    "quads": 364,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_metal_gutter_funnel": {
+    "caras": 928,
+    "tris": 0,
+    "quads": 928,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_metal_gutter_bend": {
+    "caras": 754,
+    "tris": 0,
+    "quads": 754,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "modular_metal_gutter_bracing": {
+    "caras": 1263,
+    "tris": 0,
+    "quads": 1254,
+    "ngons": 9,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_metal_gutter_gutter_plug": {
+    "caras": 280,
+    "tris": 38,
+    "quads": 240,
+    "ngons": 2,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_metal_gutter": {
+    "caras": 370,
+    "tris": 0,
+    "quads": 370,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_metal_gutter_gutter_bracing": {
+    "caras": 346,
+    "tris": 0,
+    "quads": 340,
+    "ngons": 6,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "modular_metal_gutter_corner": {
+    "caras": 432,
+    "tris": 0,
+    "quads": 432,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_metal_gutter_shower_receiver": {
+    "caras": 1590,
+    "tris": 0,
+    "quads": 1588,
+    "ngons": 2,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_metal_gutter_gutter_coupler": {
+    "caras": 747,
+    "tris": 6,
+    "quads": 741,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_metal_gutter_section": {
+    "caras": 447,
+    "tris": 0,
+    "quads": 447,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_modular_pipes": {
+  "objetos": {
+   "pipe_40cm_pvc": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_turn_long_pvc": {
+    "caras": 480,
+    "tris": 0,
+    "quads": 480,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_s_curve_3_pvc": {
+    "caras": 912,
+    "tris": 0,
+    "quads": 912,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_s_curve_4_pvc": {
+    "caras": 888,
+    "tris": 0,
+    "quads": 888,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_s_curve_2_pvc": {
+    "caras": 600,
+    "tris": 0,
+    "quads": 600,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_turn_short_pvc": {
+    "caras": 432,
+    "tris": 0,
+    "quads": 432,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_60cm_pvc": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_10cm_pvc": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_100cm_pvc": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_20cm_pvc": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_140cm_pvc": {
+    "caras": 96,
+    "tris": 0,
+    "quads": 96,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_200cm_pvc": {
+    "caras": 144,
+    "tris": 0,
+    "quads": 144,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_s_curve_1_pvc": {
+    "caras": 456,
+    "tris": 0,
+    "quads": 456,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_5cm_pvc": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_junction_t_pvc": {
+    "caras": 152,
+    "tris": 4,
+    "quads": 148,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_junction_x_pvc": {
+    "caras": 248,
+    "tris": 0,
+    "quads": 248,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_uturn_pvc": {
+    "caras": 816,
+    "tris": 0,
+    "quads": 816,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_40cm_pvc": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_60cm_pvc": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_10cm_pvc": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_100cm_pvc": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_20cm_pvc": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_140cm_pvc": {
+    "caras": 96,
+    "tris": 0,
+    "quads": 96,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_200cm_pvc": {
+    "caras": 144,
+    "tris": 0,
+    "quads": 144,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_5cm_pvc": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_turn_short_pvc": {
+    "caras": 384,
+    "tris": 0,
+    "quads": 384,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_turn_long_pvc": {
+    "caras": 432,
+    "tris": 0,
+    "quads": 432,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_junction_t_pvc": {
+    "caras": 128,
+    "tris": 4,
+    "quads": 124,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_junction_x_pvc": {
+    "caras": 200,
+    "tris": 0,
+    "quads": 200,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_to_thin_pvc": {
+    "caras": 168,
+    "tris": 0,
+    "quads": 168,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_junction_t_3_pvc": {
+    "caras": 534,
+    "tris": 4,
+    "quads": 530,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_junction_t_2_pvc": {
+    "caras": 194,
+    "tris": 10,
+    "quads": 184,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_junction_x_2_pvc": {
+    "caras": 364,
+    "tris": 28,
+    "quads": 336,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_support_pvc": {
+    "caras": 142,
+    "tris": 6,
+    "quads": 136,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_support_double_pvc": {
+    "caras": 330,
+    "tris": 18,
+    "quads": 312,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_support_crossover_pvc": {
+    "caras": 330,
+    "tris": 18,
+    "quads": 312,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_support_long_pvc": {
+    "caras": 142,
+    "tris": 6,
+    "quads": 136,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_support_pvc": {
+    "caras": 142,
+    "tris": 6,
+    "quads": 136,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_support_double_pvc": {
+    "caras": 330,
+    "tris": 18,
+    "quads": 312,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_support_crossover_pvc": {
+    "caras": 330,
+    "tris": 18,
+    "quads": 312,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_support_long_pvc": {
+    "caras": 142,
+    "tris": 6,
+    "quads": 136,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_valve_small_1_pvc": {
+    "caras": 2631,
+    "tris": 352,
+    "quads": 2279,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_chamber_small_pvc": {
+    "caras": 576,
+    "tris": 0,
+    "quads": 576,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_valve_large_pvc": {
+    "caras": 4974,
+    "tris": 1516,
+    "quads": 3458,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_chamber_large_pvc": {
+    "caras": 456,
+    "tris": 0,
+    "quads": 456,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_s_curve_1_pvc": {
+    "caras": 480,
+    "tris": 0,
+    "quads": 480,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_s_curve_2_pvc": {
+    "caras": 456,
+    "tris": 0,
+    "quads": 456,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_end_pvc": {
+    "caras": 803,
+    "tris": 188,
+    "quads": 615,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_valve_2_pvc": {
+    "caras": 533,
+    "tris": 34,
+    "quads": 499,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_valve_1_pvc": {
+    "caras": 1373,
+    "tris": 230,
+    "quads": 1143,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_support_extension_short_pvc": {
+    "caras": 14,
+    "tris": 6,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_support_extension_long_pvc": {
+    "caras": 14,
+    "tris": 6,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_valve_small_2_pvc": {
+    "caras": 2631,
+    "tris": 352,
+    "quads": 2279,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_40cm_metal": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_turn_long_metal": {
+    "caras": 480,
+    "tris": 0,
+    "quads": 480,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_s_curve_3_metal": {
+    "caras": 912,
+    "tris": 0,
+    "quads": 912,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_s_curve_4_metal": {
+    "caras": 888,
+    "tris": 0,
+    "quads": 888,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_s_curve_2_metal": {
+    "caras": 600,
+    "tris": 0,
+    "quads": 600,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_turn_short_metal": {
+    "caras": 432,
+    "tris": 0,
+    "quads": 432,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_60cm_metal": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_10cm_metal": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_100cm_metal": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_20cm_metal": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_140cm_metal": {
+    "caras": 96,
+    "tris": 0,
+    "quads": 96,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_200cm_metal": {
+    "caras": 144,
+    "tris": 0,
+    "quads": 144,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_s_curve_1_metal": {
+    "caras": 456,
+    "tris": 0,
+    "quads": 456,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_5cm_metal": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_junction_t_metal": {
+    "caras": 152,
+    "tris": 4,
+    "quads": 148,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_junction_x_metal": {
+    "caras": 248,
+    "tris": 0,
+    "quads": 248,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_uturn_metal": {
+    "caras": 816,
+    "tris": 0,
+    "quads": 816,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_40cm_metal": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_60cm_metal": {
+    "caras": 48,
+    "tris": 0,
+    "quads": 48,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_10cm_metal": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_100cm_metal": {
+    "caras": 72,
+    "tris": 0,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_20cm_metal": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_140cm_metal": {
+    "caras": 96,
+    "tris": 0,
+    "quads": 96,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_200cm_metal": {
+    "caras": 144,
+    "tris": 0,
+    "quads": 144,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_5cm_metal": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_turn_short_metal": {
+    "caras": 384,
+    "tris": 0,
+    "quads": 384,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_turn_long_metal": {
+    "caras": 432,
+    "tris": 0,
+    "quads": 432,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_junction_t_metal": {
+    "caras": 128,
+    "tris": 4,
+    "quads": 124,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_junction_x_metal": {
+    "caras": 200,
+    "tris": 0,
+    "quads": 200,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_to_thin_metal": {
+    "caras": 168,
+    "tris": 0,
+    "quads": 168,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_junction_t_3_metal": {
+    "caras": 534,
+    "tris": 4,
+    "quads": 530,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_junction_t_2_metal": {
+    "caras": 194,
+    "tris": 10,
+    "quads": 184,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_junction_x_2_metal": {
+    "caras": 364,
+    "tris": 28,
+    "quads": 336,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_support_metal": {
+    "caras": 142,
+    "tris": 6,
+    "quads": 136,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_support_double_metal": {
+    "caras": 330,
+    "tris": 18,
+    "quads": 312,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_support_crossover_metal": {
+    "caras": 330,
+    "tris": 18,
+    "quads": 312,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_support_long_metal": {
+    "caras": 142,
+    "tris": 6,
+    "quads": 136,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_support_metal": {
+    "caras": 142,
+    "tris": 6,
+    "quads": 136,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_support_double_metal": {
+    "caras": 330,
+    "tris": 18,
+    "quads": 312,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_support_crossover_metal": {
+    "caras": 330,
+    "tris": 18,
+    "quads": 312,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_support_long_metal": {
+    "caras": 142,
+    "tris": 6,
+    "quads": 136,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_valve_small_1_metal": {
+    "caras": 2631,
+    "tris": 352,
+    "quads": 2279,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_chamber_small_metal": {
+    "caras": 576,
+    "tris": 0,
+    "quads": 576,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_valve_large_metal": {
+    "caras": 4974,
+    "tris": 1516,
+    "quads": 3458,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_chamber_large_metal": {
+    "caras": 456,
+    "tris": 0,
+    "quads": 456,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_s_curve_1_metal": {
+    "caras": 480,
+    "tris": 0,
+    "quads": 480,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_s_curve_2_metal": {
+    "caras": 456,
+    "tris": 0,
+    "quads": 456,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_end_metal": {
+    "caras": 803,
+    "tris": 188,
+    "quads": 615,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_valve_2_metal": {
+    "caras": 533,
+    "tris": 34,
+    "quads": 499,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_thin_valve_1_metal": {
+    "caras": 1373,
+    "tris": 230,
+    "quads": 1143,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_support_extension_short_metal": {
+    "caras": 14,
+    "tris": 6,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_support_extension_long_metal": {
+    "caras": 14,
+    "tris": 6,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pipe_valve_small_2_metal": {
+    "caras": 2631,
+    "tris": 352,
+    "quads": 2279,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_modular_pipes_plastic_01": {
+  "objetos": {
+   "straight_pvc_pipe_cap_start": {
+    "caras": 256,
+    "tris": 32,
+    "quads": 224,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "straight_pvc_pipe_cap_end": {
+    "caras": 256,
+    "tris": 32,
+    "quads": 224,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "garden_pipe_cap_end": {
+    "caras": 256,
+    "tris": 32,
+    "quads": 224,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "garden_pipe_cap_start": {
+    "caras": 256,
+    "tris": 32,
+    "quads": 224,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "garden_pipe": {
+    "caras": 32,
+    "tris": 0,
+    "quads": 32,
+    "ngons": 0,
+    "modificadores": [
+     "ARRAY",
+     "CURVE",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "garden_pipe_connector": {
+    "caras": 4737,
+    "tris": 242,
+    "quads": 4495,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "garden_pipe_connector_01": {
+    "caras": 2962,
+    "tris": 200,
+    "quads": 2762,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "garden_pipe_connector_02": {
+    "caras": 2484,
+    "tris": 176,
+    "quads": 2308,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "garden_pipe_connector_03": {
+    "caras": 1998,
+    "tris": 144,
+    "quads": 1854,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "straight_pvc_pipe_01": {
+    "caras": 32,
+    "tris": 0,
+    "quads": 32,
+    "ngons": 0,
+    "modificadores": [
+     "ARRAY",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "pvc_ball_valve": {
+    "caras": 1276,
+    "tris": 134,
+    "quads": 1142,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "pvc_connector_01": {
+    "caras": 776,
+    "tris": 8,
+    "quads": 768,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "pvc_connector_02": {
+    "caras": 544,
+    "tris": 0,
+    "quads": 544,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "pvc_connector_03": {
+    "caras": 852,
+    "tris": 24,
+    "quads": 828,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "pvc_connector_04": {
+    "caras": 288,
+    "tris": 64,
+    "quads": 224,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "pvc_connector_05": {
+    "caras": 604,
+    "tris": 8,
+    "quads": 596,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "pvc_connector_06": {
+    "caras": 256,
+    "tris": 0,
+    "quads": 256,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "pvc_connector_07": {
+    "caras": 506,
+    "tris": 76,
+    "quads": 430,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_clamp_01": {
+    "caras": 2114,
+    "tris": 170,
+    "quads": 1944,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_modular_street_seating": {
+  "objetos": {
+   "crossbar": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "legs_double": {
+    "caras": 1920,
+    "tris": 360,
+    "quads": 1552,
+    "ngons": 8,
+    "modificadores": []
+   },
+   "legs_single": {
+    "caras": 1439,
+    "tris": 248,
+    "quads": 1187,
+    "ngons": 4,
+    "modificadores": []
+   },
+   "suspended_support_01": {
+    "caras": 1464,
+    "tris": 176,
+    "quads": 1284,
+    "ngons": 4,
+    "modificadores": []
+   },
+   "suspended_support_02": {
+    "caras": 1642,
+    "tris": 288,
+    "quads": 1354,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "back_support_r": {
+    "caras": 570,
+    "tris": 12,
+    "quads": 558,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   },
+   "back_support_l": {
+    "caras": 570,
+    "tris": 12,
+    "quads": 558,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "arm_rest_01": {
+    "caras": 193,
+    "tris": 10,
+    "quads": 183,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "arm_rest_02": {
+    "caras": 183,
+    "tris": 21,
+    "quads": 161,
+    "ngons": 1,
+    "modificadores": []
+   },
+   "seat": {
+    "caras": 224,
+    "tris": 40,
+    "quads": 184,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "seat_back": {
+    "caras": 104,
+    "tris": 32,
+    "quads": 72,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "connector_60": {
+    "caras": 750,
+    "tris": 56,
+    "quads": 686,
+    "ngons": 8,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF"
+    ]
+   },
+   "connector_45": {
+    "caras": 600,
+    "tris": 56,
+    "quads": 536,
+    "ngons": 8,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF"
+    ]
+   },
+   "connector_90": {
+    "caras": 1050,
+    "tris": 56,
+    "quads": 986,
+    "ngons": 8,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF"
+    ]
+   },
+   "connector_30": {
+    "caras": 438,
+    "tris": 48,
+    "quads": 382,
+    "ngons": 8,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF"
+    ]
+   },
+   "seat_bench": {
+    "caras": 224,
+    "tris": 40,
+    "quads": 184,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_modular_urban_apartments_facade": {
+  "objetos": {
+   "wall_door_centered_large_01": {
+    "caras": 282,
+    "tris": 0,
+    "quads": 282,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_angled_large_01": {
+    "caras": 621,
+    "tris": 0,
+    "quads": 621,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_angled_small_01": {
+    "caras": 504,
+    "tris": 0,
+    "quads": 504,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_angled_large_01": {
+    "caras": 741,
+    "tris": 0,
+    "quads": 741,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_angled_small_01": {
+    "caras": 568,
+    "tris": 0,
+    "quads": 568,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_large_01": {
+    "caras": 368,
+    "tris": 0,
+    "quads": 368,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_large_02": {
+    "caras": 368,
+    "tris": 0,
+    "quads": 368,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_angled_small_02": {
+    "caras": 568,
+    "tris": 0,
+    "quads": 568,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_angled_large_02": {
+    "caras": 741,
+    "tris": 0,
+    "quads": 741,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_large_03": {
+    "caras": 448,
+    "tris": 0,
+    "quads": 448,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_double_03": {
+    "caras": 496,
+    "tris": 0,
+    "quads": 496,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_double_02": {
+    "caras": 368,
+    "tris": 0,
+    "quads": 368,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_double_01": {
+    "caras": 368,
+    "tris": 0,
+    "quads": 368,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_centered_small_01": {
+    "caras": 408,
+    "tris": 0,
+    "quads": 408,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_centered_small_02": {
+    "caras": 440,
+    "tris": 0,
+    "quads": 440,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_small_02": {
+    "caras": 472,
+    "tris": 0,
+    "quads": 472,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_small_03": {
+    "caras": 536,
+    "tris": 0,
+    "quads": 536,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_centered_small_01": {
+    "caras": 472,
+    "tris": 0,
+    "quads": 472,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_offset_small_05": {
+    "caras": 536,
+    "tris": 0,
+    "quads": 536,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_offset_small_03": {
+    "caras": 472,
+    "tris": 0,
+    "quads": 472,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_offset_small_01": {
+    "caras": 472,
+    "tris": 0,
+    "quads": 472,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_offset_small_06": {
+    "caras": 536,
+    "tris": 0,
+    "quads": 536,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_offset_small_04": {
+    "caras": 472,
+    "tris": 0,
+    "quads": 472,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_window_offset_small_02": {
+    "caras": 472,
+    "tris": 0,
+    "quads": 472,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_offset_small_01": {
+    "caras": 440,
+    "tris": 0,
+    "quads": 440,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_offset_small_02": {
+    "caras": 440,
+    "tris": 0,
+    "quads": 440,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_window_small_010": {
+    "caras": 400,
+    "tris": 0,
+    "quads": 400,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_window_small_06": {
+    "caras": 336,
+    "tris": 0,
+    "quads": 336,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_window_small_02": {
+    "caras": 336,
+    "tris": 0,
+    "quads": 336,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_window_small_01": {
+    "caras": 336,
+    "tris": 0,
+    "quads": 336,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_window_small_05": {
+    "caras": 336,
+    "tris": 0,
+    "quads": 336,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_window_small_09": {
+    "caras": 400,
+    "tris": 0,
+    "quads": 400,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_window_small_013": {
+    "caras": 368,
+    "tris": 0,
+    "quads": 368,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_window_small_08": {
+    "caras": 304,
+    "tris": 0,
+    "quads": 304,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_window_small_04": {
+    "caras": 304,
+    "tris": 0,
+    "quads": 304,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_window_small_012": {
+    "caras": 368,
+    "tris": 0,
+    "quads": 368,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_window_small_07": {
+    "caras": 304,
+    "tris": 0,
+    "quads": 304,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_window_small_03": {
+    "caras": 304,
+    "tris": 0,
+    "quads": 304,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_standard_standard_01": {
+    "caras": 576,
+    "tris": 0,
+    "quads": 576,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_standard_angled_large_01": {
+    "caras": 936,
+    "tris": 0,
+    "quads": 936,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_standard_angled_small_01": {
+    "caras": 672,
+    "tris": 0,
+    "quads": 672,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_standard_corner_large_01": {
+    "caras": 1152,
+    "tris": 0,
+    "quads": 1152,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_standard_corner_large_02": {
+    "caras": 1152,
+    "tris": 0,
+    "quads": 1152,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_standard_corner_small_01": {
+    "caras": 768,
+    "tris": 0,
+    "quads": 768,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_standard_corner_small_02": {
+    "caras": 768,
+    "tris": 0,
+    "quads": 768,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_offset_small_04": {
+    "caras": 408,
+    "tris": 0,
+    "quads": 408,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_door_offset_small_03": {
+    "caras": 408,
+    "tris": 0,
+    "quads": 408,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_pier_angled_01": {
+    "caras": 144,
+    "tris": 0,
+    "quads": 144,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_pier_corner_01": {
+    "caras": 144,
+    "tris": 0,
+    "quads": 144,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_pier_corner_02": {
+    "caras": 144,
+    "tris": 0,
+    "quads": 144,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "wall_pier_standard_01": {
+    "caras": 96,
+    "tris": 0,
+    "quads": 96,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_angled_small_01": {
+    "caras": 744,
+    "tris": 130,
+    "quads": 612,
+    "ngons": 2,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_centered_small_01": {
+    "caras": 744,
+    "tris": 130,
+    "quads": 612,
+    "ngons": 2,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_centered_large_01": {
+    "caras": 933,
+    "tris": 157,
+    "quads": 774,
+    "ngons": 2,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_angled_large_01": {
+    "caras": 933,
+    "tris": 157,
+    "quads": 774,
+    "ngons": 2,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_offset_small_01": {
+    "caras": 431,
+    "tris": 74,
+    "quads": 355,
+    "ngons": 2,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_offset_small_02": {
+    "caras": 431,
+    "tris": 74,
+    "quads": 355,
+    "ngons": 2,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_centered_small_02": {
+    "caras": 431,
+    "tris": 74,
+    "quads": 355,
+    "ngons": 2,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_window_small_01": {
+    "caras": 882,
+    "tris": 134,
+    "quads": 743,
+    "ngons": 5,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_window_small_05": {
+    "caras": 858,
+    "tris": 126,
+    "quads": 727,
+    "ngons": 5,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_window_small_09": {
+    "caras": 639,
+    "tris": 88,
+    "quads": 546,
+    "ngons": 5,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_window_small_03": {
+    "caras": 1195,
+    "tris": 190,
+    "quads": 1000,
+    "ngons": 5,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_window_small_07": {
+    "caras": 1171,
+    "tris": 182,
+    "quads": 984,
+    "ngons": 5,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_window_small_011": {
+    "caras": 952,
+    "tris": 144,
+    "quads": 803,
+    "ngons": 5,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_offset_small_04": {
+    "caras": 744,
+    "tris": 130,
+    "quads": 612,
+    "ngons": 2,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_offset_small_03": {
+    "caras": 744,
+    "tris": 130,
+    "quads": 612,
+    "ngons": 2,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_window_small_02": {
+    "caras": 882,
+    "tris": 134,
+    "quads": 743,
+    "ngons": 5,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_window_small_04": {
+    "caras": 1195,
+    "tris": 190,
+    "quads": 1000,
+    "ngons": 5,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_window_small_06": {
+    "caras": 858,
+    "tris": 126,
+    "quads": 727,
+    "ngons": 5,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_window_small_08": {
+    "caras": 1171,
+    "tris": 182,
+    "quads": 984,
+    "ngons": 5,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_window_small_010": {
+    "caras": 639,
+    "tris": 88,
+    "quads": 546,
+    "ngons": 5,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "door_window_small_012": {
+    "caras": 952,
+    "tris": 144,
+    "quads": 803,
+    "ngons": 5,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_large_02": {
+    "caras": 668,
+    "tris": 78,
+    "quads": 587,
+    "ngons": 3,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_angled_small_02": {
+    "caras": 427,
+    "tris": 52,
+    "quads": 372,
+    "ngons": 3,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_angled_large_02": {
+    "caras": 668,
+    "tris": 78,
+    "quads": 587,
+    "ngons": 3,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_large_01": {
+    "caras": 744,
+    "tris": 86,
+    "quads": 655,
+    "ngons": 3,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_angled_small_01": {
+    "caras": 451,
+    "tris": 60,
+    "quads": 388,
+    "ngons": 3,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_angled_large_01": {
+    "caras": 744,
+    "tris": 86,
+    "quads": 655,
+    "ngons": 3,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_large_03": {
+    "caras": 370,
+    "tris": 14,
+    "quads": 352,
+    "ngons": 4,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_double_02": {
+    "caras": 854,
+    "tris": 104,
+    "quads": 744,
+    "ngons": 6,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_double_01": {
+    "caras": 902,
+    "tris": 120,
+    "quads": 776,
+    "ngons": 6,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_double_03": {
+    "caras": 416,
+    "tris": 28,
+    "quads": 382,
+    "ngons": 6,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_offset_small_03": {
+    "caras": 427,
+    "tris": 52,
+    "quads": 372,
+    "ngons": 3,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_offset_small_01": {
+    "caras": 451,
+    "tris": 60,
+    "quads": 388,
+    "ngons": 3,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_offset_small_05": {
+    "caras": 208,
+    "tris": 14,
+    "quads": 191,
+    "ngons": 3,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_offset_small_04": {
+    "caras": 427,
+    "tris": 52,
+    "quads": 372,
+    "ngons": 3,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_offset_small_02": {
+    "caras": 451,
+    "tris": 60,
+    "quads": 388,
+    "ngons": 3,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_offset_small_06": {
+    "caras": 208,
+    "tris": 14,
+    "quads": 191,
+    "ngons": 3,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_small_02": {
+    "caras": 427,
+    "tris": 52,
+    "quads": 372,
+    "ngons": 3,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_small_01": {
+    "caras": 451,
+    "tris": 60,
+    "quads": 388,
+    "ngons": 3,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "window_centered_small_03": {
+    "caras": 208,
+    "tris": 14,
+    "quads": 191,
+    "ngons": 3,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "base_end_02": {
+    "caras": 8,
+    "tris": 2,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "base_end_01": {
+    "caras": 8,
+    "tris": 2,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "base_standard_01": {
+    "caras": 4,
+    "tris": 0,
+    "quads": 4,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "base_angled_large_01": {
+    "caras": 16,
+    "tris": 0,
+    "quads": 16,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "base_angled_small_01": {
+    "caras": 16,
+    "tris": 0,
+    "quads": 16,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "base_corner_large_02": {
+    "caras": 8,
+    "tris": 0,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "base_corner_large_01": {
+    "caras": 8,
+    "tris": 0,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "base_corner_small_02": {
+    "caras": 8,
+    "tris": 0,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "base_corner_small_01": {
+    "caras": 8,
+    "tris": 0,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_end_02": {
+    "caras": 8,
+    "tris": 0,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_end_01": {
+    "caras": 8,
+    "tris": 0,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_door_centered_large_01": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_door_centered_small_01": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_door_angled_large_01": {
+    "caras": 16,
+    "tris": 0,
+    "quads": 16,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_door_angled_small_01": {
+    "caras": 16,
+    "tris": 0,
+    "quads": 16,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_door_centered_small_02": {
+    "caras": 24,
+    "tris": 0,
+    "quads": 24,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_door_offset_small_01": {
+    "caras": 20,
+    "tris": 0,
+    "quads": 20,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_door_offset_small_02": {
+    "caras": 20,
+    "tris": 0,
+    "quads": 20,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_door_window_small_01": {
+    "caras": 16,
+    "tris": 0,
+    "quads": 16,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_standard_standard_01": {
+    "caras": 4,
+    "tris": 0,
+    "quads": 4,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_standard_angled_large_01": {
+    "caras": 16,
+    "tris": 0,
+    "quads": 16,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_standard_angled_small_01": {
+    "caras": 12,
+    "tris": 0,
+    "quads": 12,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_standard_corner_large_01": {
+    "caras": 8,
+    "tris": 0,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_standard_corner_large_02": {
+    "caras": 8,
+    "tris": 0,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_standard_corner_small_01": {
+    "caras": 8,
+    "tris": 0,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_standard_corner_small_02": {
+    "caras": 8,
+    "tris": 0,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_pier_pedestal_01": {
+    "caras": 25,
+    "tris": 0,
+    "quads": 25,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_pier_angled_01": {
+    "caras": 34,
+    "tris": 0,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_pier_corner_01": {
+    "caras": 34,
+    "tris": 0,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "dado_pier_corner_02": {
+    "caras": 34,
+    "tris": 0,
+    "quads": 34,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice_end_02": {
+    "caras": 18,
+    "tris": 0,
+    "quads": 18,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice_end_01": {
+    "caras": 18,
+    "tris": 0,
+    "quads": 18,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice_standard_standard_01": {
+    "caras": 9,
+    "tris": 0,
+    "quads": 9,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice_standard_angled_large_01": {
+    "caras": 36,
+    "tris": 0,
+    "quads": 36,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice_standard_angled_small_01": {
+    "caras": 36,
+    "tris": 0,
+    "quads": 36,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice_standard_corner_large_01": {
+    "caras": 18,
+    "tris": 0,
+    "quads": 18,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice_standard_corner_large_02": {
+    "caras": 18,
+    "tris": 0,
+    "quads": 18,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice_standard_corner_small_01": {
+    "caras": 18,
+    "tris": 0,
+    "quads": 18,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice_standard_corner_small_02": {
+    "caras": 18,
+    "tris": 0,
+    "quads": 18,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice_pier_angled_01": {
+    "caras": 28,
+    "tris": 0,
+    "quads": 28,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice_pier_corner_01": {
+    "caras": 28,
+    "tris": 0,
+    "quads": 28,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice_pier_standard_01": {
+    "caras": 21,
+    "tris": 0,
+    "quads": 21,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "cornice_pier_corner_02": {
+    "caras": 28,
+    "tris": 0,
+    "quads": 28,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_standard_angled_large_01": {
+    "caras": 748,
+    "tris": 260,
+    "quads": 488,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_standard_standard_01": {
+    "caras": 420,
+    "tris": 156,
+    "quads": 264,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_standard_angled_small_01": {
+    "caras": 556,
+    "tris": 182,
+    "quads": 374,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_end_02": {
+    "caras": 182,
+    "tris": 48,
+    "quads": 134,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_end_01": {
+    "caras": 182,
+    "tris": 48,
+    "quads": 134,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_standard_corner_large_01": {
+    "caras": 940,
+    "tris": 312,
+    "quads": 628,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_standard_corner_large_02": {
+    "caras": 856,
+    "tris": 290,
+    "quads": 566,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_standard_corner_small_01": {
+    "caras": 684,
+    "tris": 208,
+    "quads": 476,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_standard_corner_small_02": {
+    "caras": 600,
+    "tris": 186,
+    "quads": 414,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_pier_pedestal_01": {
+    "caras": 126,
+    "tris": 36,
+    "quads": 90,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_pier_corner_01": {
+    "caras": 124,
+    "tris": 34,
+    "quads": 90,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_pier_angled_01": {
+    "caras": 122,
+    "tris": 30,
+    "quads": 92,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "crown_pier_corner_02": {
+    "caras": 130,
+    "tris": 38,
+    "quads": 92,
+    "ngons": 0,
+    "modificadores": [
+     "BEVEL",
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_modular_wooden_pier": {
+  "objetos": {
+   "modular_wooden_pier_poles": {
+    "caras": 1230,
+    "tris": 0,
+    "quads": 1230,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_wooden_pier_planks": {
+    "caras": 2762,
+    "tris": 12,
+    "quads": 2750,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_wooden_pier_section_01": {
+    "caras": 11916,
+    "tris": 552,
+    "quads": 11364,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_wooden_pier_section_02": {
+    "caras": 5923,
+    "tris": 88,
+    "quads": 5835,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_wooden_pier_section_03": {
+    "caras": 7243,
+    "tris": 324,
+    "quads": 6919,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_wooden_pier_section_05": {
+    "caras": 6565,
+    "tris": 120,
+    "quads": 6445,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "modular_wooden_pier_section_04": {
+    "caras": 7386,
+    "tris": 174,
+    "quads": 7212,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_moon_rock_01": {
+  "objetos": {
+   "moon_rock_01_LOD0": {
+    "caras": 9958,
+    "tris": 9958,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_01_LOD1": {
+    "caras": 4978,
+    "tris": 4978,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_01_LOD2": {
+    "caras": 2488,
+    "tris": 2488,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_01_LOD3": {
+    "caras": 1244,
+    "tris": 1244,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_moon_rock_02": {
+  "objetos": {
+   "moon_rock_02_LOD0": {
+    "caras": 3304,
+    "tris": 3304,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_02_LOD1": {
+    "caras": 1652,
+    "tris": 1652,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_02_LOD2": {
+    "caras": 826,
+    "tris": 826,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_02_LOD3": {
+    "caras": 412,
+    "tris": 412,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_moon_rock_03": {
+  "objetos": {
+   "moon_rock_03_LOD0": {
+    "caras": 5598,
+    "tris": 5598,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_03_LOD1": {
+    "caras": 2798,
+    "tris": 2798,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_03_LOD2": {
+    "caras": 1398,
+    "tris": 1398,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_03_LOD3": {
+    "caras": 698,
+    "tris": 698,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_moon_rock_04": {
+  "objetos": {
+   "moon_rock_04_LOD0": {
+    "caras": 7636,
+    "tris": 7636,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_04_LOD1": {
+    "caras": 3818,
+    "tris": 3818,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_04_LOD2": {
+    "caras": 1908,
+    "tris": 1908,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_04_LOD3": {
+    "caras": 954,
+    "tris": 954,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_moon_rock_05": {
+  "objetos": {
+   "moon_rock_05_LOD0": {
+    "caras": 9850,
+    "tris": 9850,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_05_LOD1": {
+    "caras": 4924,
+    "tris": 4924,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_05_LOD2": {
+    "caras": 2462,
+    "tris": 2462,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_05_LOD3": {
+    "caras": 1230,
+    "tris": 1230,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ }
+}

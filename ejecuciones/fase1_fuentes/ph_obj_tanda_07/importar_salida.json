@@ -1,0 +1,1479 @@
+{
+ "ph_moon_rock_06": {
+  "objetos": {
+   "moon_rock_06_LOD0": {
+    "caras": 6920,
+    "tris": 6920,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_06_LOD1": {
+    "caras": 3460,
+    "tris": 3460,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_06_LOD2": {
+    "caras": 1730,
+    "tris": 1730,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_06_LOD3": {
+    "caras": 864,
+    "tris": 864,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_moon_rock_07": {
+  "objetos": {
+   "moon_rock_07_LOD0": {
+    "caras": 6820,
+    "tris": 6820,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_07_LOD1": {
+    "caras": 3410,
+    "tris": 3410,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_07_LOD2": {
+    "caras": 1704,
+    "tris": 1704,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moon_rock_07_LOD3": {
+    "caras": 852,
+    "tris": 852,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_moss_01": {
+  "objetos": {
+   "moss_01_geometry_nodes": {
+    "caras": 512,
+    "tris": 64,
+    "quads": 448,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "moss_01_c_LOD0": {
+    "caras": 18,
+    "tris": 12,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_d_LOD0": {
+    "caras": 12,
+    "tris": 8,
+    "quads": 4,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_e_LOD0": {
+    "caras": 14,
+    "tris": 8,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_f_LOD0": {
+    "caras": 14,
+    "tris": 8,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_b_LOD0": {
+    "caras": 12,
+    "tris": 8,
+    "quads": 4,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_g_LOD0": {
+    "caras": 12,
+    "tris": 8,
+    "quads": 4,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_a_LOD0": {
+    "caras": 18,
+    "tris": 12,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_h_LOD0": {
+    "caras": 4,
+    "tris": 2,
+    "quads": 2,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_i_LOD0": {
+    "caras": 4,
+    "tris": 2,
+    "quads": 2,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_j_LOD0": {
+    "caras": 6,
+    "tris": 4,
+    "quads": 2,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_tall_a_LOD0": {
+    "caras": 12,
+    "tris": 0,
+    "quads": 12,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_tall_b_LOD0": {
+    "caras": 12,
+    "tris": 0,
+    "quads": 12,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_c_LOD1": {
+    "caras": 9,
+    "tris": 6,
+    "quads": 3,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_d_LOD1": {
+    "caras": 6,
+    "tris": 4,
+    "quads": 2,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_e_LOD1": {
+    "caras": 7,
+    "tris": 4,
+    "quads": 3,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_f_LOD1": {
+    "caras": 7,
+    "tris": 4,
+    "quads": 3,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_b_LOD1": {
+    "caras": 6,
+    "tris": 4,
+    "quads": 2,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_g_LOD1": {
+    "caras": 6,
+    "tris": 4,
+    "quads": 2,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_a_LOD1": {
+    "caras": 9,
+    "tris": 6,
+    "quads": 3,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_h_LOD1": {
+    "caras": 3,
+    "tris": 2,
+    "quads": 1,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_i_LOD1": {
+    "caras": 3,
+    "tris": 2,
+    "quads": 1,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_j_LOD1": {
+    "caras": 3,
+    "tris": 2,
+    "quads": 1,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_tall_a_LOD1": {
+    "caras": 6,
+    "tris": 0,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_tall_b_LOD1": {
+    "caras": 6,
+    "tris": 0,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_c_LOD2": {
+    "caras": 6,
+    "tris": 6,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_d_LOD2": {
+    "caras": 4,
+    "tris": 4,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_e_LOD2": {
+    "caras": 4,
+    "tris": 4,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_f_LOD2": {
+    "caras": 4,
+    "tris": 4,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_b_LOD2": {
+    "caras": 4,
+    "tris": 4,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_g_LOD2": {
+    "caras": 4,
+    "tris": 4,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_a_LOD2": {
+    "caras": 6,
+    "tris": 6,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_h_LOD2": {
+    "caras": 3,
+    "tris": 2,
+    "quads": 1,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_i_LOD2": {
+    "caras": 3,
+    "tris": 2,
+    "quads": 1,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_j_LOD2": {
+    "caras": 2,
+    "tris": 2,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_tall_a_LOD2": {
+    "caras": 4,
+    "tris": 0,
+    "quads": 4,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "moss_01_tall_b_LOD2": {
+    "caras": 4,
+    "tris": 0,
+    "quads": 4,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_mountainside": {
+  "objetos": {
+   "mountainside_LOD0": {
+    "caras": 153472,
+    "tris": 153472,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "mountainside_LOD1": {
+    "caras": 76735,
+    "tris": 76735,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "mountainside_LOD2": {
+    "caras": 38366,
+    "tris": 38366,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "mountainside_LOD3": {
+    "caras": 19182,
+    "tris": 19182,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_mounted_fluorescent_lights": {
+  "objetos": {
+   "mounted_fluorescent_lights_a": {
+    "caras": 796,
+    "tris": 96,
+    "quads": 700,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "mounted_fluorescent_lights_f": {
+    "caras": 2304,
+    "tris": 268,
+    "quads": 2036,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "mounted_fluorescent_lights_d": {
+    "caras": 1860,
+    "tris": 180,
+    "quads": 1680,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "mounted_fluorescent_lights_b": {
+    "caras": 1556,
+    "tris": 192,
+    "quads": 1364,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "mounted_fluorescent_lights_g": {
+    "caras": 396,
+    "tris": 0,
+    "quads": 396,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "mounted_fluorescent_lights_e": {
+    "caras": 1412,
+    "tris": 148,
+    "quads": 1264,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "mounted_fluorescent_lights_c": {
+    "caras": 1108,
+    "tris": 160,
+    "quads": 948,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_mousetrap": {
+  "objetos": {
+   "mousetrap": {
+    "caras": 2866,
+    "tris": 596,
+    "quads": 2270,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_multi_cleaner_5_litre": {
+  "objetos": {
+   "multi_cleaner_5_litre": {
+    "caras": 1686,
+    "tris": 104,
+    "quads": 1582,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "multi_cleaner_5_litre_cap": {
+    "caras": 560,
+    "tris": 56,
+    "quads": 504,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_multi_cleaner_bottle": {
+  "objetos": {
+   "multi_cleaner_bottle": {
+    "caras": 2777,
+    "tris": 142,
+    "quads": 2635,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "multi_cleaner_bottle_sticker": {
+    "caras": 710,
+    "tris": 40,
+    "quads": 670,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_namaqualand_boulder_02": {
+  "objetos": {
+   "namaqualand_boulder_02_LOD0": {
+    "caras": 97964,
+    "tris": 97964,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_namaqualand_boulder_03": {
+  "objetos": {
+   "namaqualand_boulder_03_LOD0": {
+    "caras": 64763,
+    "tris": 64700,
+    "quads": 63,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_namaqualand_boulder_04": {
+  "objetos": {
+   "namaqualand_boulder_04_LOD0": {
+    "caras": 59066,
+    "tris": 59066,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_namaqualand_boulder_05": {
+  "objetos": {
+   "namaqualand_boulder_05_LOD0": {
+    "caras": 89618,
+    "tris": 89618,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_namaqualand_boulder_06": {
+  "objetos": {
+   "namaqualand_boulder_06_LOD0": {
+    "caras": 109114,
+    "tris": 109114,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_namaqualand_boulders_01": {
+  "objetos": {
+   "namaqualand_boulders_01_a_LOD0": {
+    "caras": 16058,
+    "tris": 16058,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "namaqualand_boulders_01_b_LOD0": {
+    "caras": 24792,
+    "tris": 24792,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_namaqualand_cliff_01": {
+  "objetos": {
+   "namaqualand_cliff_01_LOD0": {
+    "caras": 94369,
+    "tris": 94369,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_namaqualand_cliff_02": {
+  "objetos": {
+   "namaqualand_cliff_02_LOD0": {
+    "caras": 194080,
+    "tris": 194080,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_namaqualand_rocks_01": {
+  "objetos": {
+   "namaqualand_rocks_01_a_LOD0": {
+    "caras": 13582,
+    "tris": 13582,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "namaqualand_rocks_01_b_LOD0": {
+    "caras": 24792,
+    "tris": 24792,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "namaqualand_rocks_01_c_LOD0": {
+    "caras": 22432,
+    "tris": 22432,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "namaqualand_rocks_01_d_LOD0": {
+    "caras": 24910,
+    "tris": 24910,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_namaqualand_stones_01": {
+  "objetos": {
+   "namaqualand_stones_01_a_LOD0": {
+    "caras": 24220,
+    "tris": 24220,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "namaqualand_stones_01_b_LOD0": {
+    "caras": 9086,
+    "tris": 9086,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "namaqualand_stones_01_c_LOD0": {
+    "caras": 19794,
+    "tris": 19794,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "namaqualand_stones_01_d_LOD0": {
+    "caras": 5864,
+    "tris": 5864,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "namaqualand_stones_01_e_LOD0": {
+    "caras": 11160,
+    "tris": 11160,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_nettle_plant": {
+  "objetos": {
+   "nettle_plant_tall_a_LOD0": {
+    "caras": 3492,
+    "tris": 0,
+    "quads": 3492,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "nettle_plant_tall_b_LOD0": {
+    "caras": 4040,
+    "tris": 0,
+    "quads": 4040,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "nettle_plant_medium_b_LOD0": {
+    "caras": 2832,
+    "tris": 0,
+    "quads": 2832,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "nettle_plant_medium_a_LOD0": {
+    "caras": 2948,
+    "tris": 0,
+    "quads": 2948,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "nettle_plant_small_a_LOD0": {
+    "caras": 1796,
+    "tris": 0,
+    "quads": 1796,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "nettle_plant_small_b_LOD0": {
+    "caras": 544,
+    "tris": 0,
+    "quads": 544,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_ocean_buoy": {
+  "objetos": {
+   "ocean_buoy": {
+    "caras": 6905,
+    "tris": 1572,
+    "quads": 5331,
+    "ngons": 2,
+    "modificadores": [
+     "NODES",
+     "TRIANGULATE"
+    ]
+   }
+  }
+ },
+ "ph_office_notepads": {
+  "objetos": {
+   "office_notepads_yellow_sheet": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "office_notepads_yellow_pad": {
+    "caras": 6,
+    "tris": 0,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "office_notepads_note_stack": {
+    "caras": 6,
+    "tris": 0,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "office_notepads_sticky_stack": {
+    "caras": 6,
+    "tris": 0,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "office_notepads_sticky_sheet": {
+    "caras": 9,
+    "tris": 0,
+    "quads": 9,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "office_notepads_note_sheet": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "office_notepads_a4_stack": {
+    "caras": 6,
+    "tris": 0,
+    "quads": 6,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "office_notepads_a4_a": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "office_notepads_a4_b": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "office_notepads_a4_c": {
+    "caras": 60,
+    "tris": 0,
+    "quads": 60,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_oil_tin": {
+  "objetos": {
+   "oil_tin": {
+    "caras": 1394,
+    "tris": 366,
+    "quads": 1028,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "oil_tin_handle": {
+    "caras": 244,
+    "tris": 76,
+    "quads": 168,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_old_bed_frame": {
+  "objetos": {
+   "old_bed_frame": {
+    "caras": 25087,
+    "tris": 184,
+    "quads": 24903,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_old_drill_press": {
+  "objetos": {
+   "old_drill_press_cable": {
+    "caras": 1851,
+    "tris": 56,
+    "quads": 1792,
+    "ngons": 3,
+    "modificadores": []
+   },
+   "old_drill_press": {
+    "caras": 10221,
+    "tris": 2272,
+    "quads": 7948,
+    "ngons": 1,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_old_gas_mask": {
+  "objetos": {
+   "old_gas_mask": {
+    "caras": 9642,
+    "tris": 384,
+    "quads": 9258,
+    "ngons": 0,
+    "modificadores": [
+     "TRIANGULATE",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_old_military_compressor": {
+  "objetos": {
+   "old_military_compressor": {
+    "caras": 40868,
+    "tris": 2711,
+    "quads": 38142,
+    "ngons": 15,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_old_military_crate": {
+  "objetos": {
+   "old_military_crate_lid_a": {
+    "caras": 1761,
+    "tris": 1345,
+    "quads": 416,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "old_military_crate_loop_a": {
+    "caras": 338,
+    "tris": 24,
+    "quads": 306,
+    "ngons": 8,
+    "modificadores": []
+   },
+   "old_military_crate_latch_a": {
+    "caras": 774,
+    "tris": 432,
+    "quads": 330,
+    "ngons": 12,
+    "modificadores": []
+   },
+   "old_military_crate_cloth_a": {
+    "caras": 1806,
+    "tris": 1806,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "old_military_crate_a": {
+    "caras": 3289,
+    "tris": 1881,
+    "quads": 1400,
+    "ngons": 8,
+    "modificadores": []
+   },
+   "old_military_crate_lid_b": {
+    "caras": 1761,
+    "tris": 1345,
+    "quads": 416,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "old_military_crate_loop_b": {
+    "caras": 338,
+    "tris": 24,
+    "quads": 306,
+    "ngons": 8,
+    "modificadores": []
+   },
+   "old_military_crate_latch_b": {
+    "caras": 774,
+    "tris": 432,
+    "quads": 330,
+    "ngons": 12,
+    "modificadores": []
+   },
+   "old_military_crate_cloth_b": {
+    "caras": 1806,
+    "tris": 1806,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "old_military_crate_b": {
+    "caras": 3289,
+    "tris": 1881,
+    "quads": 1400,
+    "ngons": 8,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_old_tyre": {
+  "objetos": {
+   "old_tyre": {
+    "caras": 1632,
+    "tris": 384,
+    "quads": 1248,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_ornate_medieval_dagger": {
+  "objetos": {
+   "ornate_medieval_dagger": {
+    "caras": 2204,
+    "tris": 180,
+    "quads": 2024,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "ornate_medieval_dagger_scabbard": {
+    "caras": 1170,
+    "tris": 306,
+    "quads": 840,
+    "ngons": 24,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_ornate_medieval_mace": {
+  "objetos": {
+   "ornate_medieval_mace": {
+    "caras": 7622,
+    "tris": 488,
+    "quads": 7128,
+    "ngons": 6,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_ornate_mirror_01": {
+  "objetos": {
+   "ornate_mirror_01": {
+    "caras": 7427,
+    "tris": 618,
+    "quads": 6799,
+    "ngons": 10,
+    "modificadores": [
+     "NODES",
+     "SUBSURF",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_ornate_war_hammer": {
+  "objetos": {
+   "ornate_war_hammer": {
+    "caras": 2688,
+    "tris": 184,
+    "quads": 2504,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_othonna_cerarioides": {
+  "objetos": {
+   "othonna_cerarioides_a_LOD0": {
+    "caras": 69038,
+    "tris": 3305,
+    "quads": 65733,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_b_LOD0": {
+    "caras": 34972,
+    "tris": 1735,
+    "quads": 33237,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_c_LOD0": {
+    "caras": 14470,
+    "tris": 829,
+    "quads": 13641,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_d_LOD0": {
+    "caras": 11326,
+    "tris": 488,
+    "quads": 10838,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_f_LOD0": {
+    "caras": 3642,
+    "tris": 200,
+    "quads": 3442,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_g_LOD0": {
+    "caras": 3568,
+    "tris": 196,
+    "quads": 3372,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_e_LOD0": {
+    "caras": 4503,
+    "tris": 222,
+    "quads": 4281,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_a_LOD1": {
+    "caras": 50612,
+    "tris": 3305,
+    "quads": 47307,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_b_LOD1": {
+    "caras": 25916,
+    "tris": 1735,
+    "quads": 24181,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_c_LOD1": {
+    "caras": 10950,
+    "tris": 829,
+    "quads": 10121,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_d_LOD1": {
+    "caras": 8470,
+    "tris": 488,
+    "quads": 7982,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_f_LOD1": {
+    "caras": 2848,
+    "tris": 200,
+    "quads": 2648,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_g_LOD1": {
+    "caras": 2844,
+    "tris": 196,
+    "quads": 2648,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_e_LOD1": {
+    "caras": 3443,
+    "tris": 222,
+    "quads": 3221,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_e_LOD2": {
+    "caras": 2028,
+    "tris": 222,
+    "quads": 1806,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_g_LOD2": {
+    "caras": 1660,
+    "tris": 196,
+    "quads": 1464,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_b_LOD2": {
+    "caras": 15455,
+    "tris": 1735,
+    "quads": 13720,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_a_LOD2": {
+    "caras": 30186,
+    "tris": 3305,
+    "quads": 26881,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_c_LOD2": {
+    "caras": 6660,
+    "tris": 829,
+    "quads": 5831,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_d_LOD2": {
+    "caras": 4904,
+    "tris": 488,
+    "quads": 4416,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_f_LOD2": {
+    "caras": 1669,
+    "tris": 200,
+    "quads": 1469,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_e_LOD3": {
+    "caras": 1502,
+    "tris": 1039,
+    "quads": 463,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_g_LOD3": {
+    "caras": 1250,
+    "tris": 729,
+    "quads": 521,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_b_LOD3": {
+    "caras": 10941,
+    "tris": 8583,
+    "quads": 2358,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_a_LOD3": {
+    "caras": 21278,
+    "tris": 17507,
+    "quads": 3771,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_c_LOD3": {
+    "caras": 4584,
+    "tris": 3263,
+    "quads": 1321,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_d_LOD3": {
+    "caras": 3700,
+    "tris": 2808,
+    "quads": 892,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "othonna_cerarioides_f_LOD3": {
+    "caras": 1216,
+    "tris": 775,
+    "quads": 441,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_outdoor_table_chair_set_01": {
+  "objetos": {
+   "outdoor_table_chair_set_01_chair_01": {
+    "caras": 1960,
+    "tris": 184,
+    "quads": 1772,
+    "ngons": 4,
+    "modificadores": []
+   },
+   "outdoor_table_chair_set_01_table": {
+    "caras": 1268,
+    "tris": 216,
+    "quads": 1048,
+    "ngons": 4,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "outdoor_table_chair_set_01_chair_02": {
+    "caras": 1960,
+    "tris": 184,
+    "quads": 1772,
+    "ngons": 4,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_overhead_crane": {
+  "objetos": {
+   "overhead_crane_rails": {
+    "caras": 28,
+    "tris": 0,
+    "quads": 28,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "overhead_crane_winch": {
+    "caras": 22711,
+    "tris": 5138,
+    "quads": 17573,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "overhead_crane": {
+    "caras": 28305,
+    "tris": 6986,
+    "quads": 21319,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_pachira_aquatica_01": {
+  "objetos": {
+   "pachira_aquatica_01_bark_a": {
+    "caras": 6783,
+    "tris": 114,
+    "quads": 6668,
+    "ngons": 1,
+    "modificadores": []
+   },
+   "pachira_aquatica_01_bark_b": {
+    "caras": 292,
+    "tris": 0,
+    "quads": 292,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pachira_aquatica_01_bark_c": {
+    "caras": 1748,
+    "tris": 0,
+    "quads": 1748,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pachira_aquatica_01_bark_d": {
+    "caras": 1882,
+    "tris": 0,
+    "quads": 1882,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pachira_aquatica_01_leaves_a": {
+    "caras": 5184,
+    "tris": 654,
+    "quads": 4530,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pachira_aquatica_01_leaves_b": {
+    "caras": 2411,
+    "tris": 315,
+    "quads": 2096,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pachira_aquatica_01_leaves_c": {
+    "caras": 9137,
+    "tris": 1219,
+    "quads": 7918,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "pachira_aquatica_01_leaves_d": {
+    "caras": 13018,
+    "tris": 1695,
+    "quads": 11323,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_painted_wooden_bench": {
+  "objetos": {
+   "painted_wooden_bench": {
+    "caras": 374,
+    "tris": 118,
+    "quads": 256,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_painted_wooden_cabinet": {
+  "objetos": {
+   "painted_wooden_cabinet": {
+    "caras": 692,
+    "tris": 291,
+    "quads": 401,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "painted_wooden_cabinet_door_02": {
+    "caras": 226,
+    "tris": 48,
+    "quads": 178,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "painted_wooden_cabinet_door_01": {
+    "caras": 51,
+    "tris": 22,
+    "quads": 29,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "painted_wooden_cabinet_drawer_02": {
+    "caras": 183,
+    "tris": 41,
+    "quads": 142,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "painted_wooden_cabinet_drawer_01": {
+    "caras": 183,
+    "tris": 41,
+    "quads": 142,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_painted_wooden_cabinet_02": {
+  "objetos": {
+   "painted_wooden_cabinet_02": {
+    "caras": 286,
+    "tris": 90,
+    "quads": 196,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "painted_wooden_cabinet_02_drawer": {
+    "caras": 182,
+    "tris": 48,
+    "quads": 134,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "painted_wooden_cabinet_02_door": {
+    "caras": 100,
+    "tris": 32,
+    "quads": 68,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_painted_wooden_chair_01": {
+  "objetos": {
+   "painted_wooden_chair_01": {
+    "caras": 380,
+    "tris": 36,
+    "quads": 344,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ }
+}

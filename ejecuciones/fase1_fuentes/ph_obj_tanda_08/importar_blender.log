@@ -1,0 +1,317 @@
+00:00.267  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/painted_wooden_chair_02.blend"
+00:00.274  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/painted_wooden_nightstand.blend"
+00:00.279  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/painted_wooden_shelves.blend"
+00:00.286  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/painted_wooden_sofa.blend"
+00:00.294  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/painted_wooden_stool.blend"
+00:00.299  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/painted_wooden_table.blend"
+00:00.305  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/pastic_torch_6v.blend"
+00:00.312  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/periwinkle_plant.blend"
+00:00.336  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/picke_dirty_01.blend"
+00:00.344  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/pine_roots.blend"
+00:00.437  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/pine_sapling_small.blend"
+00:00.606  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/pipe_wrench.blend"
+00:00.616  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/planter_box_01.blend"
+00:00.624  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/planter_box_02.blend"
+00:00.633  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/planter_box_03.blend"
+00:00.643  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/planter_pot_clay.blend"
+00:00.649  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/plastic_bottle_gallon.blend"
+00:00.658  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/plastic_broom.blend"
+00:00.671  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/plastic_container.blend"
+00:00.679  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/plastic_crate_01.blend"
+00:00.691  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/plastic_crate_02.blend"
+00:00.697  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/plastic_crate_03.blend"
+00:00.710  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/plastic_jerrycan.blend"
+00:00.718  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/plastic_monobloc_chair_01.blend"
+00:00.725  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/plastic_thermos.blend"
+00:00.732  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/pliers.blend"
+00:00.739  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/plunger.blend"
+00:00.746  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/pocket_watch.blend"
+00:00.758  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/portable_cassette_player.blend"
+00:00.772  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/portable_generator.blend"
+00:00.793  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/portable_searchlight.blend"
+00:00.805  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/portable_welding_cart.blend"
+00:00.825  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/postcard_set_01.blend"
+00:00.837  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/pot_enamel_01.blend"
+00:00.848  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/potted_plant_01.blend"
+00:01.168  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/potted_plant_02.blend"
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_painted_wooden_chair_02/painted_wooden_chair_02.obj
+OBJ export of 'painted_wooden_chair_02.obj' took 0.33 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_painted_wooden_nightstand/painted_wooden_nightstand.obj
+OBJ export of 'painted_wooden_nightstand.obj' took 0.15 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_painted_wooden_nightstand/painted_wooden_nightstand_drawer.obj
+OBJ export of 'painted_wooden_nightstand_drawer.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_painted_wooden_shelves/painted_wooden_shelves.obj
+OBJ export of 'painted_wooden_shelves.obj' took 0.82 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_painted_wooden_sofa/painted_wooden_sofa.obj
+OBJ export of 'painted_wooden_sofa.obj' took 0.83 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_painted_wooden_stool/painted_wooden_stool.obj
+OBJ export of 'painted_wooden_stool.obj' took 0.20 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_painted_wooden_table/painted_wooden_table.obj
+OBJ export of 'painted_wooden_table.obj' took 0.20 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_pastic_torch_6v/pastic_torch_6v.obj
+OBJ export of 'pastic_torch_6v.obj' took 0.75 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_periwinkle_plant/periwinkle_plant_04_LOD0.obj
+OBJ export of 'periwinkle_plant_04_LOD0.obj' took 0.68 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_periwinkle_plant/periwinkle_plant_06_LOD0.obj
+OBJ export of 'periwinkle_plant_06_LOD0.obj' took 0.29 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_periwinkle_plant/periwinkle_plant_03_LOD0.obj
+OBJ export of 'periwinkle_plant_03_LOD0.obj' took 0.81 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_periwinkle_plant/periwinkle_plant_02_LOD0.obj
+OBJ export of 'periwinkle_plant_02_LOD0.obj' took 1.26 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_periwinkle_plant/periwinkle_plant_05_LOD0.obj
+OBJ export of 'periwinkle_plant_05_LOD0.obj' took 0.51 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_periwinkle_plant/periwinkle_plant_01_LOD0.obj
+OBJ export of 'periwinkle_plant_01_LOD0.obj' took 1.55 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_picke_dirty_01/picke_dirty_01.obj
+OBJ export of 'picke_dirty_01.obj' took 0.88 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_pine_roots/pine_roots_a.obj
+OBJ export of 'pine_roots_a.obj' took 7.58 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_pine_roots/pine_roots_b.obj
+OBJ export of 'pine_roots_b.obj' took 7.55 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_pine_sapling_small/pine_sapling_small_b.obj
+OBJ export of 'pine_sapling_small_b.obj' took 8.01 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_pine_sapling_small/pine_sapling_small_a.obj
+OBJ export of 'pine_sapling_small_a.obj' took 7.99 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_pine_sapling_small/pine_sapling_small_c.obj
+OBJ export of 'pine_sapling_small_c.obj' took 8.27 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_pipe_wrench/pipe_wrench.obj
+OBJ export of 'pipe_wrench.obj' took 1.28 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_planter_box_01/planter_box_01.obj
+OBJ export of 'planter_box_01.obj' took 1.07 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_planter_box_02/planter_box_02.obj
+OBJ export of 'planter_box_02.obj' took 1.40 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_planter_box_03/planter_box_03.obj
+OBJ export of 'planter_box_03.obj' took 1.68 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_planter_pot_clay/planter_pot_clay.obj
+OBJ export of 'planter_pot_clay.obj' took 0.46 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_plastic_bottle_gallon/plastic_bottle_gallon.obj
+OBJ export of 'plastic_bottle_gallon.obj' took 1.61 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_plastic_broom/plastic_broom.obj
+OBJ export of 'plastic_broom.obj' took 2.91 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_plastic_container/plastic_container.obj
+OBJ export of 'plastic_container.obj' took 0.63 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_plastic_crate_01/plastic_crate_01.obj
+OBJ export of 'plastic_crate_01.obj' took 2.04 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_plastic_crate_02/plastic_crate_02.obj
+OBJ export of 'plastic_crate_02.obj' took 0.73 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_plastic_crate_03/plastic_crate_03.obj
+OBJ export of 'plastic_crate_03.obj' took 2.28 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_plastic_jerrycan/plastic_jerrycan.obj
+OBJ export of 'plastic_jerrycan.obj' took 0.98 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_plastic_monobloc_chair_01/plastic_monobloc_chair_01.obj
+OBJ export of 'plastic_monobloc_chair_01.obj' took 0.49 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_plastic_thermos/plastic_thermos.obj
+OBJ export of 'plastic_thermos.obj' took 0.78 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_pliers/pliers_b.obj
+OBJ export of 'pliers_b.obj' took 0.47 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_pliers/pliers_a.obj
+OBJ export of 'pliers_a.obj' took 0.37 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_pliers/pliers_pin.obj
+OBJ export of 'pliers_pin.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_plunger/plunger.obj
+OBJ export of 'plunger.obj' took 0.53 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_pocket_watch/pocket_watch_button.obj
+OBJ export of 'pocket_watch_button.obj' took 0.24 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_pocket_watch/pocket_watch_frame.obj
+OBJ export of 'pocket_watch_frame.obj' took 1.65 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_pocket_watch/pocket_watch_hand_hours.obj
+OBJ export of 'pocket_watch_hand_hours.obj' took 0.18 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_pocket_watch/pocket_watch_ring.obj
+OBJ export of 'pocket_watch_ring.obj' took 0.17 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_pocket_watch/pocket_watch_hand_secondes.obj
+OBJ export of 'pocket_watch_hand_secondes.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_pocket_watch/pocket_watch_hand_minutes.obj
+OBJ export of 'pocket_watch_hand_minutes.obj' took 0.14 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_portable_cassette_player/portable_cassette_player_lid.obj
+OBJ export of 'portable_cassette_player_lid.obj' took 0.18 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_portable_cassette_player/portable_cassette_player.obj
+OBJ export of 'portable_cassette_player.obj' took 1.35 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_portable_cassette_player/portable_cassette_player_casette.obj
+OBJ export of 'portable_cassette_player_casette.obj' took 0.38 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_portable_generator/portable_generator.obj
+OBJ export of 'portable_generator.obj' took 3.14 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_portable_generator/portable_generator_dial.obj
+OBJ export of 'portable_generator_dial.obj' took 90417 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_portable_generator/portable_generator_switch.obj
+OBJ export of 'portable_generator_switch.obj' took 73459 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_portable_generator/portable_generator_toggle.obj
+OBJ export of 'portable_generator_toggle.obj' took 77875 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_portable_searchlight/portable_searchlight.obj
+OBJ export of 'portable_searchlight.obj' took 2.18 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_portable_welding_cart/portable_welding_cart.obj
+OBJ export of 'portable_welding_cart.obj' took 3.45 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_postcard_set_01/postcard_01.obj
+OBJ export of 'postcard_01.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_postcard_set_01/postcard_02.obj
+OBJ export of 'postcard_02.obj' took 78542 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_postcard_set_01/postcard_03.obj
+OBJ export of 'postcard_03.obj' took 73000 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_postcard_set_01/postcard_04.obj
+OBJ export of 'postcard_04.obj' took 82458 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_postcard_set_01/postcard_05.obj
+OBJ export of 'postcard_05.obj' took 80084 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_postcard_set_01/postcard_06.obj
+OBJ export of 'postcard_06.obj' took 81916 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_postcard_set_01/postcard_07.obj
+OBJ export of 'postcard_07.obj' took 76791 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_postcard_set_01/postcard_08.obj
+OBJ export of 'postcard_08.obj' took 75041 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_postcard_set_01/postcard_09.obj
+OBJ export of 'postcard_09.obj' took 74625 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_postcard_set_01/postcard_10.obj
+OBJ export of 'postcard_10.obj' took 71958 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_postcard_set_01/postcard_11.obj
+OBJ export of 'postcard_11.obj' took 81625 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_postcard_set_01/postcard_12.obj
+OBJ export of 'postcard_12.obj' took 71167 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_postcard_set_01/postcard_13.obj
+OBJ export of 'postcard_13.obj' took 92791 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_postcard_set_01/postcard_14.obj
+OBJ export of 'postcard_14.obj' took 73625 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_postcard_set_01/postcard_15.obj
+OBJ export of 'postcard_15.obj' took 69875 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_postcard_set_01/postcard_16.obj
+OBJ export of 'postcard_16.obj' took 76583 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_postcard_set_01/postcard_17.obj
+OBJ export of 'postcard_17.obj' took 79792 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_postcard_set_01/postcard_18.obj
+OBJ export of 'postcard_18.obj' took 81292 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_postcard_set_01/postcard_19.obj
+OBJ export of 'postcard_19.obj' took 96084 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_postcard_set_01/postcard_20.obj
+OBJ export of 'postcard_20.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_pot_enamel_01/pot_enamel_01_lid.obj
+OBJ export of 'pot_enamel_01_lid.obj' took 0.52 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_pot_enamel_01/pot_enamel_01_base.obj
+OBJ export of 'pot_enamel_01_base.obj' took 1.00 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_potted_plant_01/potted_plant_01_stem.obj
+OBJ export of 'potted_plant_01_stem.obj' took 0.97 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_potted_plant_01/potted_plant_01_pebbles.obj
+OBJ export of 'potted_plant_01_pebbles.obj' took 6.28 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_potted_plant_01/potted_plant_01_pot.obj
+OBJ export of 'potted_plant_01_pot.obj' took 0.75 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_potted_plant_01/potted_plant_01_leaves.obj
+OBJ export of 'potted_plant_01_leaves.obj' took 3.24 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_potted_plant_02/potted_plant_02_pot.obj
+OBJ export of 'potted_plant_02_pot.obj' took 0.77 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_potted_plant_02/potted_plant_02_leaves.obj
+OBJ export of 'potted_plant_02_leaves.obj' took 1.400:01.239  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/potted_plant_04.blend"
+00:01.249  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/power_box_01.blend"
+00:01.255  blend.doversion  | WARNING Region type 9 missing in space type "Userpref" (id: 19) - removing region
+00:01.276  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/projector_screen.blend"
+00:01.286  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/propane_tank.blend"
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+2 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_potted_plant_02/potted_plant_02_dirt.obj
+OBJ export of 'potted_plant_02_dirt.obj' took 6.02 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_potted_plant_04/potted_plant_04_ground.obj
+OBJ export of 'potted_plant_04_ground.obj' took 0.36 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_potted_plant_04/potted_plant_04_dirt.obj
+OBJ export of 'potted_plant_04_dirt.obj' took 0.18 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_potted_plant_04/potted_plant_04_plant.obj
+OBJ export of 'potted_plant_04_plant.obj' took 0.48 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_potted_plant_04/potted_plant_04_pot.obj
+OBJ export of 'potted_plant_04_pot.obj' took 0.19 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_power_box_01/power_box_01_box.obj
+OBJ export of 'power_box_01_box.obj' took 2.37 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_power_box_01/power_box_01_door.obj
+OBJ export of 'power_box_01_door.obj' took 0.26 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_projector_screen/projector_screen.obj
+OBJ export of 'projector_screen.obj' took 0.75 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_projector_screen/projector_screen_frame.obj
+OBJ export of 'projector_screen_frame.obj' took 0.47 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/polyhaven_por_objeto/ph_propane_tank/propane_tank.obj
+OBJ export of 'propane_tank.obj' took 0.71 ms
+
+Blender quit

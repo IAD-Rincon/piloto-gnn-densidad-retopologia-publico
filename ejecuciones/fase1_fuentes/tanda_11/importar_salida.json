@@ -1,0 +1,383 @@
+{
+ "ph_throw_pillows_01": {
+  "objetos_malla": 2,
+  "caras": 6362,
+  "tris": 6362,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_tire_pump": {
+  "objetos_malla": 1,
+  "caras": 3377,
+  "tris": 354,
+  "quads": 2939,
+  "ngons": 84,
+  "modificadores": []
+ },
+ "ph_tongue_groove_pliers": {
+  "objetos_malla": 2,
+  "caras": 1500,
+  "tris": 306,
+  "quads": 1194,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_tool_cart": {
+  "objetos_malla": 1,
+  "caras": 16297,
+  "tris": 3200,
+  "quads": 13097,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_trashbag": {
+  "objetos_malla": 1,
+  "caras": 2258,
+  "tris": 38,
+  "quads": 2216,
+  "ngons": 4,
+  "modificadores": [
+   "SUBSURF"
+  ]
+ },
+ "ph_treasure_chest": {
+  "objetos_malla": 5,
+  "caras": 51776,
+  "tris": 222,
+  "quads": 51554,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "TRIANGULATE",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_tree_stump_01": {
+  "objetos_malla": 1,
+  "caras": 41046,
+  "tris": 41046,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_tree_stump_02": {
+  "objetos_malla": 1,
+  "caras": 62344,
+  "tris": 62343,
+  "quads": 1,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_trowel_01": {
+  "objetos_malla": 1,
+  "caras": 2621,
+  "tris": 0,
+  "quads": 2621,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_utility_box_01": {
+  "objetos_malla": 1,
+  "caras": 2402,
+  "tris": 400,
+  "quads": 2002,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_utility_box_02": {
+  "objetos_malla": 1,
+  "caras": 3458,
+  "tris": 648,
+  "quads": 2810,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_vintage_binocular": {
+  "objetos_malla": 8,
+  "caras": 10006,
+  "tris": 650,
+  "quads": 9356,
+  "ngons": 0,
+  "modificadores": [
+   "TRIANGULATE"
+  ]
+ },
+ "ph_vintage_cabinet_01": {
+  "objetos_malla": 8,
+  "caras": 30775,
+  "tris": 478,
+  "quads": 30281,
+  "ngons": 16,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_vintage_crutches_01": {
+  "objetos_malla": 2,
+  "caras": 5554,
+  "tris": 480,
+  "quads": 5074,
+  "ngons": 0,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_vintage_day_bed": {
+  "objetos_malla": 1,
+  "caras": 2715,
+  "tris": 2715,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_vintage_electric_kettle": {
+  "objetos_malla": 1,
+  "caras": 7523,
+  "tris": 216,
+  "quads": 7299,
+  "ngons": 8,
+  "modificadores": []
+ },
+ "ph_vintage_flashlight": {
+  "objetos_malla": 1,
+  "caras": 5283,
+  "tris": 4,
+  "quads": 5279,
+  "ngons": 0,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_vintage_grandfather_clock_01": {
+  "objetos_malla": 3,
+  "caras": 4542,
+  "tris": 504,
+  "quads": 4036,
+  "ngons": 2,
+  "modificadores": [
+   "ARMATURE",
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_vintage_hand_drill": {
+  "objetos_malla": 5,
+  "caras": 4549,
+  "tris": 760,
+  "quads": 3789,
+  "ngons": 0,
+  "modificadores": [
+   "ARMATURE",
+   "NODES",
+   "SUBSURF",
+   "TRIANGULATE"
+  ]
+ },
+ "ph_vintage_lighter": {
+  "objetos_malla": 4,
+  "caras": 2002,
+  "tris": 662,
+  "quads": 1338,
+  "ngons": 2,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_vintage_microscope": {
+  "objetos_malla": 8,
+  "caras": 10831,
+  "tris": 1031,
+  "quads": 9800,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_vintage_microwave": {
+  "objetos_malla": 1,
+  "caras": 4460,
+  "tris": 835,
+  "quads": 3609,
+  "ngons": 16,
+  "modificadores": []
+ },
+ "ph_vintage_oil_lamp": {
+  "objetos_malla": 3,
+  "caras": 3680,
+  "tris": 152,
+  "quads": 3528,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_vintage_pocket_watch": {
+  "objetos_malla": 4,
+  "caras": 2094,
+  "tris": 56,
+  "quads": 2035,
+  "ngons": 3,
+  "modificadores": [
+   "NODES",
+   "SUBSURF"
+  ]
+ },
+ "ph_vintage_radio_transceiver": {
+  "objetos_malla": 14,
+  "caras": 24015,
+  "tris": 6192,
+  "quads": 17823,
+  "ngons": 0,
+  "modificadores": [
+   "ARRAY",
+   "CURVE",
+   "NODES",
+   "TRIANGULATE",
+   "WEIGHTED_NORMAL",
+   "WELD"
+  ]
+ },
+ "ph_vintage_spacecraft_instrument": {
+  "objetos_malla": 1,
+  "caras": 7693,
+  "tris": 2124,
+  "quads": 5556,
+  "ngons": 13,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_vintage_stapler": {
+  "objetos_malla": 4,
+  "caras": 2576,
+  "tris": 790,
+  "quads": 1778,
+  "ngons": 8,
+  "modificadores": [
+   "NODES",
+   "TRIANGULATE"
+  ]
+ },
+ "ph_vintage_suitcase": {
+  "objetos_malla": 8,
+  "caras": 8164,
+  "tris": 40,
+  "quads": 8066,
+  "ngons": 58,
+  "modificadores": []
+ },
+ "ph_vintage_telephone_wall_clock": {
+  "objetos_malla": 1,
+  "caras": 8547,
+  "tris": 1248,
+  "quads": 7289,
+  "ngons": 10,
+  "modificadores": []
+ },
+ "ph_vintage_video_camera": {
+  "objetos_malla": 1,
+  "caras": 10299,
+  "tris": 1917,
+  "quads": 8381,
+  "ngons": 1,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_vintage_wooden_drawer_01": {
+  "objetos_malla": 7,
+  "caras": 2855,
+  "tris": 540,
+  "quads": 2301,
+  "ngons": 14,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_wall_clock": {
+  "objetos_malla": 4,
+  "caras": 1977,
+  "tris": 298,
+  "quads": 1677,
+  "ngons": 2,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_water_manhole_cover": {
+  "objetos_malla": 2,
+  "caras": 3171,
+  "tris": 49,
+  "quads": 3118,
+  "ngons": 4,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_watering_can_metal_01": {
+  "objetos_malla": 1,
+  "caras": 5892,
+  "tris": 134,
+  "quads": 5748,
+  "ngons": 10,
+  "modificadores": [
+   "NODES",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_weed_plant_02": {
+  "objetos_malla": 5,
+  "caras": 5559,
+  "tris": 2,
+  "quads": 5557,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_wheelchair_01": {
+  "objetos_malla": 1,
+  "caras": 40252,
+  "tris": 40252,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": [
+   "TRIANGULATE"
+  ]
+ },
+ "ph_wicker_basket_01": {
+  "objetos_malla": 1,
+  "caras": 11418,
+  "tris": 560,
+  "quads": 10858,
+  "ngons": 0,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_wicker_basket_02": {
+  "objetos_malla": 2,
+  "caras": 8941,
+  "tris": 32,
+  "quads": 8909,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_wild_rooibos_bush": {
+  "objetos_malla": 5,
+  "caras": 14707,
+  "tris": 1895,
+  "quads": 12812,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_wine_barrel_01": {
+  "objetos_malla": 4,
+  "caras": 5866,
+  "tris": 916,
+  "quads": 4946,
+  "ngons": 4,
+  "modificadores": [
+   "NODES",
+   "TRIANGULATE",
+   "WEIGHTED_NORMAL"
+  ]
+ }
+}

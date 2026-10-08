@@ -1,0 +1,1096 @@
+{
+ "ph_propane_torch": {
+  "objetos": {
+   "propane_torch": {
+    "caras": 2424,
+    "tris": 0,
+    "quads": 2424,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_propane_torch_02": {
+  "objetos": {
+   "propane_torch_02": {
+    "caras": 1484,
+    "tris": 8,
+    "quads": 1476,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_pull_chain_light_socket": {
+  "objetos": {
+   "pull_chain_light_socket": {
+    "caras": 3118,
+    "tris": 22,
+    "quads": 3090,
+    "ngons": 6,
+    "modificadores": []
+   },
+   "pull_chain_light_socket_chain": {
+    "caras": 2340,
+    "tris": 0,
+    "quads": 2340,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_quiver_tree_01": {
+  "objetos": {
+   "quiver_tree_01_LOD0": {
+    "caras": 126580,
+    "tris": 103036,
+    "quads": 23544,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_quiver_tree_02": {
+  "objetos": {
+   "quiver_tree_02_LOD0": {
+    "caras": 82074,
+    "tris": 82074,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_ratchet_wrench": {
+  "objetos": {
+   "ratchet_wrench": {
+    "caras": 4400,
+    "tris": 4,
+    "quads": 4396,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE"
+    ]
+   }
+  }
+ },
+ "ph_retro_multimeter": {
+  "objetos": {
+   "retro_multimeter_LOD0": {
+    "caras": 513,
+    "tris": 116,
+    "quads": 397,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "retro_multimeter_buttons_LOD0": {
+    "caras": 51,
+    "tris": 12,
+    "quads": 39,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "retro_multimeter_handle_LOD0": {
+    "caras": 272,
+    "tris": 76,
+    "quads": 196,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "retro_multimeter_dial_LOD0": {
+    "caras": 376,
+    "tris": 64,
+    "quads": 312,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "retro_multimeter_knob_LOD0": {
+    "caras": 48,
+    "tris": 16,
+    "quads": 32,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "retro_multimeter_cables_LOD0": {
+    "caras": 3416,
+    "tris": 128,
+    "quads": 3288,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "retro_multimeter_needle_LOD0": {
+    "caras": 4,
+    "tris": 0,
+    "quads": 4,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "retro_multimeter_buttons_LOD1": {
+    "caras": 5,
+    "tris": 0,
+    "quads": 5,
+    "ngons": 0,
+    "modificadores": [
+     "ARRAY"
+    ]
+   },
+   "retro_multimeter_handle_LOD1": {
+    "caras": 78,
+    "tris": 32,
+    "quads": 46,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "retro_multimeter_dial_LOD1": {
+    "caras": 154,
+    "tris": 38,
+    "quads": 116,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "retro_multimeter_knob_LOD1": {
+    "caras": 16,
+    "tris": 8,
+    "quads": 8,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "retro_multimeter_cables_LOD1": {
+    "caras": 1096,
+    "tris": 64,
+    "quads": 1032,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "retro_multimeter_needle_LOD1": {
+    "caras": 4,
+    "tris": 0,
+    "quads": 4,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "retro_multimeter_LOD1": {
+    "caras": 228,
+    "tris": 54,
+    "quads": 174,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "retro_multimeter_buttons_LOD2": {
+    "caras": 5,
+    "tris": 0,
+    "quads": 5,
+    "ngons": 0,
+    "modificadores": [
+     "ARRAY"
+    ]
+   },
+   "retro_multimeter_handle_LOD2": {
+    "caras": 14,
+    "tris": 0,
+    "quads": 14,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "retro_multimeter_dial_LOD2": {
+    "caras": 80,
+    "tris": 28,
+    "quads": 52,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "retro_multimeter_knob_LOD2": {
+    "caras": 8,
+    "tris": 4,
+    "quads": 4,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "retro_multimeter_cables_LOD2": {
+    "caras": 584,
+    "tris": 40,
+    "quads": 544,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "retro_multimeter_LOD2": {
+    "caras": 74,
+    "tris": 56,
+    "quads": 18,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_rock_07": {
+  "objetos": {
+   "rock_07_LOD0": {
+    "caras": 14844,
+    "tris": 14844,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rock_07_LOD1": {
+    "caras": 7422,
+    "tris": 7422,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rock_07_LOD2": {
+    "caras": 3710,
+    "tris": 3710,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rock_07_LOD3": {
+    "caras": 1854,
+    "tris": 1854,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_rock_09": {
+  "objetos": {
+   "rock_09_LOD0": {
+    "caras": 12416,
+    "tris": 12416,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rock_09_LOD1": {
+    "caras": 6208,
+    "tris": 6208,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rock_09_LOD2": {
+    "caras": 3104,
+    "tris": 3104,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rock_09_LOD3": {
+    "caras": 1552,
+    "tris": 1552,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_rock_face_01": {
+  "objetos": {
+   "rock_face_01": {
+    "caras": 20174,
+    "tris": 20174,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_rock_face_02": {
+  "objetos": {
+   "rock_face_02": {
+    "caras": 29566,
+    "tris": 29566,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_rock_moss_set_01": {
+  "objetos": {
+   "rock_moss_set_01_rock01": {
+    "caras": 11000,
+    "tris": 11000,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rock_moss_set_01_rock02": {
+    "caras": 10996,
+    "tris": 10996,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rock_moss_set_01_rock03": {
+    "caras": 5000,
+    "tris": 5000,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rock_moss_set_01_rock04": {
+    "caras": 10589,
+    "tris": 10589,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rock_moss_set_01_rock05": {
+    "caras": 16548,
+    "tris": 16548,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rock_moss_set_01_rock06": {
+    "caras": 8994,
+    "tris": 8994,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_rock_moss_set_02": {
+  "objetos": {
+   "rock_moss_set_02_rock08": {
+    "caras": 8000,
+    "tris": 8000,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rock_moss_set_02_rock09": {
+    "caras": 7894,
+    "tris": 7894,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rock_moss_set_02_rock12": {
+    "caras": 7999,
+    "tris": 7999,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rock_moss_set_02_rock13": {
+    "caras": 7928,
+    "tris": 7928,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rock_moss_set_02_rock10": {
+    "caras": 8000,
+    "tris": 8000,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rock_moss_set_02_rock11": {
+    "caras": 8000,
+    "tris": 8000,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rock_moss_set_02_rock07": {
+    "caras": 9826,
+    "tris": 9826,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_rollershutter_door": {
+  "objetos": {
+   "rollershutter_door": {
+    "caras": 355,
+    "tris": 158,
+    "quads": 197,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "rollershutter_door_graffiti": {
+    "caras": 355,
+    "tris": 158,
+    "quads": 197,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_rollershutter_window_01": {
+  "objetos": {
+   "rollershutter_window_01": {
+    "caras": 355,
+    "tris": 158,
+    "quads": 197,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE"
+    ]
+   },
+   "rollershutter_window_01_graffiti": {
+    "caras": 355,
+    "tris": 158,
+    "quads": 197,
+    "ngons": 0,
+    "modificadores": [
+     "ARMATURE"
+    ]
+   }
+  }
+ },
+ "ph_rollershutter_window_02": {
+  "objetos": {
+   "rollershutter_window_02_": {
+    "caras": 359,
+    "tris": 158,
+    "quads": 201,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "rollershutter_window_02_graffiti": {
+    "caras": 359,
+    "tris": 158,
+    "quads": 201,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_rollershutter_window_03": {
+  "objetos": {
+   "rollershutter_window_03": {
+    "caras": 359,
+    "tris": 158,
+    "quads": 201,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   },
+   "rollershutter_window_03_graffiti": {
+    "caras": 359,
+    "tris": 158,
+    "quads": 201,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_root_cluster_01": {
+  "objetos": {
+   "root_cluster_01": {
+    "caras": 225261,
+    "tris": 225261,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_root_cluster_02": {
+  "objetos": {
+   "root_cluster_02_d": {
+    "caras": 30754,
+    "tris": 30754,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "root_cluster_02_f": {
+    "caras": 37478,
+    "tris": 37478,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "root_cluster_02_e": {
+    "caras": 10635,
+    "tris": 10635,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "root_cluster_02_h": {
+    "caras": 10216,
+    "tris": 10216,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "root_cluster_02_c": {
+    "caras": 5958,
+    "tris": 5958,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "root_cluster_02_g": {
+    "caras": 12514,
+    "tris": 12514,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "root_cluster_02_b": {
+    "caras": 18147,
+    "tris": 18147,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "root_cluster_02_a": {
+    "caras": 213939,
+    "tris": 213939,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_round_spectacles": {
+  "objetos": {
+   "round_spectacles": {
+    "caras": 5986,
+    "tris": 168,
+    "quads": 5812,
+    "ngons": 6,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_round_wooden_table_01": {
+  "objetos": {
+   "round_wooden_table_01": {
+    "caras": 4106,
+    "tris": 284,
+    "quads": 3822,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "round_wooden_table_01_bolts": {
+    "caras": 447,
+    "tris": 198,
+    "quads": 248,
+    "ngons": 1,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_round_wooden_table_02": {
+  "objetos": {
+   "round_wooden_table_02": {
+    "caras": 2155,
+    "tris": 56,
+    "quads": 2099,
+    "ngons": 0,
+    "modificadores": [
+     "NODES",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_rubber_boots": {
+  "objetos": {
+   "rubber_boots_l_LOD0": {
+    "caras": 7016,
+    "tris": 0,
+    "quads": 7016,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rubber_boots_r_LOD0": {
+    "caras": 7016,
+    "tris": 0,
+    "quads": 7016,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rubber_boots_dirty_l_LOD0": {
+    "caras": 7016,
+    "tris": 0,
+    "quads": 7016,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rubber_boots_dirt_r_LOD0": {
+    "caras": 7016,
+    "tris": 0,
+    "quads": 7016,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rubber_boots_l_LOD1": {
+    "caras": 1765,
+    "tris": 60,
+    "quads": 1705,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rubber_boots_r_LOD1": {
+    "caras": 1765,
+    "tris": 60,
+    "quads": 1705,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rubber_boots_dirty_l_LOD1": {
+    "caras": 1765,
+    "tris": 60,
+    "quads": 1705,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "rubber_boots_dirty_r_LOD1": {
+    "caras": 1765,
+    "tris": 60,
+    "quads": 1705,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_rubber_duck_toy": {
+  "objetos": {
+   "rubber_duck_toy": {
+    "caras": 2144,
+    "tris": 0,
+    "quads": 2144,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_russian_food_cans_01": {
+  "objetos": {
+   "russian_food_cans_01_salt_box": {
+    "caras": 26,
+    "tris": 8,
+    "quads": 18,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "russian_food_cans_01_can_cond": {
+    "caras": 298,
+    "tris": 0,
+    "quads": 296,
+    "ngons": 2,
+    "modificadores": []
+   },
+   "russian_food_cans_01_can_fish": {
+    "caras": 298,
+    "tris": 0,
+    "quads": 296,
+    "ngons": 2,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_rusted_hacksaw": {
+  "objetos": {
+   "rusted_hacksaw": {
+    "caras": 3286,
+    "tris": 29,
+    "quads": 3256,
+    "ngons": 1,
+    "modificadores": [
+     "TRIANGULATE",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_rusted_spade_01": {
+  "objetos": {
+   "rusted_spade_01": {
+    "caras": 5718,
+    "tris": 0,
+    "quads": 5718,
+    "ngons": 0,
+    "modificadores": [
+     "NODES"
+    ]
+   }
+  }
+ },
+ "ph_rusted_wheel_rim_01": {
+  "objetos": {
+   "rusted_wheel_rim_01": {
+    "caras": 8220,
+    "tris": 0,
+    "quads": 8220,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_rusted_wheel_rim_02": {
+  "objetos": {
+   "rusted_wheel_rim_02": {
+    "caras": 7628,
+    "tris": 0,
+    "quads": 7628,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_sand_rocks_small_01": {
+  "objetos": {
+   "sand_rocks_small_01_LOD0": {
+    "caras": 739469,
+    "tris": 739469,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "sand_rocks_small_01_LOD1": {
+    "caras": 369733,
+    "tris": 369733,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "sand_rocks_small_01_LOD2": {
+    "caras": 184866,
+    "tris": 184866,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   },
+   "sand_rocks_small_01_LOD3": {
+    "caras": 92432,
+    "tris": 92432,
+    "quads": 0,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_scandinavian_masonry_heater": {
+  "objetos": {
+   "scandinavian_masonry_heater": {
+    "caras": 4967,
+    "tris": 584,
+    "quads": 4383,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_screwdriver": {
+  "objetos": {
+   "screwdriver": {
+    "caras": 1724,
+    "tris": 36,
+    "quads": 1688,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_screwdrivers_02": {
+  "objetos": {
+   "screwdrivers_02_a": {
+    "caras": 788,
+    "tris": 60,
+    "quads": 728,
+    "ngons": 0,
+    "modificadores": [
+     "TRIANGULATE",
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "screwdrivers_02_b": {
+    "caras": 1064,
+    "tris": 96,
+    "quads": 968,
+    "ngons": 0,
+    "modificadores": [
+     "TRIANGULATE",
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_seadogs_compass": {
+  "objetos": {
+   "seadogs_compass": {
+    "caras": 3670,
+    "tris": 430,
+    "quads": 3232,
+    "ngons": 8,
+    "modificadores": []
+   },
+   "seadogs_compass_lid": {
+    "caras": 2145,
+    "tris": 238,
+    "quads": 1902,
+    "ngons": 5,
+    "modificadores": []
+   },
+   "seadogs_compass_needle": {
+    "caras": 339,
+    "tris": 34,
+    "quads": 301,
+    "ngons": 4,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_searsia_burchellii": {
+  "objetos": {
+   "searsia_burchellii_large_LOD0": {
+    "caras": 206468,
+    "tris": 51378,
+    "quads": 155090,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "searsia_burchellii_medium_LOD0": {
+    "caras": 120453,
+    "tris": 30644,
+    "quads": 89809,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "searsia_burchellii_small_LOD0": {
+    "caras": 25346,
+    "tris": 6176,
+    "quads": 19170,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "searsia_burchellii_large_LOD1": {
+    "caras": 160156,
+    "tris": 46049,
+    "quads": 114107,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "searsia_burchellii_medium_LOD1": {
+    "caras": 96243,
+    "tris": 28304,
+    "quads": 67939,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "searsia_burchellii_small_LOD1": {
+    "caras": 19856,
+    "tris": 5522,
+    "quads": 14334,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "searsia_burchellii_large_LOD2": {
+    "caras": 122202,
+    "tris": 39150,
+    "quads": 83052,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "searsia_burchellii_medium_LOD2": {
+    "caras": 65049,
+    "tris": 22095,
+    "quads": 42954,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "searsia_burchellii_small_LOD2": {
+    "caras": 14662,
+    "tris": 4510,
+    "quads": 10152,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_searsia_lucida": {
+  "objetos": {
+   "searsia_lucida_e_LOD0": {
+    "caras": 16347,
+    "tris": 4993,
+    "quads": 11354,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "searsia_lucida_f_LOD0": {
+    "caras": 4255,
+    "tris": 1278,
+    "quads": 2977,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "searsia_lucida_g_LOD0": {
+    "caras": 3724,
+    "tris": 1146,
+    "quads": 2578,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "searsia_lucida_c_LOD0": {
+    "caras": 45805,
+    "tris": 14007,
+    "quads": 31798,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "searsia_lucida_d_LOD0": {
+    "caras": 33260,
+    "tris": 10200,
+    "quads": 23060,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "searsia_lucida_a_LOD0": {
+    "caras": 66730,
+    "tris": 20055,
+    "quads": 46675,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   },
+   "searsia_lucida_b_LOD0": {
+    "caras": 53150,
+    "tris": 17671,
+    "quads": 35479,
+    "ngons": 0,
+    "modificadores": [
+     "WEIGHTED_NORMAL"
+    ]
+   }
+  }
+ },
+ "ph_security_camera_01": {
+  "objetos": {
+   "security_camera_01": {
+    "caras": 6789,
+    "tris": 9,
+    "quads": 6778,
+    "ngons": 2,
+    "modificadores": [
+     "ARMATURE"
+    ]
+   }
+  }
+ },
+ "ph_security_camera_02": {
+  "objetos": {
+   "security_camera_02_mount": {
+    "caras": 2280,
+    "tris": 164,
+    "quads": 2074,
+    "ngons": 42,
+    "modificadores": [
+     "ARMATURE"
+    ]
+   },
+   "security_camera_02": {
+    "caras": 4083,
+    "tris": 609,
+    "quads": 3386,
+    "ngons": 88,
+    "modificadores": [
+     "ARMATURE"
+    ]
+   }
+  }
+ },
+ "ph_security_light": {
+  "objetos": {
+   "security_light": {
+    "caras": 2413,
+    "tris": 290,
+    "quads": 2119,
+    "ngons": 4,
+    "modificadores": []
+   },
+   "security_light_glass": {
+    "caras": 64,
+    "tris": 0,
+    "quads": 64,
+    "ngons": 0,
+    "modificadores": []
+   }
+  }
+ },
+ "ph_seeding_tray_01": {
+  "objetos": {
+   "seeding_tray_01": {
+    "caras": 4167,
+    "tris": 0,
+    "quads": 4167,
+    "ngons": 0,
+    "modificadores": [
+     "SUBSURF"
+    ]
+   }
+  }
+ }
+}

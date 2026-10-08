@@ -1,0 +1,163 @@
+00:00.261  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/medical_box.blend"
+00:00.268  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/medical_tape.blend"
+00:00.273  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/metal_detector.blend"
+00:00.282  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/metal_jerrycan.blend"
+00:00.292  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/metal_jerrycan_green.blend"
+00:00.300  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/metal_jug.blend"
+00:00.306  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/metal_office_desk.blend"
+00:00.314  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/metal_stool_01.blend"
+00:00.321  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/metal_stool_02.blend"
+00:00.328  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/metal_stool_03.blend"
+00:00.337  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/metal_tool_chest.blend"
+00:00.348  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/metal_toolbox.blend"
+00:00.358  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/metal_trash_can.blend"
+00:00.368  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/mid_century_lounge_chair.blend"
+00:00.375  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modern_arm_chair_01.blend"
+00:00.384  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modern_ceiling_lamp_01.blend"
+00:00.392  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modern_coffee_table_01.blend"
+00:00.398  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modern_coffee_table_02.blend"
+00:00.407  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modern_wooden_cabinet.blend"
+00:00.420  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modified_thermos.blend"
+00:00.427  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modular_airduct_circular_01.blend"
+00:00.437  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modular_airduct_rectangular_01.blend"
+00:00.461  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modular_chainlink_fence.blend"
+00:00.488  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modular_electric_cables.blend"
+00:00.503  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modular_electricity_poles.blend"
+00:00.560  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modular_factory_facade.blend"
+00:00.620  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modular_fire_escape.blend"
+00:00.633  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modular_fort_01.blend"
+00:00.652  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modular_industrial_pipes_01.blend"
+00:00.661  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modular_metal_gutter.blend"
+00:00.671  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modular_pipes.blend"
+00:00.695  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modular_pipes_plastic_01.blend"
+00:00.714  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modular_street_seating.blend"
+00:00.729  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modular_urban_apartments_facade.blend"
+00:00.771  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/modular_wooden_pier.blend"
+00:00.812  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/moon_rock_01.blend"
+00:00.823  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/moon_rock_02.blend"
+00:00.830  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/moon_rock_03.blend"
+00:00.838  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/moon_rock_04.blend"
+00:00.847  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/moon_rock_05.blend"
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_medical_box.obj
+OBJ export of 'ph_medical_box.obj' took 0.50 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_medical_tape.obj
+OBJ export of 'ph_medical_tape.obj' took 0.31 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_metal_detector.obj
+OBJ export of 'ph_metal_detector.obj' took 1.85 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_metal_jerrycan.obj
+OBJ export of 'ph_metal_jerrycan.obj' took 2.17 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_metal_jerrycan_green.obj
+OBJ export of 'ph_metal_jerrycan_green.obj' took 0.68 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_metal_jug.obj
+OBJ export of 'ph_metal_jug.obj' took 0.85 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_metal_office_desk.obj
+OBJ export of 'ph_metal_office_desk.obj' took 0.71 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_metal_stool_01.obj
+OBJ export of 'ph_metal_stool_01.obj' took 1.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_metal_stool_02.obj
+OBJ export of 'ph_metal_stool_02.obj' took 0.88 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_metal_stool_03.obj
+OBJ export of 'ph_metal_stool_03.obj' took 0.91 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_metal_tool_chest.obj
+OBJ export of 'ph_metal_tool_chest.obj' took 0.87 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_metal_toolbox.obj
+OBJ export of 'ph_metal_toolbox.obj' took 1.17 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_metal_trash_can.obj
+OBJ export of 'ph_metal_trash_can.obj' took 1.02 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_mid_century_lounge_chair.obj
+OBJ export of 'ph_mid_century_lounge_chair.obj' took 0.83 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modern_arm_chair_01.obj
+OBJ export of 'ph_modern_arm_chair_01.obj' took 1.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modern_ceiling_lamp_01.obj
+OBJ export of 'ph_modern_ceiling_lamp_01.obj' took 0.82 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modern_coffee_table_01.obj
+OBJ export of 'ph_modern_coffee_table_01.obj' took 0.65 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modern_coffee_table_02.obj
+OBJ export of 'ph_modern_coffee_table_02.obj' took 1.52 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modern_wooden_cabinet.obj
+OBJ export of 'ph_modern_wooden_cabinet.obj' took 2.20 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modified_thermos.obj
+OBJ export of 'ph_modified_thermos.obj' took 1.42 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modular_airduct_circular_01.obj
+OBJ export of 'ph_modular_airduct_circular_01.obj' took 0.85 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modular_airduct_rectangular_01.obj
+OBJ export of 'ph_modular_airduct_rectangular_01.obj' took 1.39 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modular_chainlink_fence.obj
+OBJ export of 'ph_modular_chainlink_fence.obj' took 2.86 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modular_electric_cables.obj
+OBJ export of 'ph_modular_electric_cables.obj' took 1.26 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modular_electricity_poles.obj
+OBJ export of 'ph_modular_electricity_poles.obj' took 4.30 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modular_factory_facade.obj
+OBJ export of 'ph_modular_factory_facade.obj' took 3.08 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modular_fire_escape.obj
+OBJ export of 'ph_modular_fire_escape.obj' took 1.19 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modular_fort_01.obj
+OBJ export of 'ph_modular_fort_01.obj' took 0.85 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modular_industrial_pipes_01.obj
+OBJ export of 'ph_modular_industrial_pipes_01.obj' took 0.89 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modular_metal_gutter.obj
+OBJ export of 'ph_modular_metal_gutter.obj' took 0.64 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modular_pipes.obj
+OBJ export of 'ph_modular_pipes.obj' took 2.71 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modular_pipes_plastic_01.obj
+OBJ export of 'ph_modular_pipes_plastic_01.obj' took 1.47 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modular_street_seating.obj
+OBJ export of 'ph_modular_street_seating.obj' took 0.80 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modular_urban_apartments_facade.obj
+OBJ export of 'ph_modular_urban_apartments_facade.obj' took 2.56 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_modular_wooden_pier.obj
+OBJ export of 'ph_modular_wooden_pier.obj' took 3.24 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_moon_rock_01.obj
+OBJ export of 'ph_moon_rock_01.obj' took 1.57 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_moon_rock_02.obj
+OBJ export of 'ph_moon_rock_02.obj' took 0.62 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_moon_rock_03.obj
+OBJ export of 'ph_moon_rock_03.obj' took 0.97 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_moon_rock_04.obj
+OBJ export of 'ph_moon_rock_04.obj' took 1.23 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_moon_rock_05.obj
+OBJ export of 'ph_moon_rock_05.obj' took 1.52 ms
+
+Blender quit

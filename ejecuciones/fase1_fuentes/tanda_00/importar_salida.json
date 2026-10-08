@@ -1,0 +1,341 @@
+{
+ "ph_ArmChair_01": {
+  "objetos_malla": 1,
+  "caras": 5626,
+  "tris": 5626,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_BarberShopChair_01": {
+  "objetos_malla": 1,
+  "caras": 2397,
+  "tris": 518,
+  "quads": 1875,
+  "ngons": 4,
+  "modificadores": [
+   "TRIANGULATE"
+  ]
+ },
+ "ph_Barrel_01": {
+  "objetos_malla": 1,
+  "caras": 1398,
+  "tris": 114,
+  "quads": 1284,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_Barrel_02": {
+  "objetos_malla": 1,
+  "caras": 1376,
+  "tris": 64,
+  "quads": 1312,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_Camera_01": {
+  "objetos_malla": 2,
+  "caras": 26987,
+  "tris": 26987,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_CashRegister_01": {
+  "objetos_malla": 2,
+  "caras": 9927,
+  "tris": 9927,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_Chandelier_01": {
+  "objetos_malla": 1,
+  "caras": 26860,
+  "tris": 26860,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": [
+   "TRIANGULATE"
+  ]
+ },
+ "ph_Chandelier_02": {
+  "objetos_malla": 1,
+  "caras": 10528,
+  "tris": 132,
+  "quads": 10154,
+  "ngons": 242,
+  "modificadores": []
+ },
+ "ph_Chandelier_03": {
+  "objetos_malla": 1,
+  "caras": 29301,
+  "tris": 29301,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_CheeseBox_01": {
+  "objetos_malla": 2,
+  "caras": 419,
+  "tris": 27,
+  "quads": 379,
+  "ngons": 13,
+  "modificadores": []
+ },
+ "ph_ClassicConsole_01": {
+  "objetos_malla": 1,
+  "caras": 7558,
+  "tris": 7550,
+  "quads": 8,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_ClassicNightstand_01": {
+  "objetos_malla": 1,
+  "caras": 2002,
+  "tris": 2002,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_CoffeeCart_01": {
+  "objetos_malla": 3,
+  "caras": 27659,
+  "tris": 27659,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_CoffeeTable_01": {
+  "objetos_malla": 1,
+  "caras": 5388,
+  "tris": 380,
+  "quads": 5000,
+  "ngons": 8,
+  "modificadores": []
+ },
+ "ph_Drill_01": {
+  "objetos_malla": 1,
+  "caras": 1564,
+  "tris": 202,
+  "quads": 1362,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_GothicBed_01": {
+  "objetos_malla": 1,
+  "caras": 18740,
+  "tris": 18739,
+  "quads": 1,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_GothicCabinet_01": {
+  "objetos_malla": 5,
+  "caras": 12110,
+  "tris": 12062,
+  "quads": 46,
+  "ngons": 2,
+  "modificadores": []
+ },
+ "ph_GothicCommode_01": {
+  "objetos_malla": 4,
+  "caras": 3897,
+  "tris": 3897,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_GreenChair_01": {
+  "objetos_malla": 1,
+  "caras": 4213,
+  "tris": 4213,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_Lantern_01": {
+  "objetos_malla": 2,
+  "caras": 17252,
+  "tris": 624,
+  "quads": 16606,
+  "ngons": 22,
+  "modificadores": []
+ },
+ "ph_Megaphone_01": {
+  "objetos_malla": 1,
+  "caras": 15814,
+  "tris": 15814,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_Ottoman_01": {
+  "objetos_malla": 1,
+  "caras": 2120,
+  "tris": 0,
+  "quads": 2120,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_Rockingchair_01": {
+  "objetos_malla": 1,
+  "caras": 5962,
+  "tris": 58,
+  "quads": 5904,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_SchoolChair_01": {
+  "objetos_malla": 1,
+  "caras": 2616,
+  "tris": 160,
+  "quads": 2456,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_SchoolDesk_01": {
+  "objetos_malla": 1,
+  "caras": 2273,
+  "tris": 388,
+  "quads": 1881,
+  "ngons": 4,
+  "modificadores": []
+ },
+ "ph_Shelf_01": {
+  "objetos_malla": 1,
+  "caras": 91,
+  "tris": 0,
+  "quads": 91,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_Sofa_01": {
+  "objetos_malla": 1,
+  "caras": 4100,
+  "tris": 4099,
+  "quads": 1,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_Television_01": {
+  "objetos_malla": 1,
+  "caras": 1027,
+  "tris": 238,
+  "quads": 772,
+  "ngons": 17,
+  "modificadores": []
+ },
+ "ph_Ukulele_01": {
+  "objetos_malla": 1,
+  "caras": 5317,
+  "tris": 1724,
+  "quads": 3591,
+  "ngons": 2,
+  "modificadores": []
+ },
+ "ph_WetFloorSign_01": {
+  "objetos_malla": 1,
+  "caras": 136,
+  "tris": 44,
+  "quads": 92,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_WoodenChair_01": {
+  "objetos_malla": 1,
+  "caras": 11564,
+  "tris": 3230,
+  "quads": 8253,
+  "ngons": 81,
+  "modificadores": []
+ },
+ "ph_WoodenTable_01": {
+  "objetos_malla": 1,
+  "caras": 587,
+  "tris": 222,
+  "quads": 365,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_WoodenTable_02": {
+  "objetos_malla": 1,
+  "caras": 920,
+  "tris": 326,
+  "quads": 594,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_WoodenTable_03": {
+  "objetos_malla": 6,
+  "caras": 1139,
+  "tris": 64,
+  "quads": 1062,
+  "ngons": 13,
+  "modificadores": []
+ },
+ "ph_adjustable_wrench": {
+  "objetos_malla": 3,
+  "caras": 3018,
+  "tris": 646,
+  "quads": 2372,
+  "ngons": 0,
+  "modificadores": [
+   "TRIANGULATE",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_alarm_clock_01": {
+  "objetos_malla": 5,
+  "caras": 4712,
+  "tris": 443,
+  "quads": 4268,
+  "ngons": 1,
+  "modificadores": [
+   "ARMATURE",
+   "NODES",
+   "TRIANGULATE",
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_all_purpose_cleaner": {
+  "objetos_malla": 1,
+  "caras": 2312,
+  "tris": 0,
+  "quads": 2312,
+  "ngons": 0,
+  "modificadores": [
+   "NODES"
+  ]
+ },
+ "ph_american_football": {
+  "objetos_malla": 1,
+  "caras": 2328,
+  "tris": 176,
+  "quads": 2152,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "ph_ammo_box": {
+  "objetos_malla": 5,
+  "caras": 2540,
+  "tris": 698,
+  "quads": 1842,
+  "ngons": 0,
+  "modificadores": [
+   "WEIGHTED_NORMAL"
+  ]
+ },
+ "ph_anthurium_botany_01": {
+  "objetos_malla": 6,
+  "caras": 2130,
+  "tris": 126,
+  "quads": 2004,
+  "ngons": 0,
+  "modificadores": [
+   "DISPLACE",
+   "SUBSURF"
+  ]
+ }
+}

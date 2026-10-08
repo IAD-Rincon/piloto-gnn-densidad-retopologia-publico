@@ -1,0 +1,1331 @@
+00:00.260  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wine_bottles_01.blend"
+00:00.274  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_axe.blend"
+00:00.281  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_axe_02.blend"
+00:00.287  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_axe_03.blend"
+00:00.293  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_barrels_01.blend"
+00:00.312  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_bookshelf_worn.blend"
+00:00.320  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_bowl_01.blend"
+00:00.335  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_bowl_02.blend"
+00:00.340  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_broom.blend"
+00:00.348  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_bucket_01.blend"
+00:00.355  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_bucket_02.blend"
+00:00.364  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_candlestick.blend"
+00:00.370  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_crate_01.blend"
+00:00.379  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_crate_02.blend"
+00:00.386  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_cutting_board.blend"
+00:00.391  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_display_shelves_01.blend"
+00:00.399  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_hammer_01.blend"
+00:00.407  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_handle_saber.blend"
+00:00.412  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_ladder.blend"
+00:00.419  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_ladder_02.blend"
+00:00.428  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_lantern_01.blend"
+00:00.437  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_military_crate.blend"
+00:00.449  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_picnic_table.blend"
+00:00.458  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_spoon.blend"
+00:00.464  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_stool_01.blend"
+00:00.473  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_stool_02.blend"
+00:00.480  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/wooden_table_02.blend"
+00:00.485  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/worn_metal_rack.blend"
+00:00.490  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/polyhaven/yellow_onion.blend"
+00:00.496  blend            | Read blend: "~/Documents/Experimentos Tesis/originales/human_base_meshes/human-base-meshes-bundle-v1.4.1/human_base_meshes_bundle.blend"
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'Jaw - Stylized ' - modifiers["mask_legs"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'Jaw - Stylized ' - modifiers["mask_arms"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'Hand - Stylized ' - modifiers["mask_legs"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'Hand - Stylized ' - modifiers["mask_arms"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'Foot - Stylized ' - modifiers["mask_legs"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'Foot - Stylized ' - modifiers["mask_arms"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'Eye - Stylized' - modifiers["mask_legs"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'Eye - Stylized' - modifiers["mask_arms"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'GEO-head_stylized.eye.R' - modifiers["mask_legs"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'GEO-head_stylized.eye.R' - modifiers["mask_arms"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'GEO-head_stylized.eye.L' - modifiers["mask_legs"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'GEO-head_stylized.eye.L' - modifiers["mask_arms"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'GEO-head_stylized' - modifiers["mask_legs"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'GEO-head_stylized' - modifiers["mask_arms"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'GEO-body_female_stylized.eye.R' - modifiers["mask_legs"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'GEO-body_female_stylized.eye.R' - modifiers["mask_arms"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'GEO-body_female_stylized.eye.L' - modifiers["mask_legs"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'GEO-body_female_stylized.eye.L' - modifiers["mask_arms"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'GEO-body_female_stylized' - modifiers["mask_legs"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'GEO-body_female_stylized' - modifiers["mask_arms"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'GEO-body_male_stylized.eye.R' - modifiers["mask_legs"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'GEO-body_male_stylized.eye.R' - modifiers["mask_arms"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'GEO-body_male_stylized.eye.L' - modifiers["mask_legs"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'GEO-body_male_stylized.eye.L' - modifiers["mask_arms"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'GEO-body_male_stylized' - modifiers["mask_legs"].show_viewport[0]
+00:00.616  anim.driver      | WARNING Invalid driver on Object 'GEO-body_male_stylized' - modifiers["mask_arms"].show_viewport[0]
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wine_bottles_01.obj
+OBJ export of 'ph_wine_bottles_01.obj' took 1.45 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_axe.obj
+OBJ export of 'ph_wooden_axe.obj' took 0.53 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_axe_02.obj
+OBJ export of 'ph_wooden_axe_02.obj' took 0.39 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_axe_03.obj
+OBJ export of 'ph_wooden_axe_03.obj' took 0.58 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_barrels_01.obj
+OBJ export of 'ph_wooden_barrels_01.obj' took 1.90 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_bookshelf_worn.obj
+OBJ export of 'ph_wooden_bookshelf_worn.obj' took 1.35 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_bowl_01.obj
+OBJ export of 'ph_wooden_bowl_01.obj' took 1.96 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_bowl_02.obj
+OBJ export of 'ph_wooden_bowl_02.obj' took 0.66 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_broom.obj
+OBJ export of 'ph_wooden_broom.obj' took 1.41 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_bucket_01.obj
+OBJ export of 'ph_wooden_bucket_01.obj' took 0.72 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_bucket_02.obj
+OBJ export of 'ph_wooden_bucket_02.obj' took 0.97 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_candlestick.obj
+OBJ export of 'ph_wooden_candlestick.obj' took 0.52 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_crate_01.obj
+OBJ export of 'ph_wooden_crate_01.obj' took 1.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_crate_02.obj
+OBJ export of 'ph_wooden_crate_02.obj' took 0.71 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_cutting_board.obj
+OBJ export of 'ph_wooden_cutting_board.obj' took 0.52 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_display_shelves_01.obj
+OBJ export of 'ph_wooden_display_shelves_01.obj' took 0.37 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_hammer_01.obj
+OBJ export of 'ph_wooden_hammer_01.obj' took 0.54 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_handle_saber.obj
+OBJ export of 'ph_wooden_handle_saber.obj' took 0.59 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_ladder.obj
+OBJ export of 'ph_wooden_ladder.obj' took 0.71 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_ladder_02.obj
+OBJ export of 'ph_wooden_ladder_02.obj' took 0.88 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_lantern_01.obj
+OBJ export of 'ph_wooden_lantern_01.obj' took 0.85 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_military_crate.obj
+OBJ export of 'ph_wooden_military_crate.obj' took 1.75 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_picnic_table.obj
+OBJ export of 'ph_wooden_picnic_table.obj' took 1.35 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_spoon.obj
+OBJ export of 'ph_wooden_spoon.obj' took 0.89 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_stool_01.obj
+OBJ export of 'ph_wooden_stool_01.obj' took 1.31 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_stool_02.obj
+OBJ export of 'ph_wooden_stool_02.obj' took 1.29 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_wooden_table_02.obj
+OBJ export of 'ph_wooden_table_02.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_worn_metal_rack.obj
+OBJ export of 'ph_worn_metal_rack.obj' took 0.75 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/ph_yellow_onion.obj
+OBJ export of 'ph_yellow_onion.obj' took 0.73 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_body_male_realistic.obj
+OBJ export of 'GEO_body_male_realistic.obj' took 2.54 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_body_male_realistic_eye_L.obj
+OBJ export of 'GEO_body_male_realistic_eye_L.obj' took 0.26 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_body_male_realistic_eye_R.obj
+OBJ export of 'GEO_body_male_realistic_eye_R.obj' took 0.23 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_body_female_realistic.obj
+OBJ export of 'GEO_body_female_realistic.obj' took 2.39 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_body_female_realistic_eye_L.obj
+OBJ export of 'GEO_body_female_realistic_eye_L.obj' took 0.22 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_body_female_realistic_eye_R.obj
+OBJ export of 'GEO_body_female_realistic_eye_R.obj' took 0.22 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_head_animation_realistic.obj
+OBJ export of 'GEO_head_animation_realistic.obj' took 0.79 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_head_animation_realistic_iris_L.obj
+OBJ export of 'GEO_head_animation_realistic_iris_L.obj' took 0.19 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_head_animation_realistic_iris_R.obj
+OBJ export of 'GEO_head_animation_realistic_iris_R.obj' took 0.30 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_head_animation_realistic_sclera_L.obj
+OBJ export of 'GEO_head_animation_realistic_sclera_L.obj' took 0.25 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_head_animation_realistic_sclera_R.obj
+OBJ export of 'GEO_head_animation_realistic_sclera_R.obj' took 0.29 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_head_sculpting_realistic.obj
+OBJ export of 'GEO_head_sculpting_realistic.obj' took 0.83 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_head_sculpting_realistic_iris_R.obj
+OBJ export of 'GEO_head_sculpting_realistic_iris_R.obj' took 0.19 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_head_sculpting_realistic_sclera_L.obj
+OBJ export of 'GEO_head_sculpting_realistic_sclera_L.obj' took 0.20 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_head_sculpting_realistic_sclera_R.obj
+OBJ export of 'GEO_head_sculpting_realistic_sclera_R.obj' took 0.20 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_head_sculpting_realistic_iris_L.obj
+OBJ export of 'GEO_head_sculpting_realistic_iris_L.obj' took 0.18 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_lumbar_l5.obj
+OBJ export of 'GEO_skeletion_spine_lumbar_l5.obj' took 0.17 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_metacarpal_thumb_L.obj
+OBJ export of 'GEO_skeletion_metacarpal_thumb_L.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_foot_talus_L.obj
+OBJ export of 'GEO_skeletion_foot_talus_L.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_middle_index_L.obj
+OBJ export of 'GEO_skeletion_middle_index_L.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_middle_little_L.obj
+OBJ export of 'GEO_skeletion_middle_little_L.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_middle_ring_L.obj
+OBJ export of 'GEO_skeletion_middle_ring_L.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_middle_middle_L.obj
+OBJ export of 'GEO_skeletion_middle_middle_L.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_foot_center_L.obj
+OBJ export of 'GEO_skeletion_foot_center_L.obj' took 0.15 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_metatarsal_1_L.obj
+OBJ export of 'GEO_skeletion_metatarsal_1_L.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_thoracic_9.obj
+OBJ export of 'GEO_skeletion_spine_thoracic_9.obj' took 0.19 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_thoracic_8.obj
+OBJ export of 'GEO_skeletion_spine_thoracic_8.obj' took 0.51 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_thoracic_6.obj
+OBJ export of 'GEO_skeletion_spine_thoracic_6.obj' took 0.22 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_thoracic_7.obj
+OBJ export of 'GEO_skeletion_spine_thoracic_7.obj' took 0.18 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_thoracic_2.obj
+OBJ export of 'GEO_skeletion_spine_thoracic_2.obj' took 0.17 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_thoracic_t3.obj
+OBJ export of 'GEO_skeletion_spine_thoracic_t3.obj' took 0.16 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_thoracic_4.obj
+OBJ export of 'GEO_skeletion_spine_thoracic_4.obj' took 0.15 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_thoracic_5.obj
+OBJ export of 'GEO_skeletion_spine_thoracic_5.obj' took 0.16 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_leg_femur_L.obj
+OBJ export of 'GEO_skeletion_leg_femur_L.obj' took 0.16 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_cervical_c7.obj
+OBJ export of 'GEO_skeletion_spine_cervical_c7.obj' took 0.17 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_cervical_c3.obj
+OBJ export of 'GEO_skeletion_spine_cervical_c3.obj' took 0.16 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_cervical_c4.obj
+OBJ export of 'GEO_skeletion_spine_cervical_c4.obj' took 0.25 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_cervical_c5.obj
+OBJ export of 'GEO_skeletion_spine_cervical_c5.obj' took 0.22 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_cervical_c6.obj
+OBJ export of 'GEO_skeletion_spine_cervical_c6.obj' took 0.26 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_thoracic_t1.obj
+OBJ export of 'GEO_skeletion_spine_thoracic_t1.obj' took 0.19 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_thoracic_10.obj
+OBJ export of 'GEO_skeletion_spine_thoracic_10.obj' took 0.18 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_distal_thumb_L.obj
+OBJ export of 'GEO_skeletion_distal_thumb_L.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_distal_index_L.obj
+OBJ export of 'GEO_skeletion_distal_index_L.obj' took 98291 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_distal_little_L.obj
+OBJ export of 'GEO_skeletion_distal_little_L.obj' took 92500 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_distal_ring_L.obj
+OBJ export of 'GEO_skeletion_distal_ring_L.obj' took 83541 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_distal_middle_L.obj
+OBJ export of 'GEO_skeletion_distal_middle_L.obj' took 80333 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_metacarpal_index_L.obj
+OBJ export of 'GEO_skeletion_metacarpal_index_L.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_metacarpal_little_L.obj
+OBJ export of 'GEO_skeletion_metacarpal_little_L.obj' took 96375 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_metacarpal_ring_L.obj
+OBJ export of 'GEO_skeletion_metacarpal_ring_L.obj' took 89292 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_metacarpal_middle_L.obj
+OBJ export of 'GEO_skeletion_metacarpal_middle_L.obj' took 95250 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_middle_5_L.obj
+OBJ export of 'GEO_skeletion_middle_5_L.obj' took 81917 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_middle_4_L.obj
+OBJ export of 'GEO_skeletion_middle_4_L.obj' took 90958 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_middle_3_L.obj
+OBJ export of 'GEO_skeletion_middle_3_L.obj' took 91834 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_middle_2_L.obj
+OBJ export of 'GEO_skeletion_middle_2_L.obj' took 0.15 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_metatarsal_2_L.obj
+OBJ export of 'GEO_skeletion_metatarsal_2_L.obj' took 0.15 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_metatarsal_5_L.obj
+OBJ export of 'GEO_skeletion_metatarsal_5_L.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_distal_5_L.obj
+OBJ export of 'GEO_skeletion_distal_5_L.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_distal_4_L.obj
+OBJ export of 'GEO_skeletion_distal_4_L.obj' took 94042 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_distal_3_L.obj
+OBJ export of 'GEO_skeletion_distal_3_L.obj' took 90833 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_distal_2_L.obj
+OBJ export of 'GEO_skeletion_distal_2_L.obj' took 94417 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_hip.obj
+OBJ export of 'GEO_skeletion_hip.obj' took 0.32 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_proximal_thumb_L.obj
+OBJ export of 'GEO_skeletion_proximal_thumb_L.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_proximal_index_L.obj
+OBJ export of 'GEO_skeletion_proximal_index_L.obj' took 99000 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_proximal_little_L.obj
+OBJ export of 'GEO_skeletion_proximal_little_L.obj' took 92459 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_proximal_ring_L.obj
+OBJ export of 'GEO_skeletion_proximal_ring_L.obj' took 87375 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_proximal_middle_L.obj
+OBJ export of 'GEO_skeletion_proximal_middle_L.obj' took 95875 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_lumbar_l4_5.obj
+OBJ export of 'GEO_skeletion_spine_lumbar_l4_5.obj' took 88667 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_lumbar_l3_5.obj
+OBJ export of 'GEO_skeletion_spine_lumbar_l3_5.obj' took 91333 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_lumbar_l2_5.obj
+OBJ export of 'GEO_skeletion_spine_lumbar_l2_5.obj' took 78875 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_lumbar_l1_5.obj
+OBJ export of 'GEO_skeletion_spine_lumbar_l1_5.obj' took 83500 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_proximal_5_L.obj
+OBJ export of 'GEO_skeletion_proximal_5_L.obj' took 85000 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_proximal_4_L.obj
+OBJ export of 'GEO_skeletion_proximal_4_L.obj' took 84084 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_proximal_3_L.obj
+OBJ export of 'GEO_skeletion_proximal_3_L.obj' took 82458 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_proximal_2_L.obj
+OBJ export of 'GEO_skeletion_proximal_2_L.obj' took 91125 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_lumbar_l3.obj
+OBJ export of 'GEO_skeletion_spine_lumbar_l3.obj' took 0.15 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_lumbar_l2.obj
+OBJ export of 'GEO_skeletion_spine_lumbar_l2.obj' took 0.23 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_lumbar_l1.obj
+OBJ export of 'GEO_skeletion_spine_lumbar_l1.obj' took 0.16 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_metatarsal_4_L.obj
+OBJ export of 'GEO_skeletion_metatarsal_4_L.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_metatarsal_3_L.obj
+OBJ export of 'GEO_skeletion_metatarsal_3_L.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_hand_center_L.obj
+OBJ export of 'GEO_skeletion_hand_center_L.obj' took 0.21 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_arm_humerus_L.obj
+OBJ export of 'GEO_skeletion_arm_humerus_L.obj' took 0.19 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_leg_fibula_L.obj
+OBJ export of 'GEO_skeletion_leg_fibula_L.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_cervical_c1.obj
+OBJ export of 'GEO_skeletion_spine_cervical_c1.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_cervical_c2.obj
+OBJ export of 'GEO_skeletion_spine_cervical_c2.obj' took 0.16 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_thoracic_t12.obj
+OBJ export of 'GEO_skeletion_spine_thoracic_t12.obj' took 0.16 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_thoracic_t11.obj
+OBJ export of 'GEO_skeletion_spine_thoracic_t11.obj' took 0.14 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_spine_lumbar_l4.obj
+OBJ export of 'GEO_skeletion_spine_lumbar_l4.obj' took 0.14 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_ripcage.obj
+OBJ export of 'GEO_skeletion_ripcage.obj' took 0.57 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_shoulder_scapula_L.obj
+OBJ export of 'GEO_skeletion_shoulder_scapula_L.obj' took 0.18 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_skull.obj
+OBJ export of 'GEO_skeletion_skull.obj' took 2.59 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_arm_radius_L.obj
+OBJ export of 'GEO_skeletion_arm_radius_L.obj' took 0.14 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_proximal_1_L.obj
+OBJ export of 'GEO_skeletion_proximal_1_L.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_distal_1_L.obj
+OBJ export of 'GEO_skeletion_distal_1_L.obj' took 98250 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_clavicle_L.obj
+OBJ export of 'GEO_skeletion_clavicle_L.obj' took 85041 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_leg_tibula_L.obj
+OBJ export of 'GEO_skeletion_leg_tibula_L.obj' took 0.22 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_sacral.obj
+OBJ export of 'GEO_skeletion_sacral.obj' took 0.26 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_coccygeal.obj
+OBJ export of 'GEO_skeletion_coccygeal.obj' took 98917 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_arm_ulna_L.obj
+OBJ export of 'GEO_skeletion_arm_ulna_L.obj' took 0.14 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_foot_calcaneus_L.obj
+OBJ export of 'GEO_skeletion_foot_calcaneus_L.obj' took 96583 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_leg_patella_L.obj
+OBJ export of 'GEO_skeletion_leg_patella_L.obj' took 78959 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_metacarpal_thumb_R.obj
+OBJ export of 'GEO_skeletion_metacarpal_thumb_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_foot_talus_R.obj
+OBJ export of 'GEO_skeletion_foot_talus_R.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_middle_index_R.obj
+OBJ export of 'GEO_skeletion_middle_index_R.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_middle_little_R.obj
+OBJ export of 'GEO_skeletion_middle_little_R.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_middle_ring_R.obj
+OBJ export of 'GEO_skeletion_middle_ring_R.obj' took 97416 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_middle_middle_R.obj
+OBJ export of 'GEO_skeletion_middle_middle_R.obj' took 95542 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_foot_center_R.obj
+OBJ export of 'GEO_skeletion_foot_center_R.obj' took 0.15 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_metatarsal_1_R.obj
+OBJ export of 'GEO_skeletion_metatarsal_1_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_leg_femur_R.obj
+OBJ export of 'GEO_skeletion_leg_femur_R.obj' took 0.18 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_distal_thumb_R.obj
+OBJ export of 'GEO_skeletion_distal_thumb_R.obj' took 83083 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_distal_index_R.obj
+OBJ export of 'GEO_skeletion_distal_index_R.obj' took 84041 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_distal_little_R.obj
+OBJ export of 'GEO_skeletion_distal_little_R.obj' took 80709 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_distal_ring_R.obj
+OBJ export of 'GEO_skeletion_distal_ring_R.obj' took 91416 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_distal_middle_R.obj
+OBJ export of 'GEO_skeletion_distal_middle_R.obj' took 91292 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_metacarpal_index_R.obj
+OBJ export of 'GEO_skeletion_metacarpal_index_R.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_metacarpal_little_R.obj
+OBJ export of 'GEO_skeletion_metacarpal_little_R.obj' took 93167 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_metacarpal_ring_R.obj
+OBJ export of 'GEO_skeletion_metacarpal_ring_R.obj' took 81375 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_metacarpal_middle_R.obj
+OBJ export of 'GEO_skeletion_metacarpal_middle_R.obj' took 80292 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_middle_5_R.obj
+OBJ export of 'GEO_skeletion_middle_5_R.obj' took 83208 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_middle_4_R.obj
+OBJ export of 'GEO_skeletion_middle_4_R.obj' took 83458 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_middle_3_R.obj
+OBJ export of 'GEO_skeletion_middle_3_R.obj' took 83583 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_middle_2_R.obj
+OBJ export of 'GEO_skeletion_middle_2_R.obj' took 80458 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_metatarsal_2_R.obj
+OBJ export of 'GEO_skeletion_metatarsal_2_R.obj' took 99000 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_metatarsal_5_R.obj
+OBJ export of 'GEO_skeletion_metatarsal_5_R.obj' took 97625 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_distal_5_R.obj
+OBJ export of 'GEO_skeletion_distal_5_R.obj' took 81125 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_distal_4_R.obj
+OBJ export of 'GEO_skeletion_distal_4_R.obj' took 79166 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_distal_3_R.obj
+OBJ export of 'GEO_skeletion_distal_3_R.obj' took 80959 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_distal_2_R.obj
+OBJ export of 'GEO_skeletion_distal_2_R.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_proximal_thumb_R.obj
+OBJ export of 'GEO_skeletion_proximal_thumb_R.obj' took 85208 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_proximal_index_R.obj
+OBJ export of 'GEO_skeletion_proximal_index_R.obj' took 84750 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_proximal_little_R.obj
+OBJ export of 'GEO_skeletion_proximal_little_R.obj' took 84084 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_proximal_ring_R.obj
+OBJ export of 'GEO_skeletion_proximal_ring_R.obj' took 83000 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_proximal_middle_R.obj
+OBJ export of 'GEO_skeletion_proximal_middle_R.obj' took 87292 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_proximal_5_R.obj
+OBJ export of 'GEO_skeletion_proximal_5_R.obj' took 80958 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_proximal_4_R.obj
+OBJ export of 'GEO_skeletion_proximal_4_R.obj' took 79709 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_proximal_3_R.obj
+OBJ export of 'GEO_skeletion_proximal_3_R.obj' took 81791 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_proximal_2_R.obj
+OBJ export of 'GEO_skeletion_proximal_2_R.obj' took 80292 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_metatarsal_4_R.obj
+OBJ export of 'GEO_skeletion_metatarsal_4_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_metatarsal_3_R.obj
+OBJ export of 'GEO_skeletion_metatarsal_3_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_hand_center_R.obj
+OBJ export of 'GEO_skeletion_hand_center_R.obj' took 0.20 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_arm_humerus_R.obj
+OBJ export of 'GEO_skeletion_arm_humerus_R.obj' took 0.19 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_leg_fibula_R.obj
+OBJ export of 'GEO_skeletion_leg_fibula_R.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_shoulder_scapula_R.obj
+OBJ export of 'GEO_skeletion_shoulder_scapula_R.obj' took 0.19 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_arm_radius_R.obj
+OBJ export of 'GEO_skeletion_arm_radius_R.obj' took 0.14 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_proximal_1_R.obj
+OBJ export of 'GEO_skeletion_proximal_1_R.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_distal_1_R.obj
+OBJ export of 'GEO_skeletion_distal_1_R.obj' took 91541 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_clavicle_R.obj
+OBJ export of 'GEO_skeletion_clavicle_R.obj' took 96958 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_leg_tibula_R.obj
+OBJ export of 'GEO_skeletion_leg_tibula_R.obj' took 0.14 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_arm_ulna_R.obj
+OBJ export of 'GEO_skeletion_arm_ulna_R.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_foot_calcaneus_R.obj
+OBJ export of 'GEO_skeletion_foot_calcaneus_R.obj' took 93958 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_skeletion_leg_patella_R.obj
+OBJ export of 'GEO_skeletion_leg_patella_R.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/Eye___Realistic.obj
+OBJ export of 'Eye___Realistic.obj' took 0.30 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/Skull___Realistic.obj
+OBJ export of 'Skull___Realistic.obj' took 2.53 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/Jaw___Realistic.obj
+OBJ export of 'Jaw___Realistic.obj' took 1.22 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/Hand____Realistic.obj
+OBJ export of 'Hand____Realistic.obj' took 0.29 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/Foot___Realistic.obj
+OBJ export of 'Foot___Realistic.obj' took 0.43 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/Skull___Planar.obj
+OBJ export of 'Skull___Planar.obj' took 0.29 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/Head___Planar.obj
+OBJ export of 'Head___Planar.obj' took 0.18 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_body_male_stylized.obj
+OBJ export of 'GEO_body_male_stylized.obj' took 2.94 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_body_male_stylized_eye_L.obj
+OBJ export of 'GEO_body_male_stylized_eye_L.obj' took 0.33 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_body_male_stylized_eye_R.obj
+OBJ export of 'GEO_body_male_stylized_eye_R.obj' took 0.28 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_body_female_stylized.obj
+OBJ export of 'GEO_body_female_stylized.obj' took 2.75 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_body_female_stylized_eye_L.obj
+OBJ export of 'GEO_body_female_stylized_eye_L.obj' took 0.30 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_body_female_stylized_eye_R.obj
+OBJ export of 'GEO_body_female_stylized_eye_R.obj' took 0.29 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_head_stylized.obj
+OBJ export of 'GEO_head_stylized.obj' took 0.97 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_head_stylized_eye_L.obj
+OBJ export of 'GEO_head_stylized_eye_L.obj' took 0.26 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_head_stylized_eye_R.obj
+OBJ export of 'GEO_head_stylized_eye_R.obj' took 0.28 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/Eye___Stylized.obj
+OBJ export of 'Eye___Stylized.obj' took 0.28 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/Foot___Stylized_.obj
+OBJ export of 'Foot___Stylized_.obj' took 0.27 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/Hand___Stylized_.obj
+OBJ export of 'Hand___Stylized_.obj' took 0.28 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/Jaw___Stylized_.obj
+OBJ export of 'Jaw___Stylized_.obj' took 1.44 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_neck_male_primitive_stylized.obj
+OBJ export of 'GEO_neck_male_primitive_stylized.obj' took 90584 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_shoulder_male_primitive_stylized_L.obj
+OBJ export of 'GEO_shoulder_male_primitive_stylized_L.obj' took 76959 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_belly_male_primitive_stylized.obj
+OBJ export of 'GEO_belly_male_primitive_stylized.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_leg_upper_male_primitive_stylized_L.obj
+OBJ export of 'GEO_leg_upper_male_primitive_stylized_L.obj' took 95875 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_hand_male_primitive_stylized_L.obj
+OBJ export of 'GEO_hand_male_primitive_stylized_L.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_arm_lower_male_primitive_stylized_L.obj
+OBJ export of 'GEO_arm_lower_male_primitive_stylized_L.obj' took 81958 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_big_male_primitive_stylized_L.obj
+OBJ export of 'GEO_toe_big_male_primitive_stylized_L.obj' took 94416 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_leg_lower_male_primitive_stylized_L.obj
+OBJ export of 'GEO_leg_lower_male_primitive_stylized_L.obj' took 98667 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_chest_male_primitive_stylized.obj
+OBJ export of 'GEO_chest_male_primitive_stylized.obj' took 0.15 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_arm_upper_male_primitive_stylized_L.obj
+OBJ export of 'GEO_arm_upper_male_primitive_stylized_L.obj' took 92750 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_ring_male_primitive_stylized_L.obj
+OBJ export of 'GEO_finger_ring_male_primitive_stylized_L.obj' took 89083 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_head_male_primitive_stylized.obj
+OBJ export of 'GEO_head_male_primitive_stylized.obj' took 0.16 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eyelid_upper_male_primitive_stylized_L.obj
+OBJ export of 'GEO_eyelid_upper_male_primitive_stylized_L.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eye_male_primitive_stylized_L.obj
+OBJ export of 'GEO_eye_male_primitive_stylized_L.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_nose_bridge_male_primitive_stylized.obj
+OBJ export of 'GEO_nose_bridge_male_primitive_stylized.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_ear_male_primitive_stylized_L.obj
+OBJ export of 'GEO_ear_male_primitive_stylized_L.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eyelid_lower_male_primitive_stylized_L.obj
+OBJ export of 'GEO_eyelid_lower_male_primitive_stylized_L.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_nose_male_primitive_stylized.obj
+OBJ export of 'GEO_nose_male_primitive_stylized.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_pinky_male_primitive_stylized_L.obj
+OBJ export of 'GEO_finger_pinky_male_primitive_stylized_L.obj' took 87417 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_thumb_male_primitive_stylized_L.obj
+OBJ export of 'GEO_thumb_male_primitive_stylized_L.obj' took 85166 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_index_male_primitive_stylized_L.obj
+OBJ export of 'GEO_finger_index_male_primitive_stylized_L.obj' took 81875 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_middle_male_primitive_stylized_L.obj
+OBJ export of 'GEO_finger_middle_male_primitive_stylized_L.obj' took 86083 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_index_male_primitive_stylized_L.obj
+OBJ export of 'GEO_toe_index_male_primitive_stylized_L.obj' took 80708 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_middle_male_primitive_stylized_L.obj
+OBJ export of 'GEO_toe_middle_male_primitive_stylized_L.obj' took 79292 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_ring_male_primitive_stylized_L.obj
+OBJ export of 'GEO_toe_ring_male_primitive_stylized_L.obj' took 85625 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_pinky_male_primitive_stylized_L.obj
+OBJ export of 'GEO_toe_pinky_male_primitive_stylized_L.obj' took 75709 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_foot_male_primitive_stylized_L.obj
+OBJ export of 'GEO_foot_male_primitive_stylized_L.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_pelvis_male_primitive_stylized.obj
+OBJ export of 'GEO_pelvis_male_primitive_stylized.obj' took 87875 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eyelid_upper_male_primitive_stylized_R.obj
+OBJ export of 'GEO_eyelid_upper_male_primitive_stylized_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eye_male_primitive_stylized_R.obj
+OBJ export of 'GEO_eye_male_primitive_stylized_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_ear_male_primitive_stylized_R.obj
+OBJ export of 'GEO_ear_male_primitive_stylized_R.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eyelid_lower_male_primitive_stylized_R.obj
+OBJ export of 'GEO_eyelid_lower_male_primitive_stylized_R.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_shoulder_male_primitive_stylized_R.obj
+OBJ export of 'GEO_shoulder_male_primitive_stylized_R.obj' took 85125 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_hand_male_primitive_stylized_R.obj
+OBJ export of 'GEO_hand_male_primitive_stylized_R.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_arm_lower_male_primitive_stylized_R.obj
+OBJ export of 'GEO_arm_lower_male_primitive_stylized_R.obj' took 84625 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_arm_upper_male_primitive_stylized_R.obj
+OBJ export of 'GEO_arm_upper_male_primitive_stylized_R.obj' took 77292 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_ring_male_primitive_stylized_R.obj
+OBJ export of 'GEO_finger_ring_male_primitive_stylized_R.obj' took 81750 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_pinky_male_primitive_stylized_R.obj
+OBJ export of 'GEO_finger_pinky_male_primitive_stylized_R.obj' took 91875 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_thumb_male_primitive_stylized_R.obj
+OBJ export of 'GEO_thumb_male_primitive_stylized_R.obj' took 88542 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_index_male_primitive_stylized_R.obj
+OBJ export of 'GEO_finger_index_male_primitive_stylized_R.obj' took 89792 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_middle_male_primitive_stylized_R.obj
+OBJ export of 'GEO_finger_middle_male_primitive_stylized_R.obj' took 94458 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_leg_upper_male_primitive_stylized_R.obj
+OBJ export of 'GEO_leg_upper_male_primitive_stylized_R.obj' took 85167 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_big_male_primitive_stylized_R.obj
+OBJ export of 'GEO_toe_big_male_primitive_stylized_R.obj' took 74000 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_leg_lower_male_primitive_stylized_R.obj
+OBJ export of 'GEO_leg_lower_male_primitive_stylized_R.obj' took 87875 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_index_male_primitive_stylized_R.obj
+OBJ export of 'GEO_toe_index_male_primitive_stylized_R.obj' took 71709 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_middle_male_primitive_stylized_R.obj
+OBJ export of 'GEO_toe_middle_male_primitive_stylized_R.obj' took 76792 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_ring_male_primitive_stylized_R.obj
+OBJ export of 'GEO_toe_ring_male_primitive_stylized_R.obj' took 76875 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_pinky_male_primitive_stylized_R.obj
+OBJ export of 'GEO_toe_pinky_male_primitive_stylized_R.obj' took 96875 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_foot_male_primitive_stylized_R.obj
+OBJ export of 'GEO_foot_male_primitive_stylized_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_neck_female_primitive_stylized.obj
+OBJ export of 'GEO_neck_female_primitive_stylized.obj' took 77125 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_leg_upper_female_primitive_stylized_L.obj
+OBJ export of 'GEO_leg_upper_female_primitive_stylized_L.obj' took 91042 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_breast_female_primitive_stylized_L.obj
+OBJ export of 'GEO_breast_female_primitive_stylized_L.obj' took 89375 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_shoulder_female_primitive_stylized_L.obj
+OBJ export of 'GEO_shoulder_female_primitive_stylized_L.obj' took 78791 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_arm_upper_female_primitive_stylized_L.obj
+OBJ export of 'GEO_arm_upper_female_primitive_stylized_L.obj' took 80625 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_big_female_primitive_stylized_L.obj
+OBJ export of 'GEO_toe_big_female_primitive_stylized_L.obj' took 74750 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_pelvis_female_primitive_stylized.obj
+OBJ export of 'GEO_pelvis_female_primitive_stylized.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_hand_female_primitive_stylized_L.obj
+OBJ export of 'GEO_hand_female_primitive_stylized_L.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_belly_female_primitive_stylized.obj
+OBJ export of 'GEO_belly_female_primitive_stylized.obj' took 0.14 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_leg_lower_female_primitive_stylized_L.obj
+OBJ export of 'GEO_leg_lower_female_primitive_stylized_L.obj' took 0.16 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_chest_female_primitive_stylized.obj
+OBJ export of 'GEO_chest_female_primitive_stylized.obj' took 0.18 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_ring_female_primitive_stylized_L.obj
+OBJ export of 'GEO_finger_ring_female_primitive_stylized_L.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_arm_lower_female_primitive_stylized_L.obj
+OBJ export of 'GEO_arm_lower_female_primitive_stylized_L.obj' took 93875 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_head_female_primitive_stylized.obj
+OBJ export of 'GEO_head_female_primitive_stylized.obj' took 0.17 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_nose_bridge_female_primitive_stylized.obj
+OBJ export of 'GEO_nose_bridge_female_primitive_stylized.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eye_female_primitive_stylized_L.obj
+OBJ export of 'GEO_eye_female_primitive_stylized_L.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eyelid_upper_female_primitive_stylized_L.obj
+OBJ export of 'GEO_eyelid_upper_female_primitive_stylized_L.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eyelid_lower_female_primitive_stylized_L.obj
+OBJ export of 'GEO_eyelid_lower_female_primitive_stylized_L.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_nose_female_primitive_stylized.obj
+OBJ export of 'GEO_nose_female_primitive_stylized.obj' took 0.14 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_middle_female_primitive_stylized_L.obj
+OBJ export of 'GEO_finger_middle_female_primitive_stylized_L.obj' took 90167 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_thumb_female_primitive_stylized_L.obj
+OBJ export of 'GEO_thumb_female_primitive_stylized_L.obj' took 78958 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_index_female_primitive_stylized_L.obj
+OBJ export of 'GEO_finger_index_female_primitive_stylized_L.obj' took 85375 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_pinky_female_primitive_stylized_L.obj
+OBJ export of 'GEO_finger_pinky_female_primitive_stylized_L.obj' took 85250 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_index_female_primitive_stylized_L.obj
+OBJ export of 'GEO_toe_index_female_primitive_stylized_L.obj' took 89584 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_middle_female_primitive_stylized_L.obj
+OBJ export of 'GEO_toe_middle_female_primitive_stylized_L.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_ring_female_primitive_stylized_L.obj
+OBJ export of 'GEO_toe_ring_female_primitive_stylized_L.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_pinky_female_primitive_stylized_L.obj
+OBJ export of 'GEO_toe_pinky_female_primitive_stylized_L.obj' took 96416 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_foot_female_primitive_stylized_L.obj
+OBJ export of 'GEO_foot_female_primitive_stylized_L.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_ear_female_primitive_stylized_L.obj
+OBJ export of 'GEO_ear_female_primitive_stylized_L.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_breast_female_primitive_stylized_R.obj
+OBJ export of 'GEO_breast_female_primitive_stylized_R.obj' took 93917 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eye_female_primitive_stylized_R.obj
+OBJ export of 'GEO_eye_female_primitive_stylized_R.obj' took 0.14 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eyelid_upper_female_primitive_stylized_R.obj
+OBJ export of 'GEO_eyelid_upper_female_primitive_stylized_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eyelid_lower_female_primitive_stylized_R.obj
+OBJ export of 'GEO_eyelid_lower_female_primitive_stylized_R.obj' took 99583 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_ear_female_primitive_stylized_R.obj
+OBJ export of 'GEO_ear_female_primitive_stylized_R.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_leg_upper_female_primitive_stylized_R.obj
+OBJ export of 'GEO_leg_upper_female_primitive_stylized_R.obj' took 94417 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_shoulder_female_primitive_stylized_R.obj
+OBJ export of 'GEO_shoulder_female_primitive_stylized_R.obj' took 82583 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_arm_upper_female_primitive_stylized_R.obj
+OBJ export of 'GEO_arm_upper_female_primitive_stylized_R.obj' took 83000 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_big_female_primitive_stylized_R.obj
+OBJ export of 'GEO_toe_big_female_primitive_stylized_R.obj' took 83708 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_hand_female_primitive_stylized_R.obj
+OBJ export of 'GEO_hand_female_primitive_stylized_R.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_leg_lower_female_primitive_stylized_R.obj
+OBJ export of 'GEO_leg_lower_female_primitive_stylized_R.obj' took 98833 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_ring_female_primitive_stylized_R.obj
+OBJ export of 'GEO_finger_ring_female_primitive_stylized_R.obj' took 87000 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_arm_lower_female_primitive_stylized_R.obj
+OBJ export of 'GEO_arm_lower_female_primitive_stylized_R.obj' took 86291 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_middle_female_primitive_stylized_R.obj
+OBJ export of 'GEO_finger_middle_female_primitive_stylized_R.obj' took 83750 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_thumb_female_primitive_stylized_R.obj
+OBJ export of 'GEO_thumb_female_primitive_stylized_R.obj' took 82083 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_index_female_primitive_stylized_R.obj
+OBJ export of 'GEO_finger_index_female_primitive_stylized_R.obj' took 85292 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_pinky_female_primitive_stylized_R.obj
+OBJ export of 'GEO_finger_pinky_female_primitive_stylized_R.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_index_female_primitive_stylized_R.obj
+OBJ export of 'GEO_toe_index_female_primitive_stylized_R.obj' took 82792 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_middle_female_primitive_stylized_R.obj
+OBJ export of 'GEO_toe_middle_female_primitive_stylized_R.obj' took 74417 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_ring_female_primitive_stylized_R.obj
+OBJ export of 'GEO_toe_ring_female_primitive_stylized_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_pinky_female_primitive_stylized_R.obj
+OBJ export of 'GEO_toe_pinky_female_primitive_stylized_R.obj' took 92750 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_foot_female_primitive_stylized_R.obj
+OBJ export of 'GEO_foot_female_primitive_stylized_R.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_breasts_primitive_female_realistic.obj
+OBJ export of 'GEO_breasts_primitive_female_realistic.obj' took 0.14 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_leg_lower_primitive_female_realistic_L.obj
+OBJ export of 'GEO_leg_lower_primitive_female_realistic_L.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_leg_upper_primitive_female_realistic_L.obj
+OBJ export of 'GEO_leg_upper_primitive_female_realistic_L.obj' took 97542 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_belly_primitive_female_realistic.obj
+OBJ export of 'GEO_belly_primitive_female_realistic.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_big_primitive_female_realistic_L.obj
+OBJ export of 'GEO_toe_big_primitive_female_realistic_L.obj' took 88708 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_shoulder_primitive_female_realistic_L.obj
+OBJ export of 'GEO_shoulder_primitive_female_realistic_L.obj' took 76209 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_ring_primitive_female_realistic_L.obj
+OBJ export of 'GEO_finger_ring_primitive_female_realistic_L.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_arm_lower_primitive_female_realistic_L.obj
+OBJ export of 'GEO_arm_lower_primitive_female_realistic_L.obj' took 92083 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_hand_primitive_female_realistic_L.obj
+OBJ export of 'GEO_hand_primitive_female_realistic_L.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_chest_primitive_female_realistic.obj
+OBJ export of 'GEO_chest_primitive_female_realistic.obj' took 0.14 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_arm_upper_primitive_female_realistic_L.obj
+OBJ export of 'GEO_arm_upper_primitive_female_realistic_L.obj' took 92500 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_pelvis_female_primitive_realistic.obj
+OBJ export of 'GEO_pelvis_female_primitive_realistic.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_neck_primitive_female_realistic.obj
+OBJ export of 'GEO_neck_primitive_female_realistic.obj' took 81209 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_head_primitive_female_realistic.obj
+OBJ export of 'GEO_head_primitive_female_realistic.obj' took 0.16 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eye_primitve_female_realistic_L.obj
+OBJ export of 'GEO_eye_primitve_female_realistic_L.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_nose_bridge_primitve_female_realistic.obj
+OBJ export of 'GEO_nose_bridge_primitve_female_realistic.obj' took 98750 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_ear_primitve_female_realistic_L.obj
+OBJ export of 'GEO_ear_primitve_female_realistic_L.obj' took 95500 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eyelid_lower_primitve_female_realistic_L.obj
+OBJ export of 'GEO_eyelid_lower_primitve_female_realistic_L.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eyelid_upper_primitve_female_realistic_L.obj
+OBJ export of 'GEO_eyelid_upper_primitve_female_realistic_L.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_nose_primitve_female_realistic.obj
+OBJ export of 'GEO_nose_primitve_female_realistic.obj' took 0.15 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_pinky_primitive_female_realistic_L.obj
+OBJ export of 'GEO_finger_pinky_primitive_female_realistic_L.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_thumb_primitive_female_realistic_L.obj
+OBJ export of 'GEO_thumb_primitive_female_realistic_L.obj' took 91625 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_index_primitive_female_realistic_L.obj
+OBJ export of 'GEO_finger_index_primitive_female_realistic_L.obj' took 90458 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_middle_primitive_female_realistic_L.obj
+OBJ export of 'GEO_finger_middle_primitive_female_realistic_L.obj' took 86583 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_index_primitive_female_realistic_L.obj
+OBJ export of 'GEO_toe_index_primitive_female_realistic_L.obj' took 89709 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_ring_primitive_female_realistic_L.obj
+OBJ export of 'GEO_toe_ring_primitive_female_realistic_L.obj' took 82958 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_pinky_primitive_female_realistic_L.obj
+OBJ export of 'GEO_toe_pinky_primitive_female_realistic_L.obj' took 91375 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_middle_primitive_female_realistic_L.obj
+OBJ export of 'GEO_toe_middle_primitive_female_realistic_L.obj' took 77833 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_foot_primitive_female_realistic_L.obj
+OBJ export of 'GEO_foot_primitive_female_realistic_L.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_leg_lower_primitive_female_realistic_R.obj
+OBJ export of 'GEO_leg_lower_primitive_female_realistic_R.obj' took 78875 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_leg_upper_primitive_female_realistic_R.obj
+OBJ export of 'GEO_leg_upper_primitive_female_realistic_R.obj' took 81250 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_big_primitive_female_realistic_R.obj
+OBJ export of 'GEO_toe_big_primitive_female_realistic_R.obj' took 74375 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eye_primitve_female_realistic_R.obj
+OBJ export of 'GEO_eye_primitve_female_realistic_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_ear_primitve_female_realistic_R.obj
+OBJ export of 'GEO_ear_primitve_female_realistic_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eyelid_lower_primitve_female_realistic_R.obj
+OBJ export of 'GEO_eyelid_lower_primitve_female_realistic_R.obj' took 97791 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eyelid_upper_primitve_female_realistic_R.obj
+OBJ export of 'GEO_eyelid_upper_primitve_female_realistic_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_index_primitive_female_realistic_R.obj
+OBJ export of 'GEO_toe_index_primitive_female_realistic_R.obj' took 82917 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_ring_primitive_female_realistic_R.obj
+OBJ export of 'GEO_toe_ring_primitive_female_realistic_R.obj' took 81208 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_pinky_primitive_female_realistic_R.obj
+OBJ export of 'GEO_toe_pinky_primitive_female_realistic_R.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_middle_primitive_female_realistic_R.obj
+OBJ export of 'GEO_toe_middle_primitive_female_realistic_R.obj' took 93000 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_foot_primitive_female_realistic_R.obj
+OBJ export of 'GEO_foot_primitive_female_realistic_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_shoulder_primitive_female_realistic_R.obj
+OBJ export of 'GEO_shoulder_primitive_female_realistic_R.obj' took 93250 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_ring_primitive_female_realistic_R.obj
+OBJ export of 'GEO_finger_ring_primitive_female_realistic_R.obj' took 84834 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_arm_lower_primitive_female_realistic_R.obj
+OBJ export of 'GEO_arm_lower_primitive_female_realistic_R.obj' took 77375 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_hand_primitive_female_realistic_R.obj
+OBJ export of 'GEO_hand_primitive_female_realistic_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_arm_upper_primitive_female_realistic_R.obj
+OBJ export of 'GEO_arm_upper_primitive_female_realistic_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_pinky_primitive_female_realistic_R.obj
+OBJ export of 'GEO_finger_pinky_primitive_female_realistic_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_thumb_primitive_female_realistic_R.obj
+OBJ export of 'GEO_thumb_primitive_female_realistic_R.obj' took 84625 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_index_primitive_female_realistic_R.obj
+OBJ export of 'GEO_finger_index_primitive_female_realistic_R.obj' took 95167 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_middle_primitive_female_realistic_R.obj
+OBJ export of 'GEO_finger_middle_primitive_female_realistic_R.obj' took 93292 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_leg_lower_male_primitive_realistic_L.obj
+OBJ export of 'GEO_leg_lower_male_primitive_realistic_L.obj' took 95083 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_leg_upper_male_primitive_realistic_L.obj
+OBJ export of 'GEO_leg_upper_male_primitive_realistic_L.obj' took 96333 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_belly_male_primitive_realistic.obj
+OBJ export of 'GEO_belly_male_primitive_realistic.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_teo_big_male_primitive_realistic_L.obj
+OBJ export of 'GEO_teo_big_male_primitive_realistic_L.obj' took 84167 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_shoulder_male_primitive_realistic_L.obj
+OBJ export of 'GEO_shoulder_male_primitive_realistic_L.obj' took 77041 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_ring_male_primitive_realistic_L.obj
+OBJ export of 'GEO_finger_ring_male_primitive_realistic_L.obj' took 88375 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_arm_lower_male_primitive_realistic_L.obj
+OBJ export of 'GEO_arm_lower_male_primitive_realistic_L.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_hand_male_primitive_realistic_L.obj
+OBJ export of 'GEO_hand_male_primitive_realistic_L.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_chest_male_primitive_realistic.obj
+OBJ export of 'GEO_chest_male_primitive_realistic.obj' took 0.14 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_arm_upper_male_primitive_realistic_L.obj
+OBJ export of 'GEO_arm_upper_male_primitive_realistic_L.obj' took 93959 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_pelvis_male_primitive_realistic.obj
+OBJ export of 'GEO_pelvis_male_primitive_realistic.obj' took 0.15 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_neck_male_primitive_realistic.obj
+OBJ export of 'GEO_neck_male_primitive_realistic.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_head_male_primitive_realistic.obj
+OBJ export of 'GEO_head_male_primitive_realistic.obj' took 0.17 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eye_male_primitive_realistic_L.obj
+OBJ export of 'GEO_eye_male_primitive_realistic_L.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_nose_bridge_male_primitive_realistic.obj
+OBJ export of 'GEO_nose_bridge_male_primitive_realistic.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_ear_male_primitive_realistic_L.obj
+OBJ export of 'GEO_ear_male_primitive_realistic_L.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eyelid_lower_male_primitive_realistic_L.obj
+OBJ export of 'GEO_eyelid_lower_male_primitive_realistic_L.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eyelid_upper_male_primitive_realistic_L.obj
+OBJ export of 'GEO_eyelid_upper_male_primitive_realistic_L.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_nose_male_primitive_realistic.obj
+OBJ export of 'GEO_nose_male_primitive_realistic.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_pinky_male_primitive_realistic_L.obj
+OBJ export of 'GEO_finger_pinky_male_primitive_realistic_L.obj' took 96167 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_thumb_male_primitive_realistic_L.obj
+OBJ export of 'GEO_thumb_male_primitive_realistic_L.obj' took 91209 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_index_male_primitive_realistic_L.obj
+OBJ export of 'GEO_finger_index_male_primitive_realistic_L.obj' took 92959 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_middle_male_primitive_realistic_L.obj
+OBJ export of 'GEO_finger_middle_male_primitive_realistic_L.obj' took 0.15 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_index_male_primitive_realistic_L.obj
+OBJ export of 'GEO_toe_index_male_primitive_realistic_L.obj' took 97292 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_ring_male_primitive_realistic_L.obj
+OBJ export of 'GEO_toe_ring_male_primitive_realistic_L.obj' took 87750 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_pinky_male_primitive_realistic_L.obj
+OBJ export of 'GEO_toe_pinky_male_primitive_realistic_L.obj' took 90083 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_middle_male_primitive_realistic_L.obj
+OBJ export of 'GEO_toe_middle_male_primitive_realistic_L.obj' took 86917 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_foot_005_male_primitive_realistic_L.obj
+OBJ export of 'GEO_foot_005_male_primitive_realistic_L.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_leg_lower_male_primitive_realistic_R.obj
+OBJ export of 'GEO_leg_lower_male_primitive_realistic_R.obj' took 85541 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_leg_upper_male_primitive_realistic_R.obj
+OBJ export of 'GEO_leg_upper_male_primitive_realistic_R.obj' took 0.15 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_teo_big_male_primitive_realistic_R.obj
+OBJ export of 'GEO_teo_big_male_primitive_realistic_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_shoulder_male_primitive_realistic_R.obj
+OBJ export of 'GEO_shoulder_male_primitive_realistic_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_ring_male_primitive_realistic_R.obj
+OBJ export of 'GEO_finger_ring_male_primitive_realistic_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_arm_lower_male_primitive_realistic_R.obj
+OBJ export of 'GEO_arm_lower_male_primitive_realistic_R.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_hand_male_primitive_realistic_R.obj
+OBJ export of 'GEO_hand_male_primitive_realistic_R.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_arm_upper_male_primitive_realistic_R.obj
+OBJ export of 'GEO_arm_upper_male_primitive_realistic_R.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eye_male_primitive_realistic_R.obj
+OBJ export of 'GEO_eye_male_primitive_realistic_R.obj' took 0.14 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_ear_male_primitive_realistic_R.obj
+OBJ export of 'GEO_ear_male_primitive_realistic_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eyelid_lower_male_primitive_realistic_R.obj
+OBJ export of 'GEO_eyelid_lower_male_primitive_realistic_R.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eyelid_upper_male_primitive_realistic_R.obj
+OBJ export of 'GEO_eyelid_upper_male_primitive_realistic_R.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_pinky_male_primitive_realistic_R.obj
+OBJ export of 'GEO_finger_pinky_male_primitive_realistic_R.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_thumb_male_primitive_realistic_R.obj
+OBJ export of 'GEO_thumb_male_primitive_realistic_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_index_male_primitive_realistic_R.obj
+OBJ export of 'GEO_finger_index_male_primitive_realistic_R.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_finger_middle_male_primitive_realistic_R.obj
+OBJ export of 'GEO_finger_middle_male_primitive_realistic_R.obj' took 88750 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_index_male_primitive_realistic_R.obj
+OBJ export of 'GEO_toe_index_male_primitive_realistic_R.obj' took 81917 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_ring_male_primitive_realistic_R.obj
+OBJ export of 'GEO_toe_ring_male_primitive_realistic_R.obj' took 80917 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_pinky_male_primitive_realistic_R.obj
+OBJ export of 'GEO_toe_pinky_male_primitive_realistic_R.obj' took 0.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_toe_middle_male_primitive_realistic_R.obj
+OBJ export of 'GEO_toe_middle_male_primitive_realistic_R.obj' took 0.35 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_foot_005_male_primitive_realistic_R00:01.711  io.obj           | ERROR OBJ import: cannot read from MTL file: '~/Documents/Experimentos Tesis/originales/objaverse_xl_github/Plane16.mtl'
+00:01.796  io.obj           | ERROR OBJ import: cannot read from MTL file: '~/Documents/Experimentos Tesis/originales/objaverse_xl_github/piece.2302.mtl'
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7700
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7100
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+.obj
+OBJ export of 'GEO_foot_005_male_primitive_realistic_R.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_head_primitve.obj
+OBJ export of 'GEO_head_primitve.obj' took 0.15 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eye_primitve_L.obj
+OBJ export of 'GEO_eye_primitve_L.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_nose_bridge_primitve.obj
+OBJ export of 'GEO_nose_bridge_primitve.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eyelid_lower_primitve_L.obj
+OBJ export of 'GEO_eyelid_lower_primitve_L.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eyelid_upper_primitve_L.obj
+OBJ export of 'GEO_eyelid_upper_primitve_L.obj' took 0.12 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_nose_primitve.obj
+OBJ export of 'GEO_nose_primitve.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eye_primitve_R.obj
+OBJ export of 'GEO_eye_primitve_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_ear_primitve_R.obj
+OBJ export of 'GEO_ear_primitve_R.obj' took 96000 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eyelid_lower_primitve_R.obj
+OBJ export of 'GEO_eyelid_lower_primitve_R.obj' took 96083 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_eyelid_upper_primitve_R.obj
+OBJ export of 'GEO_eyelid_upper_primitve_R.obj' took 0.11 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/GEO_ear_primitve_L.obj
+OBJ export of 'GEO_ear_primitve_L.obj' took 93916 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/hbm/Head___Generic_Topology.obj
+OBJ export of 'Head___Generic_Topology.obj' took 0.19 ms
+OBJ import of '2270fb6a6ae8d64901000b9862b7e21c192d910d837ff55690d0f030170fdd2f.obj' took 0.19 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/xl_2270fb6a6ae8.obj
+OBJ export of 'xl_2270fb6a6ae8.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/xl_2ca7db483f66.obj
+OBJ export of 'xl_2ca7db483f66.obj' took 0.42 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/xl_5e83109fcf76.obj
+OBJ export of 'xl_5e83109fcf76.obj' took 4.08 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/xl_1e1d01ad1208.obj
+OBJ export of 'xl_1e1d01ad1208.obj' took 0.25 ms
+OBJ import of '3823b9a5815cf819ba422ec0b7b94309f5f282808f470963260285f248d38a92.obj' took 4.81 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/xl_3823b9a5815c.obj
+OBJ export of 'xl_3823b9a5815c.obj' took 3.86 ms
+OBJ import of 'cd38a63bd6b2040159cf19560c747ba9d1a57de391bbf1db9ed10f15ddbe21e0.obj' took 85459 ns
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/xl_0a63da152809.obj
+OBJ export of 'xl_0a63da152809.obj' took 1.26 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/xl_b65e3e8d2958.obj
+OBJ export of 'xl_b65e3e8d2958.obj' took 0.15 ms
+OBJ import of 'b9d4a7dd62f737597ae33569eacb2590d6faa5630f0a26fe6a65b5563e1765c1.obj' took 1.42 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/xl_b9d4a7dd62f7.obj
+OBJ export of 'xl_b9d4a7dd62f7.obj' took 0.92 ms
+OBJ import of '7171e1a943928612e999cf234e8307c3605d0b12ae34e95d296b3af167295241.obj' took 0.34 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/fuentes_quads/importado/xl_7171e1a94392.obj
+OBJ export of 'xl_7171e1a94392.obj' took 0.20 ms
+
+Blender quit
