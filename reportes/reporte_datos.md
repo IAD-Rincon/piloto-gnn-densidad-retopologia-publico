@@ -23,6 +23,8 @@
 
 - **Commit exploración E-008 (quads con Gmsh):** `9719478`. Paquete añadido: gmsh 4.x (pip).
 
+- **Commit exploración E-008 (QuadriFlow modificado):** `d50e63b`. QuadriFlow commit `810b7a0` + `terceros/quadriflow_piloto.patch`, compilado con Apple clang 21, Eigen 5.0.1, Boost 1.92.0, `BUILD_FREE_LICENSE=ON`.
+
 <!-- fin:entorno -->
 
 ## 1. Bitácora cronológica
@@ -223,6 +225,17 @@
 - **Resultados crudos:** `resultados/exitos_y_problemas.md`
 - **Fallos y exclusiones:** ninguno
 - **Duración:** n/a
+- **Operador:** Claude Code (sesión)
+
+### [2026-10-08 21:58-06:00] Fase 2 (exploración E-008): QuadriFlow modificado con escala por vértice
+- **Acción:** `git clone` de QuadriFlow en `terceros/quadriflow`; parche `terceros/quadriflow_piloto.patch`; `cmake` (ver `terceros/LEEME.md`); `piloto.remallado_quads.remallar_quads_quadriflow`; pruebas `ejecuciones/explora_quads/qf_esfera.py` y `qf_reales.py`
+- **Unidades/tratamientos:** Esfera con 4 modos; las mismas 8 piezas de train de la exploración con Gmsh × 3 modos (original, escala 1, gradiente 0.5–1.5 a lo largo del eje más largo), presupuesto 5,000; entrada: malla densa decimada a 40,000 triángulos
+- **Equipo y calibración:** CPU, 1 hilo por corrida; QuadriFlow 810b7a0 modificado; métricas v1.0 (N = 100,000)
+- **Condiciones:** exploración; no forma parte del diseño
+- **Procedimiento y desviaciones:** Pedido por Iván (2026-10-08): 'Probemos con modificar quadriflow'. Cambios: opción `-scale <archivo>` (multiplicador por vértice); la escala dada se asigna isotrópica a `mS` en `optimize_scale` y se omite la estimación por curvatura; la jerarquía se inicializa con escala; `ComputeIndexMap` se llama con escala; la malla de trabajo se subdivide según la escala mínima; se corrigió la interpolación de la escala al subdividir. ⚠️ Código de terceros modificado (licencia MIT). ⚠️ Dos iteraciones sin efecto antes de la versión final: con la escala solo en el campo de posiciones la razón de aristas en la esfera fue 1.14–1.25; al activarla en `ComputeIndexMap` subió a 1.68–2.0. ⚠️ `terceros/quadriflow/` no se versiona (clon); se versionan el parche y las instrucciones. ⚠️ Presupuesto sin calibrar.
+- **Resultados crudos:** Esfera (2,000 caras pedidas): original y escala 1 idénticos (2,118 quads, arista 0.076/0.077); gradiente 0.5–1.5 → 0.059/0.099; gradiente 0.4–2.0 → 0.056/0.112; 99.4–99.7 % de vértices de valencia 4. Piezas reales: 24/24 corridas terminan; 100 % quads; 1 componente y 0 aristas no manifold en las 24; E95 vs densa 0.0001–0.0050; vértices regulares 96.9–99.9 %; original y escala 1 coinciden en las 8 piezas; razón de arista gruesa/fina con gradiente: 2.41, 1.64, 0.69, 2.19, 1.57, 1.96, 1.88, 2.23; error de presupuesto sin mapa -12 a 35 %, con gradiente -37 a 73 %; tiempo 1.3–12.2 s → `metricas/explora_quads_quadriflow.csv`
+- **Fallos y exclusiones:** 0 fallos de ejecución. En 1 de 8 piezas (`ph_wine_bottles_01__p0017`) la razón de aristas con gradiente fue 0.69 (0.77 sin mapa)
+- **Duración:** ≈ 40 min
 - **Operador:** Claude Code (sesión)
 
 <!-- fin:bitacora -->
@@ -600,6 +613,35 @@ Variantes sobre piezas fallidas (`metricas/explora_quads_gmsh_variantes.csv`):
 | ph_book_encyclopedia_set_01__p0022 |                           180 |               3 | 7,709 quads + 34 tris; 2 aristas no manifold; E95 0.0522; 9.9 s  |
 | ph_book_encyclopedia_set_01__p0022 |                           180 |               1 | 6,213 quads + 340 tris; 1 arista no manifold; E95 0.0109; 19.4 s |
 
+**[2026-10-08T21:58-06:00] Exploración E-008: QuadriFlow modificado** (`metricas/explora_quads_quadriflow.csv`). Presupuesto 5,000; `arista_baja`/`arista_alta` = mediana de arista en el cuarto de la pieza con escala menor/mayor.
+
+| id                                  | campo     |   caras |   otras |   error_presupuesto |   componentes |   no_manifold |   e95_vs_densa |   aspecto_q50 |   aspecto_q95 |   arista_baja |   arista_alta |   vertices_regulares |   segundos |
+|:------------------------------------|:----------|--------:|--------:|--------------------:|--------------:|--------------:|---------------:|--------------:|--------------:|--------------:|--------------:|---------------------:|-----------:|
+| ph_security_camera_02__p0016        | original  |    4763 |       0 |             -0.0474 |             1 |             0 |      0.001738  |         1.056 |         1.411 |      0.01355  |      0.01348  |               0.9853 |      1.766 |
+| ph_security_camera_02__p0016        | uniforme  |    4763 |       0 |             -0.0474 |             1 |             0 |      0.001738  |         1.056 |         1.411 |      0.01355  |      0.01348  |               0.9853 |      1.826 |
+| ph_security_camera_02__p0016        | gradiente |    8672 |       0 |              0.7344 |             1 |             0 |      0.0009089 |         1.137 |         1.762 |      0.007737 |      0.01865  |               0.9896 |      7.166 |
+| ph_book_encyclopedia_set_01__p0022  | original  |    4889 |       0 |             -0.0222 |             1 |             0 |      0.002257  |         1.034 |         1.219 |      0.02008  |      0.01978  |               0.9963 |      1.432 |
+| ph_book_encyclopedia_set_01__p0022  | uniforme  |    4889 |       0 |             -0.0222 |             1 |             0 |      0.002257  |         1.034 |         1.219 |      0.02008  |      0.01978  |               0.9963 |      1.439 |
+| ph_book_encyclopedia_set_01__p0022  | gradiente |    5875 |       0 |              0.175  |             1 |             0 |      0.002679  |         1.247 |         2.262 |      0.01434  |      0.02349  |               0.9959 |      5.935 |
+| ph_wine_bottles_01__p0017           | original  |    6773 |       0 |              0.3546 |             1 |             0 |      0.000706  |         1.173 |         4.065 |      0.01458  |      0.01129  |               0.9988 |      2.083 |
+| ph_wine_bottles_01__p0017           | uniforme  |    6773 |       0 |              0.3546 |             1 |             0 |      0.000706  |         1.173 |         4.065 |      0.01458  |      0.01129  |               0.9988 |      2.152 |
+| ph_wine_bottles_01__p0017           | gradiente |    3173 |       0 |             -0.3654 |             1 |             0 |      0.001679  |         1.837 |         2.847 |      0.01831  |      0.01266  |               0.9887 |      7.275 |
+| xl_0f391faa36d823ed__p0025          | original  |    5086 |       0 |              0.0172 |             1 |             0 |      0.003007  |         1.228 |         2.071 |      0.01935  |      0.01856  |               0.9792 |      1.431 |
+| xl_0f391faa36d823ed__p0025          | uniforme  |    5086 |       0 |              0.0172 |             1 |             0 |      0.003007  |         1.228 |         2.071 |      0.01935  |      0.01856  |               0.9792 |      1.423 |
+| xl_0f391faa36d823ed__p0025          | gradiente |    6289 |       0 |              0.2578 |             1 |             0 |      0.004981  |         1.19  |         1.704 |      0.01199  |      0.02629  |               0.9816 |      4.983 |
+| xl_00dc494274cf0ae8__p0004          | original  |    4422 |       0 |             -0.1156 |             1 |             0 |      0.0002167 |         1.129 |         1.234 |      0.005462 |      0.005489 |               0.9982 |      2.277 |
+| xl_00dc494274cf0ae8__p0004          | uniforme  |    4422 |       0 |             -0.1156 |             1 |             0 |      0.0002167 |         1.129 |         1.234 |      0.005462 |      0.005489 |               0.9982 |      2.275 |
+| xl_00dc494274cf0ae8__p0004          | gradiente |    8292 |       0 |              0.6584 |             1 |             0 |      0.0001015 |         1.234 |         1.975 |      0.00364  |      0.005709 |               0.9988 |     12.2   |
+| xl_b517c313ab826a8d__p0008          | original  |    4892 |       0 |             -0.0216 |             1 |             0 |      0.001031  |         1.031 |         1.15  |      0.008716 |      0.008575 |               0.9955 |      1.295 |
+| xl_b517c313ab826a8d__p0008          | uniforme  |    4892 |       0 |             -0.0216 |             1 |             0 |      0.001031  |         1.031 |         1.15  |      0.008716 |      0.008575 |               0.9955 |      1.299 |
+| xl_b517c313ab826a8d__p0008          | gradiente |    6079 |       0 |              0.2158 |             1 |             0 |      0.001627  |         1.352 |         2.209 |      0.005708 |      0.01116  |               0.9951 |      4.846 |
+| hbm_Skull___Realistic__p0001        | original  |    5318 |       0 |              0.0636 |             1 |             0 |      0.00088   |         1.233 |         1.605 |      0.01205  |      0.01036  |               0.9959 |      1.479 |
+| hbm_Skull___Realistic__p0001        | uniforme  |    5318 |       0 |              0.0636 |             1 |             0 |      0.00088   |         1.233 |         1.605 |      0.01205  |      0.01036  |               0.9959 |      1.521 |
+| hbm_Skull___Realistic__p0001        | gradiente |    6565 |       0 |              0.313  |             1 |             0 |      0.00121   |         1.302 |         2.466 |      0.008038 |      0.0151   |               0.9918 |      6.033 |
+| hbm_GEO_body_female_stylized__p0000 | original  |    4447 |       0 |             -0.1106 |             1 |             0 |      0.001633  |         1.35  |         2.302 |      0.008685 |      0.009733 |               0.969  |      1.528 |
+| hbm_GEO_body_female_stylized__p0000 | uniforme  |    4447 |       0 |             -0.1106 |             1 |             0 |      0.001633  |         1.35  |         2.302 |      0.008685 |      0.009733 |               0.969  |      1.485 |
+| hbm_GEO_body_female_stylized__p0000 | gradiente |    4480 |       0 |             -0.104  |             1 |             0 |      0.00168   |         1.418 |         2.138 |      0.00556  |      0.01239  |               0.971  |      5.36  |
+
 <!-- fin:fase2 -->
 
 ### Fase 3: Etapa A
@@ -702,6 +744,10 @@ Variantes sobre piezas fallidas (`metricas/explora_quads_gmsh_variantes.csv`):
 | `metricas/explora_quads_gmsh.csv` | CSV | 2 (E-008) | exploración en 8 piezas | `4d07c71baed494679b6f1fa123f598085a29b74e3c8d5e33682f0cf5783f6ec2` |
 | `metricas/explora_quads_gmsh_variantes.csv` | CSV | 2 (E-008) | variantes en piezas fallidas | `203f4ebbefee88ff511c4c01617bde9069e50b00c00553c13887ff72ac8a0b90` |
 | `resultados/exitos_y_problemas.md` | Markdown | 0–1 | balance de éxitos, problemas, enmiendas y decisiones abiertas | `c33ba5a4de9d3f7e4dc16c2599d408d6dd289ca031a15ec8a0e3789fc4e691a9` |
+| `terceros/quadriflow_piloto.patch` | parche | 2 (E-008) | cambios a QuadriFlow | `cff17149d4780335ee2a79eaa262bde23270eb05393119201244f64b4ffaa11c` |
+| `terceros/LEEME.md` | Markdown | 2 (E-008) | origen, parche y reconstrucción | `6c0894f23d4e8e7e0062a06cea34ed574217b2587ee12ba8295eda85c4b39a23` |
+| `metricas/explora_quads_quadriflow.csv` | CSV | 2 (E-008) | exploración en 8 piezas × 3 modos | `c524ce29d5ed98742215c7d585fc7391219671dae2389c410ed1f4a766011bbf` |
+| `resultados/exitos_y_problemas.md` | Markdown | 2 (E-008) | balance, con la actualización de QuadriFlow (hash nuevo) | `6ca631ef85403dc47531f384711d0b95b9be37399e6fed467a4929df2b78d71e` |
 <!-- fin:inventario -->
 
 ## 4. Pendientes y preguntas abiertas
@@ -741,5 +787,9 @@ Variantes sobre piezas fallidas (`metricas/explora_quads_gmsh_variantes.csv`):
 
 - [2026-10-08T21:45-06:00] **Nuevo (E-008, sin adoptar):** remallador en quads. Gmsh sigue el campo de tamaño y da ≥ 99 % de quads, pero falla en 4 de 8 piezas reales. Requiere decisión de Iván: aceptar esa tasa de fallo como 'medición no disponible', invertir en robustez, o probar otro remallador (p. ej. QuadriFlow modificado).
 - [2026-10-08T21:45-06:00] **Nuevo:** los quads de Gmsh son no estructurados (sin flujo de aristas de artista); falta definir la métrica de calidad de quads para la Etapa B.
+
+- [2026-10-08T21:58-06:00] **E-008, candidato principal:** QuadriFlow modificado terminó 24/24 corridas en las piezas donde Gmsh falló en la mitad. Requiere decisión de Iván: adoptarlo como remallador de la Etapa B en lugar de `remesh_sizing`.
+- [2026-10-08T21:58-06:00] **Nuevo:** QuadriFlow sigue el mapa solo en parte (razón de aristas 1.6–2.4 para ≈ 2.2 pedida; 1 pieza de 8 no lo sigue). Antes de la Etapa B conviene medir cuánto del mapa ORÁCULO se traduce en densidad real.
+- [2026-10-08T21:58-06:00] **Nuevo:** falta la calibración del presupuesto por bisección para QuadriFlow con mapa.
 
 <!-- fin:pendientes -->
