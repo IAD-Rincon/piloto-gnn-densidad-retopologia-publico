@@ -1,0 +1,92 @@
+{
+ "linea_base_curv": {
+  "rho_val_media_por_pieza": 0.5413394760553407,
+  "rho_val_media_por_grupo": 0.5537848662720462,
+  "n_piezas": 85,
+  "n_grupos": 19
+ },
+ "anova_rho": {
+  "tabla": [
+   {
+    "Source": "arquitectura",
+    "SS": 0.0846296592,
+    "DF": 3,
+    "MS": 0.0282098864,
+    "F": 2184.6165079451,
+    "p_unc": 4.126610049e-21,
+    "np2": 0.9975646322
+   },
+   {
+    "Source": "Within",
+    "SS": 0.0002066075,
+    "DF": 16,
+    "MS": 1.2913e-05,
+    "F": null,
+    "p_unc": null,
+    "np2": null
+   }
+  ],
+  "eta2": 0.9975646321971375,
+  "omega2": 0.9969562535365555
+ },
+ "anova_mae": [
+  {
+   "Source": "arquitectura",
+   "SS": 0.0384539548,
+   "DF": 3,
+   "MS": 0.0128179849,
+   "F": 197.8708469523,
+   "p_unc": 0.0,
+   "np2": 0.9737538208
+  },
+  {
+   "Source": "Within",
+   "SS": 0.0010364728,
+   "DF": 16,
+   "MS": 6.47796e-05,
+   "F": null,
+   "p_unc": null,
+   "np2": null
+  }
+ ],
+ "normalidad_residuos_shapiro": {
+  "W": 0.9688459892672503,
+  "p": 0.7303391762073923
+ },
+ "homogeneidad_levene": {
+  "W": 1.0467983218568966,
+  "p": 0.3988649685609252
+ },
+ "welch_anova": [
+  {
+   "Source": "arquitectura",
+   "ddof1": 3,
+   "ddof2": 8.0613478276,
+   "F": 6126.3462162054,
+   "p_unc": 0.0,
+   "np2": 0.9975646322
+  }
+ ],
+ "kruskal_wallis": {
+  "H": 17.85714285714286,
+  "p": 0.0004707189529993285
+ },
+ "mejor_arquitectura": "GAT",
+ "corrida_congelada": "final_GAT_s3",
+ "congelada_vs_curv_por_pieza": {
+  "dif_media": 0.04292940387505419,
+  "frac_piezas_gnn_mayor": 0.49411764705882355,
+  "dif_media_por_grupo": 0.033006527325643735,
+  "frac_grupos_gnn_mayor": 0.47368421052631576,
+  "wilcoxon_p_por_grupo": 0.5677604675292969,
+  "n_grupos": 19
+ },
+ "congelado": {
+  "arquitectura": "GAT",
+  "clave_corrida": "final_GAT_s3",
+  "epoca": 75,
+  "rho_val": 0.5842688799303947,
+  "mae_val": 0.4112145052119452,
+  "sha256_pesos": "f8b74f79e9f480d617f6d9d24c1f9e061913d257da7b3bca2480666bd1f14d56"
+ }
+}

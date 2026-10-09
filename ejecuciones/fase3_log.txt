@@ -3,3 +3,41 @@ busqueda_GAT_lr0.001_w64: rho 0.5499 mae 0.4475 época 35 779 s
 busqueda_GCN_lr0.003_w128: rho 0.5232 mae 0.4637 época 35 618 s
 busqueda_SAGE_lr0.003_w64: rho 0.5581 mae 0.4391 época 40 336 s
 busqueda_GAT_lr0.003_w64: rho 0.5587 mae 0.4331 época 40 779 s
+busqueda_GCN_lr0.001_w64: rho 0.5149 mae 0.4677 época 35 402 s
+busqueda_GCN_lr0.001_w128: rho 0.5221 mae 0.4591 época 35 610 s
+busqueda_SAGE_lr0.001_w64: rho 0.5524 mae 0.4490 época 40 325 s
+busqueda_MLP_lr0.001_w64: rho 0.4102 mae 0.5314 época 40 110 s
+busqueda_SAGE_lr0.001_w128: rho 0.5489 mae 0.4423 época 40 542 s
+busqueda_MLP_lr0.003_w64: rho 0.4124 mae 0.5356 época 40 111 s
+busqueda_GAT_lr0.001_w128: rho 0.5526 mae 0.4485 época 40 1059 s
+busqueda_SAGE_lr0.003_w128: rho 0.5601 mae 0.4436 época 40 550 s
+busqueda_GCN_lr0.003_w64: rho 0.5213 mae 0.4604 época 35 411 s
+busqueda_MLP_lr0.003_w128: rho 0.4126 mae 0.5162 época 35 184 s
+busqueda_GAT_lr0.003_w128: rho 0.5757 mae 0.4239 época 40 827 s
+                 lr  ancho   rho_val   mae_val
+arquitectura                                  
+GCN           0.003    128  0.523246  0.463750
+SAGE          0.003    128  0.560052  0.443567
+MLP           0.003    128  0.412605  0.516155
+GAT           0.003    128  0.575689  0.423894
+final_GCN_s1: rho 0.5221 mae 0.4668 época 25 1427 s
+final_GAT_s3: rho 0.5843 mae 0.4112 época 75 2378 s
+final_GCN_s2: rho 0.5315 mae 0.4611 época 60 1427 s
+final_SAGE_s0: rho 0.5668 mae 0.4363 época 80 1121 s
+final_MLP_s2: rho 0.4171 mae 0.5265 época 55 381 s
+final_SAGE_s1: rho 0.5661 mae 0.4236 época 60 1123 s
+final_MLP_s0: rho 0.4163 mae 0.5389 época 15 384 s
+final_GAT_s2: rho 0.5823 mae 0.4237 época 55 2296 s
+final_GAT_s4: rho 0.5830 mae 0.4175 época 65 2322 s
+final_GAT_s1: rho 0.5795 mae 0.4264 época 25 2327 s
+final_GCN_s4: rho 0.5283 mae 0.4606 época 65 1296 s
+final_SAGE_s2: rho 0.5629 mae 0.4315 época 70 1133 s
+final_GCN_s0: rho 0.5335 mae 0.4601 época 20 1280 s
+final_GAT_s0: rho 0.5788 mae 0.4286 época 65 2162 s
+final_SAGE_s3: rho 0.5735 mae 0.4280 época 75 1100 s
+final_SAGE_s4: rho 0.5741 mae 0.4370 época 70 1096 s
+final_MLP_s3: rho 0.4139 mae 0.5188 época 75 374 s
+final_MLP_s4: rho 0.4171 mae 0.5525 época 40 376 s
+final_GCN_s3: rho 0.5316 mae 0.4584 época 45 1034 s
+final_MLP_s1: rho 0.4173 mae 0.5305 época 25 358 s
+TERMINADO
