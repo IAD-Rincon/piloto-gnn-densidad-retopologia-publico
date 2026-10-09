@@ -1,0 +1,31 @@
+569 piezas, 561 con grafo válido, 84 s
+error
+ok                           561
+malla del grafo no válida      8
+{'log_min': -5.2264832141963256, 'log_max': 4.840832302416797, 'salto_max': 5.7472679795104025}
+ particion    mapa   n  aceptados  tasa_aceptacion  por debajo del límite mínimo  por encima del límite máximo  salto entre vecinos
+test_proxy     uni  86         86         1.000000                             0                             0                    0
+test_proxy    curv  86         86         1.000000                             0                             0                    0
+test_proxy oraculo  86         86         1.000000                             0                             0                    0
+     train     uni 390        390         1.000000                             0                             0                    0
+     train    curv 390        389         0.997436                             1                             0                    0
+     train oraculo 390        388         0.994872                             2                             0                    0
+       val     uni  85         85         1.000000                             0                             0                    0
+       val    curv  85         85         1.000000                             0                             0                    0
+       val oraculo  85         85         1.000000                             0                             0                    0
+ particion    mapa   n     min    p05  mediana   p95   max  salto_max_mediana
+test_proxy    curv  86  -3.137 -0.837    0.116 1.033 1.983              0.534
+test_proxy oraculo  86  -3.579 -0.979   -0.071 1.420 3.355              0.484
+     train    curv 390 -29.424 -0.670    0.109 0.917 2.567              0.701
+     train oraculo 390 -36.883 -0.804   -0.046 1.005 4.264              0.569
+       val    curv  85  -2.568 -0.918    0.211 1.006 2.153              0.677
+       val oraculo  85  -3.423 -0.744    0.013 0.966 3.952              0.375
+       vertices_grafo  e95_grafo_densa  escala_oraculo_min  escala_oraculo_max  frac_escala_acotada
+count        561.0000         561.0000            561.0000            561.0000             561.0000
+mean       19992.7273           0.0000              0.4593              2.0386               0.0039
+std           53.0745           0.0000              0.1691              0.8377               0.0176
+min        19268.0000           0.0000              0.2500              1.0000               0.0000
+25%        20000.0000           0.0000              0.3050              1.4200               0.0000
+50%        20002.0000           0.0000              0.4535              1.7753               0.0000
+75%        20002.0000           0.0000              0.5515              2.3028               0.0000
+max        20002.0000           0.0007              1.0000              4.0000               0.3136

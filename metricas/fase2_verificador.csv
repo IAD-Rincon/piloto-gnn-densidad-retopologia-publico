@@ -1,0 +1,10 @@
+particion,mapa,n,aceptados,tasa_aceptacion,por debajo del límite mínimo,por encima del límite máximo,salto entre vecinos
+test_proxy,uni,86,86,1.0,0,0,0
+test_proxy,curv,86,86,1.0,0,0,0
+test_proxy,oraculo,86,86,1.0,0,0,0
+train,uni,390,390,1.0,0,0,0
+train,curv,390,389,0.9974358974358974,1,0,0
+train,oraculo,390,388,0.9948717948717949,2,0,0
+val,uni,85,85,1.0,0,0,0
+val,curv,85,85,1.0,0,0,0
+val,oraculo,85,85,1.0,0,0,0

@@ -1,0 +1,7 @@
+origen: percentil 99.5 (y 0.5 para el mínimo) de los mapas ORÁCULO de train, por holgura
+  1.25
+n_mapas_train: 390
+unidades: log de la densidad relativa a la uniforme
+log_min: -5.2264832141963256
+log_max: 4.840832302416797
+salto_max: 5.7472679795104025

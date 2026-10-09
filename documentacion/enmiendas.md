@@ -79,3 +79,12 @@ Iván Rincón, sesión del 2026-10-08: "Hagamos pruebas con lo que se pueda." Se
 - **Regla:** cada archivo se separa en componentes conexas (tras fusionar vértices y quitar caras duplicadas/degeneradas). Cada pieza se evalúa por separado: caras poligonales en [1,000, 30,000], quads/caras > 0.8 y manifold. Las piezas de un mismo archivo o autor quedan en el mismo grupo de identidad y nunca se reparten entre particiones.
 - **Decisiones de implementación (Claude Code), fijadas en YAML antes de correr:** (a) solo se aceptan piezas ya manifold, sin reparación, para conservar sus caras poligonales (más estricto que "o reparable" del protocolo); (b) la malla densa debe tener una sola componente, 100k–200k triángulos y E95 densa-artista ≤ 0.02 (`config/fase1_densa.yaml`); (c) casi-duplicados por histograma D2 (1,000,000 pares, 32 intervalos, distancia L1 < 0.03).
 - **Consecuencia para el diseño:** la unidad independiente pasa de "modelo 3D" a "grupo de identidad"; las piezas son observaciones anidadas en su grupo.
+
+## E-008 · Remallador en quads: QuadriFlow modificado en lugar de `remesh_sizing` (2026-10-08)
+
+- **Protocolo:** remallado isotrópico de CGAL (triángulos) con campo de tamaño; "el remallador produce triángulos, no quads" figuraba como limitación.
+- **Cambio:** el remallado determinista de las fases 2 y 4 se hace con QuadriFlow (commit `810b7a0`) más `terceros/quadriflow_piloto.patch`, que añade un multiplicador de tamaño por vértice. `remesh_sizing` se conserva en el repositorio pero no se usa en el diseño.
+- **Instrucciones de Iván Rincón (2026-10-08):** "Vámonos directo con los quads"; "Probemos con modificar quadriflow"; "Continuemos con las recomendaciones que das" (la recomendación era adoptarlo y medir antes cuánto del mapa ORÁCULO se traduce en densidad real).
+- **Evidencia previa:** 24/24 corridas terminadas en 8 piezas reales, 100 % quads, 96.9–99.9 % de vértices regulares; Gmsh terminó 8/16 (`metricas/explora_quads_quadriflow.csv`, `metricas/explora_quads_gmsh.csv`).
+- **Consecuencias:** (a) el presupuesto se cuenta en quads; (b) la conversión densidad → tamaño pasa a ser un multiplicador s = √(densidad uniforme / densidad) y la calibración ajusta el número de caras pedido a QuadriFlow; (c) las respuestas de forma de cara se calculan sobre quads (relación de aspecto de aristas) y se añade la fracción de vértices regulares; (d) QuadriFlow sigue el mapa solo en parte, lo que se cuantifica en la Fase 2 antes de entrenar.
+- **Momento:** antes de calcular etiquetas, mapas o cualquier resultado sobre val o test.

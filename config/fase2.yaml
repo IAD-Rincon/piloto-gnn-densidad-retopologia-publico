@@ -1,0 +1,25 @@
+# Fase 2: etiquetas y mapas deterministas (remallador: QuadriFlow modificado, E-008). Fijado antes de correr.
+semilla_global: 20261008
+grafo:
+  tri_objetivo: 40000            # QEM de la malla densa (~20k vértices)
+etiqueta:
+  vecindad: 1-anillo             # caras del artista que comparten vértice con la cara más cercana
+  radio_suavizado: 0.02          # x diagonal; difusión de calor implícita con t = radio²
+  normalizacion: "integral de la densidad sobre la superficie = presupuesto (se guarda con presupuesto 1)"
+curv:
+  epsilon: 1.0                   # en 1/diagonal
+  recorte_percentil: 99          # |H| se recorta a su percentil 99 por malla
+tamano:
+  escala_min: 0.25               # límites del multiplicador de arista que se pasa a QuadriFlow
+  escala_max: 4.0
+  tolerancia_presupuesto: 0.05
+  max_iter: 6
+  limite_s: 300
+presupuestos: [2000, 5000, 10000]
+verificador:
+  # los umbrales numéricos se fijan con train (percentil indicado de los mapas ORÁCULO) y se guardan en
+  # config/fase2_verificador.yaml; después no se tocan
+  percentil_umbral: 99.5
+  holgura: 1.25
+calibracion_val:
+  procesos: 12
