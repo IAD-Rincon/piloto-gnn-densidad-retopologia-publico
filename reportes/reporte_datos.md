@@ -286,6 +286,17 @@
 - **Duración:** búsqueda ≈ 50 min; finales ≈ 145 min
 - **Operador:** Claude Code (sesión)
 
+### [2026-10-09 09:00-06:00] Fase 3 (ilustración): Imágenes de comparación para el reporte
+- **Acción:** `python scripts/comparacion_reporte.py` (inferencia con `src/piloto/prediccion.py` y el modelo congelado; renders con `src/blender/render_mapa.py`)
+- **Unidades/tratamientos:** 6 piezas de val elegidas al azar (semilla 7) entre las que tienen remallado UNI a 5,000 quads; por pieza: malla densa, QuadriFlow con densidad uniforme, mapa de la GNN y QuadriFlow con el mapa de la GNN
+- **Equipo y calibración:** CPU; Blender 5.2.0 LTS (Workbench, malla de alambre con modificador Wireframe); métricas v1.0
+- **Condiciones:** n/a
+- **Procedimiento y desviaciones:** Pedido por Iván (2026-10-09) para el reporte; pidió priorizar las mallas de alambre y la resolución. ⚠️ Son piezas de VAL: test_proxy no se abrió. ⚠️ 'Remallador base' = QuadriFlow sin mapa (equivale al mapa UNI). ⚠️ Material ilustrativo: 6 piezas no son una muestra para inferir; las cifras de la Etapa B saldrán de la Fase 4. ⚠️ Primera versión descartada: la malla densa se veía negra y con picos (modificador Wireframe con desplazamiento uniforme sobre triángulos afilados); se rehízo con alambre más fino y sin desplazamiento uniforme.
+- **Resultados crudos:** Paneles de 1,800 × 1,800 px; una figura por pieza de 5,400 × 1,935 px (3 mallas de alambre) y otra de 7,200 × 1,935 px con el mapa; figura conjunta de 3,600 × 7,848 px → `resultados/imagenes/`, `metricas/comparacion_reporte.csv`. La GNN no necesitó respaldo en ninguna de las 6
+- **Fallos y exclusiones:** ninguno
+- **Duración:** ≈ 5 min
+- **Operador:** Claude Code (sesión)
+
 <!-- fin:bitacora -->
 
 ## 2. Datos por fase
@@ -848,6 +859,17 @@ Modelo congelado contra CURV, pieza a pieza en val: diferencia media de ρ = 0.0
 
 Figuras: `analisis/figuras/fase3_rho_por_arquitectura.png`, `analisis/figuras/fase3_residuos.png`.
 
+**[2026-10-09T09:00-06:00] Entrada nueva: piezas de la comparación visual** (val, 5,000 quads; `metricas/comparacion_reporte.csv`; imágenes en `resultados/imagenes/`). Ilustrativo, no inferencial.
+
+| id                                 |   tri_densa |   quads_base |   e95_base |   quads_gnn |   e95_gnn | respaldo_gnn   |
+|:-----------------------------------|------------:|-------------:|-----------:|------------:|----------:|:---------------|
+| xl_3a0c57d5b1e3c320__p0213         |      150812 |    4900.0000 |     0.0188 |        4963 |    0.0029 | False          |
+| xl_056e48c4fb14d290__p0010         |      150376 |    4845.0000 |     0.0007 |        5001 |    0.0006 | False          |
+| xl_3a0c57d5b1e3c320__p0148         |      151112 |    5113.0000 |     0.0362 |        4756 |    0.0012 | False          |
+| ph_fire_hydrant__p0049             |      149988 |    4924.0000 |     0.0014 |        5025 |    0.0010 | False          |
+| ph_modular_pipes_plastic_01__p0001 |      195828 |    5093.0000 |     0.0020 |        4786 |    0.0021 | False          |
+| xl_3a0c57d5b1e3c320__p0153         |      150208 |    5005.0000 |     0.0006 |        5247 |    0.0004 | False          |
+
 <!-- fin:fase3 -->
 
 ### Fase 4: Etapa B
@@ -983,6 +1005,10 @@ Figuras: `analisis/figuras/fase3_rho_por_arquitectura.png`, `analisis/figuras/fa
 | `src/piloto/entrenamiento.py` | Python | 3 | entrenamiento y evaluación | `daa12dd3e9f359919a060b254b3e8783ca2520f7c157cfb49493d944ba41a99c` |
 | `src/piloto/modelos.py` | Python | 3 | arquitecturas | `70b6a1e852df23b6e4a464186bfb4e76d8c6798a5c4b93cb7f3c92a420a01603` |
 | `reportes/fase3_reporte.md` | Markdown | 3 | reporte de la fase | `ff39fb3485934ad492a35b3b082469338abca846487522cd34bee0fabb34662c` |
+| `resultados/imagenes/comparacion_todas.png` | figura | 3 | comparación de 6 piezas (alambre) | `3d6d7bb9230983a1be324faa2fa2cac5bea36f42c54f23414522bae29380b62c` |
+| `metricas/comparacion_reporte.csv` | CSV | 3 | remallado con GNN de las 6 piezas | `8f16b5109c5562f5bfabe27f6b5a0fec41437117dd118742f9dbcbaae6da86ac` |
+| `scripts/comparacion_reporte.py` | Python | 3 | genera las imágenes | `c91efcae12719db662b71f5dac97ba2c974cf220d0bcee8691b0691920e5c710` |
+| `src/piloto/prediccion.py` | Python | 3 | inferencia con el modelo congelado | `b90ac80647fb92c0a89988661914ff2a7008d8c68f036030c5d5b17efb80ab2d` |
 <!-- fin:inventario -->
 
 ## 4. Pendientes y preguntas abiertas

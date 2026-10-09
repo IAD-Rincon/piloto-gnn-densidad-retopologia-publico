@@ -1,7 +1,7 @@
 """Blender (sin interfaz): render de mallas con color por vértice (mapas) o con malla de alambre (resultados).
 
 Uso: blender -b --factory-startup --python src/blender/render_mapa.py -- lista.json
-lista.json: [{"entrada": ply u obj, "salida": png, "modo": "color" | "alambre"}]
+lista.json: [{"entrada": ply u obj, "salida": png, "modo": "color" | "alambre" | "solido", "lado": píxeles}]
 """
 import json
 import sys
@@ -22,6 +22,10 @@ for it in json.load(open(sys.argv[sys.argv.index("--") + 1])):
     sh.light = "STUDIO"
     if it["modo"] == "color":
         sh.color_type = "VERTEX"
+    elif it["modo"] == "solido":
+        sh.color_type = "OBJECT"
+        sh.show_cavity = True
+        ob.color = (0.80, 0.82, 0.86, 1)
     else:
         sh.color_type = "OBJECT"
         ob.color = (0.80, 0.82, 0.86, 1)
@@ -29,7 +33,8 @@ for it in json.load(open(sys.argv[sys.argv.index("--") + 1])):
         al.data = ob.data.copy()
         sc.collection.objects.link(al)
         m = al.modifiers.new("w", "WIREFRAME")
-        m.thickness = 0.0022
+        m.thickness = it.get("grosor", 0.0022)
+        m.use_even_offset = False          # con desplazamiento uniforme, los triángulos muy afilados generan picos
         al.color = (0.05, 0.05, 0.08, 1)
     esq = [ob.matrix_world @ Vector(c) for c in ob.bound_box]
     centro = sum(esq, Vector()) / 8
@@ -40,7 +45,7 @@ for it in json.load(open(sys.argv[sys.argv.index("--") + 1])):
     cam.location = centro + Vector((1.0, -1.3, 0.8)).normalized() * radio * 3.2
     cam.rotation_euler = (centro - cam.location).to_track_quat("-Z", "Y").to_euler()
     cam.data.lens = 60
-    sc.render.resolution_x = sc.render.resolution_y = 420
+    sc.render.resolution_x = sc.render.resolution_y = it.get("lado", 420)
     sc.world = bpy.data.worlds.new("w")
     sc.world.color = (1, 1, 1)
     sc.render.filepath = it["salida"]

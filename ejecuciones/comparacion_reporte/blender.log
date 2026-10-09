@@ -1,0 +1,51 @@
+00:00.896  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_3a0c57d5b1e3c320__p0213_1_sin_retopologia.png'
+00:01.044  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_3a0c57d5b1e3c320__p0213_2_remallador_base.png'
+00:01.177  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_3a0c57d5b1e3c320__p0213_3_mapa_gnn.png'
+00:01.322  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_3a0c57d5b1e3c320__p0213_4_remallador_gnn.png'
+00:01.781  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_056e48c4fb14d290__p0010_1_sin_retopologia.png'
+00:01.929  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_056e48c4fb14d290__p0010_2_remallador_base.png'
+00:02.064  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_056e48c4fb14d290__p0010_3_mapa_gnn.png'
+00:02.218  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_056e48c4fb14d290__p0010_4_remallador_gnn.png'
+00:02.650  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_3a0c57d5b1e3c320__p0148_1_sin_retopologia.png'
+00:02.794  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_3a0c57d5b1e3c320__p0148_2_remallador_base.png'
+00:02.932  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_3a0c57d5b1e3c320__p0148_3_mapa_gnn.png'
+00:03.079  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_3a0c57d5b1e3c320__p0148_4_remallador_gnn.png'
+00:03.499  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/ph_fire_hydrant__p0049_1_sin_retopologia.png'
+00:03.644  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/ph_fire_hydrant__p0049_2_remallador_base.png'
+00:03.780  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/ph_fire_hydrant__p0049_3_mapa_gnn.png'
+00:03.929  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/ph_fire_hydrant__p0049_4_remallador_gnn.png'
+00:04.442  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/ph_modular_pipes_plastic_01__p0001_1_sin_retopologia.png'
+00:04.591  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/ph_modular_pipes_plastic_01__p0001_2_remallador_base.png'
+00:04.733  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/ph_modular_pipes_plastic_01__p0001_3_mapa_gnn.png'
+00:04.884  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/ph_modular_pipes_plastic_01__p0001_4_remallador_gnn.png'
+00:05.301  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_3a0c57d5b1e3c320__p0153_1_sin_retopologia.png'
+00:05.449  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_3a0c57d5b1e3c320__p0153_2_remallador_base.png'
+00:05.590  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_3a0c57d5b1e3c320__p0153_3_mapa_gnn.png'
+00:05.739  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_3a0c57d5b1e3c320__p0153_4_remallador_gnn.png'
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+PLY import of 'xl_3a0c57d5b1e3c320__p0213.ply' took 6.76 ms
+OBJ import of 'xl_3a0c57d5b1e3c320__p0213.obj' took 1.45 ms
+PLY import of 'xl_3a0c57d5b1e3c320__p0213_mapa.ply' took 3.81 ms
+OBJ import of 'xl_3a0c57d5b1e3c320__p0213.obj' took 1.56 ms
+PLY import of 'xl_056e48c4fb14d290__p0010.ply' took 6.08 ms
+OBJ import of 'xl_056e48c4fb14d290__p0010.obj' took 1.65 ms
+PLY import of 'xl_056e48c4fb14d290__p0010_mapa.ply' took 3.97 ms
+OBJ import of 'xl_056e48c4fb14d290__p0010.obj' took 1.68 ms
+PLY import of 'xl_3a0c57d5b1e3c320__p0148.ply' took 6.17 ms
+OBJ import of 'xl_3a0c57d5b1e3c320__p0148.obj' took 1.58 ms
+PLY import of 'xl_3a0c57d5b1e3c320__p0148_mapa.ply' took 3.88 ms
+OBJ import of 'xl_3a0c57d5b1e3c320__p0148.obj' took 1.46 ms
+PLY import of 'ph_fire_hydrant__p0049.ply' took 5.94 ms
+OBJ import of 'ph_fire_hydrant__p0049.obj' took 1.55 ms
+PLY import of 'ph_fire_hydrant__p0049_mapa.ply' took 3.95 ms
+OBJ import of 'ph_fire_hydrant__p0049.obj' took 1.52 ms
+PLY import of 'ph_modular_pipes_plastic_01__p0001.ply' took 7.95 ms
+OBJ import of 'ph_modular_pipes_plastic_01__p0001.obj' took 1.47 ms
+PLY import of 'ph_modular_pipes_plastic_01__p0001_mapa.ply' took 3.94 ms
+OBJ import of 'ph_modular_pipes_plastic_01__p0001.obj' took 1.58 ms
+PLY import of 'xl_3a0c57d5b1e3c320__p0153.ply' took 6.00 ms
+OBJ import of 'xl_3a0c57d5b1e3c320__p0153.obj' took 1.50 ms
+PLY import of 'xl_3a0c57d5b1e3c320__p0153_mapa.ply' took 3.74 ms
+OBJ import of 'xl_3a0c57d5b1e3c320__p0153.obj' took 1.60 ms
+
+Blender quit
