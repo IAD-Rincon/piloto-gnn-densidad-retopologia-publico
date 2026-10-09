@@ -1,0 +1,5 @@
+busqueda_MLP_lr0.001_w128: rho 0.4104 mae 0.5200 época 35 183 s
+busqueda_GAT_lr0.001_w64: rho 0.5499 mae 0.4475 época 35 779 s
+busqueda_GCN_lr0.003_w128: rho 0.5232 mae 0.4637 época 35 618 s
+busqueda_SAGE_lr0.003_w64: rho 0.5581 mae 0.4391 época 40 336 s
+busqueda_GAT_lr0.003_w64: rho 0.5587 mae 0.4331 época 40 779 s
