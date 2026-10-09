@@ -308,6 +308,17 @@
 - **Duración:** ≈ 3 min
 - **Operador:** Claude Code (sesión)
 
+### [2026-10-09 09:07-06:00] Fase 0–3: Carpeta reporte/ con el material para el reporte
+- **Acción:** Copia de documentos, figuras, imágenes y tablas clave a `reporte/`; índice en `reporte/LEEME.md`
+- **Unidades/tratamientos:** 9 documentos, 9 figuras, 20 figuras de comparación + 33 paneles, 34 tablas
+- **Equipo y calibración:** n/a
+- **Condiciones:** n/a
+- **Procedimiento y desviaciones:** Pedido por Iván (2026-10-09). ⚠️ Son copias del estado en el commit `6ecafb2`; no se actualizan solas. En los documentos copiados solo se cambió la ruta de las figuras (`../analisis/figuras/` → `../figuras/`). La copia de este reporte de datos en `reporte/documentos/` no incluye esta entrada.
+- **Resultados crudos:** `reporte/` (292 MB, casi todo imágenes)
+- **Fallos y exclusiones:** ninguno
+- **Duración:** n/a
+- **Operador:** Claude Code (sesión)
+
 <!-- fin:bitacora -->
 
 ## 2. Datos por fase
@@ -1052,6 +1063,7 @@ Figuras: `analisis/figuras/fase3_rho_por_arquitectura.png`, `analisis/figuras/fa
 | `resultados/imagenes/remalladores_todas.png` | figura | 3 | 4 remalladores × 6 piezas | `bb9522ac253629e8a5e67c8172354088c6c5bb1977a0de1145ce4ecc4e7e9b64` |
 | `metricas/comparacion_remalladores.csv` | CSV | 3 | métricas de la comparación | `2e217bd6e10fff6024224ae87bcd416ad51468a504b9d6e744b441b5523fc9b3` |
 | `scripts/comparacion_remalladores.py` | Python | 3 | genera las imágenes | `21cb2cf28057ec3e2996843195c952a2e3416ae2eda532fe6dc815e032ddab9c` |
+| `reporte/LEEME.md` | Markdown | 0–3 | índice del material para el reporte | `708491f3efbe291370414f0fd1415d97b456bed064c4cf8c6ee7045a03b67a25` |
 <!-- fin:inventario -->
 
 ## 4. Pendientes y preguntas abiertas

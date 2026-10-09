@@ -1,0 +1,25 @@
+id,remallador,caras,prop_quads,iteraciones,e95,valida,segundos,fallo
+xl_3a0c57d5b1e3c320__p0213,triangulos_cgal,9914.0,0.0,2.0,0.0035671164961397356,True,3.848690625047311,
+xl_056e48c4fb14d290__p0010,triangulos_cgal,9984.0,0.0,2.0,0.0006196172004502952,True,3.399988624965772,
+xl_3a0c57d5b1e3c320__p0148,triangulos_cgal,9844.0,0.0,2.0,0.0033781703184757707,True,3.984387499978766,
+ph_fire_hydrant__p0049,triangulos_cgal,9922.0,0.0,2.0,0.0017995580759915487,True,7.116783124976791,
+ph_modular_pipes_plastic_01__p0001,triangulos_cgal,10002.0,0.0,2.0,0.003216243806483762,True,4.919170917011797,
+xl_3a0c57d5b1e3c320__p0153,triangulos_cgal,9994.0,0.0,2.0,0.0005045309240480261,True,3.407325500040315,
+xl_3a0c57d5b1e3c320__p0213,quads_gmsh,,,,,,,Wrong topology of boundary mesh for parametrization
+xl_056e48c4fb14d290__p0010,quads_gmsh,5266.0,0.9992404101785036,,0.0028015591757541473,True,,
+xl_3a0c57d5b1e3c320__p0148,quads_gmsh,,,,,,,Wrong topology of boundary mesh for parametrization
+ph_fire_hydrant__p0049,quads_gmsh,,,,,,,1D mesh cannot be divided by 2
+ph_modular_pipes_plastic_01__p0001,quads_gmsh,5603.0,0.9996430483669463,,0.008134699863221836,True,,
+xl_3a0c57d5b1e3c320__p0153,quads_gmsh,5807.0,0.998966764250043,,0.0021691396399478756,True,,
+xl_3a0c57d5b1e3c320__p0213,quadriflow_base,4900.0,1.0,,0.0188446849205421,True,,
+xl_056e48c4fb14d290__p0010,quadriflow_base,4845.0,1.0,,0.0007264468504597,True,,
+xl_3a0c57d5b1e3c320__p0148,quadriflow_base,5113.0,1.0,,0.0361938369193648,True,,
+ph_fire_hydrant__p0049,quadriflow_base,4924.0,1.0,,0.001439086857887,True,,
+ph_modular_pipes_plastic_01__p0001,quadriflow_base,5093.0,1.0,,0.0020442777501666,True,,
+xl_3a0c57d5b1e3c320__p0153,quadriflow_base,5005.0,1.0,,0.0005766430400844,True,,
+xl_3a0c57d5b1e3c320__p0213,quadriflow_gnn,4963.0,1.0,,0.0029118891501765,True,,
+xl_056e48c4fb14d290__p0010,quadriflow_gnn,5001.0,1.0,,0.000561726109673,True,,
+xl_3a0c57d5b1e3c320__p0148,quadriflow_gnn,4756.0,1.0,,0.0011744673766549,True,,
+ph_fire_hydrant__p0049,quadriflow_gnn,5025.0,1.0,,0.0010073152394246,True,,
+ph_modular_pipes_plastic_01__p0001,quadriflow_gnn,4786.0,1.0,,0.0020977200090608,True,,
+xl_3a0c57d5b1e3c320__p0153,quadriflow_gnn,5247.0,1.0,,0.0003993288638124,True,,

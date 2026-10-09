@@ -1,0 +1,137 @@
+{
+ "filtros": {
+  "proporcion_quads_min": 0.8,
+  "caras_min": 1000,
+  "caras_max": 30000,
+  "umbral_area_principal": 0.75,
+  "tol_e95_reparacion": 0.0001
+ },
+ "por_fuente": {
+  "human_base_meshes": {
+   "n": 382,
+   "errores": 0,
+   "pasan_todo": 11,
+   "rendimiento": 0.028795811518324606,
+   "ic95_wilson": [
+    0.016153775093132844,
+    0.0508205176634758
+   ],
+   "motivos_rechazo": {
+    "número de caras": 364,
+    "área de la componente principal": 5,
+    "no manifold ni reparable sin cambiar la forma": 2
+   },
+   "prop_quads_cuantiles": {
+    "0.0": 0.8182,
+    "0.25": 1.0,
+    "0.5": 1.0,
+    "0.75": 1.0,
+    "1.0": 1.0
+   },
+   "prop_quads_mayor_0.8": 382,
+   "area_principal_cuantiles": {
+    "0.0": 0.1726,
+    "0.25": 1.0,
+    "0.5": 1.0,
+    "0.75": 1.0,
+    "1.0": 1.0
+   },
+   "area_principal_ok": 377,
+   "caras_principal_cuantiles": {
+    "0.0": 32.0,
+    "0.25": 64.0,
+    "0.5": 84.0,
+    "0.75": 179.0,
+    "1.0": 12500.0
+   },
+   "caras_en_rango": 11,
+   "reparacion_aceptada": 380,
+   "con_modificadores": 355
+  },
+  "objaverse_xl_github": {
+   "n": 47,
+   "errores": 1,
+   "pasan_todo": 3,
+   "rendimiento": 0.06382978723404255,
+   "ic95_wilson": [
+    0.021945385205433238,
+    0.17162614183124436
+   ],
+   "motivos_rechazo": {
+    "proporción de quads": 22,
+    "área de la componente principal": 17,
+    "número de caras": 3,
+    "error de lectura": 1,
+    "no manifold ni reparable sin cambiar la forma": 1
+   },
+   "prop_quads_cuantiles": {
+    "0.0": 0.0,
+    "0.25": 0.0,
+    "0.5": 0.0,
+    "0.75": 0.8952,
+    "1.0": 1.0
+   },
+   "prop_quads_mayor_0.8": 13,
+   "area_principal_cuantiles": {
+    "0.0": 0.0582,
+    "0.25": 0.5073,
+    "0.5": 0.9908,
+    "0.75": 1.0,
+    "1.0": 1.0
+   },
+   "area_principal_ok": 29,
+   "caras_principal_cuantiles": {
+    "0.0": 2.0,
+    "0.25": 65.0,
+    "0.5": 170.0,
+    "0.75": 2715.75,
+    "1.0": 53248.0
+   },
+   "caras_en_rango": 15,
+   "reparacion_aceptada": 45,
+   "con_modificadores": 3
+  },
+  "polyhaven": {
+   "n": 509,
+   "errores": 0,
+   "pasan_todo": 71,
+   "rendimiento": 0.13948919449901767,
+   "ic95_wilson": [
+    0.11208319822850332,
+    0.17229603108744196
+   ],
+   "motivos_rechazo": {
+    "área de la componente principal": 342,
+    "proporción de quads": 72,
+    "número de caras": 20,
+    "no manifold ni reparable sin cambiar la forma": 4
+   },
+   "prop_quads_cuantiles": {
+    "0.0": 0.0,
+    "0.25": 0.6905,
+    "0.5": 0.9229,
+    "0.75": 0.9982,
+    "1.0": 1.0
+   },
+   "prop_quads_mayor_0.8": 340,
+   "area_principal_cuantiles": {
+    "0.0": 0.0004,
+    "0.25": 0.242,
+    "0.5": 0.5186,
+    "0.75": 0.926,
+    "1.0": 1.0
+   },
+   "area_principal_ok": 167,
+   "caras_principal_cuantiles": {
+    "0.0": 1.0,
+    "0.25": 338.0,
+    "0.5": 1056.0,
+    "0.75": 2828.0,
+    "1.0": 1515855.0
+   },
+   "caras_en_rango": 234,
+   "reparacion_aceptada": 489,
+   "con_modificadores": 256
+  }
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "piezas": 569,
+ "grupos": 126,
+ "grupos_solo_procedencia": 159,
+ "pares_casi_duplicados": 1449,
+ "piezas_en_algun_par_duplicado": 269,
+ "grupos_fusionados_por_duplicados": 33,
+ "tamano_grupo": {
+  "max": 229,
+  "mediana": 1.0,
+  "de_1": 74
+ },
+ "grupos_en_mas_de_una_particion": 0,
+ "por_particion": {
+  "train": {
+   "piezas": 397,
+   "grupos": 86,
+   "fraccion": 0.6977152899824253,
+   "por_fuente": {
+    "polyhaven": 205,
+    "objaverse_xl_github": 184,
+    "human_base_meshes": 8
+   },
+   "caras_mediana": 1855.0,
+   "prop_quads_media": 0.9786934636229438,
+   "e95_densa_artista_mediana": 0.0010042295120805
+  },
+  "val": {
+   "piezas": 86,
+   "grupos": 20,
+   "fraccion": 0.15114235500878734,
+   "por_fuente": {
+    "objaverse_xl_github": 48,
+    "polyhaven": 38
+   },
+   "caras_mediana": 1710.5,
+   "prop_quads_media": 0.9746582491647358,
+   "e95_densa_artista_mediana": 0.00164885205705245
+  },
+  "test_proxy": {
+   "piezas": 86,
+   "grupos": 20,
+   "fraccion": 0.15114235500878734,
+   "por_fuente": {
+    "objaverse_xl_github": 47,
+    "polyhaven": 39
+   },
+   "caras_mediana": 1778.5,
+   "prop_quads_media": 0.9790246567386508,
+   "e95_densa_artista_mediana": 0.00105627607098265
+  }
+ },
+ "licencias": {
+  "CC0": 290,
+  "MIT License": 199,
+  "Creative Commons - Attribution": 34,
+  "Apache License 2.0": 27,
+  "Creative Commons Zero v1.0 Universal": 15,
+  "The Unlicense": 2,
+  "BSD 3-Clause \"New\" or \"Revised\" License": 2
+ },
+ "fuentes": {
+  "polyhaven": 282,
+  "objaverse_xl_github": 279,
+  "human_base_meshes": 8
+ }
+}
