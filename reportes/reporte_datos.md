@@ -21,6 +21,8 @@
 
 - **Commit Fase 1 (conjunto de piezas, densas, particiones):** `f0d1bbd`
 
+- **Commit exploración E-008 (quads con Gmsh):** `9719478`. Paquete añadido: gmsh 4.x (pip).
+
 <!-- fin:entorno -->
 
 ## 1. Bitácora cronológica
@@ -199,6 +201,17 @@
 - **Resultados crudos:** CV de E95 con N = 100,000: 0.311 %, 0.309 %, 0.628 % (máx. 0.628 %); con N = 10,000: máx. 1.106 %. Sesgo con 100k respecto a 500k: máx. abs. 0.077 % → `metricas/fase1_repetibilidad_reales_resumen.csv`
 - **Fallos y exclusiones:** ninguno; el CV con N = 100,000 no supera 1 % en ninguna malla
 - **Duración:** ≈ 30 s
+- **Operador:** Claude Code (sesión)
+
+### [2026-10-08 21:45-06:00] Fase 2 (exploración E-008): Remallador en quads guiado por campo de tamaño (Gmsh)
+- **Acción:** `src/piloto/remallado_quads.py`; pruebas en `ejecuciones/explora_quads/` (`prueba_esfera.py`, `prueba_reales.py`, `variantes.py`), cada corrida en un proceso con límite de tiempo
+- **Unidades/tratamientos:** Esfera de prueba con gradiente de tamaño; 8 piezas de train (3 Poly Haven, 3 Objaverse-XL, 2 HBM; semilla 5) × 2 campos (uniforme y gradiente 1:3) con presupuesto 5,000; entrada: malla densa decimada con QEM a 40,000 triángulos
+- **Equipo y calibración:** CPU, 1 hilo; gmsh (pip); Frontal-Delaunay para quads (Mesh.Algorithm 8) + recombinación Blossom full-quad (3); campo de tamaño por vértice como PostView de fondo
+- **Condiciones:** exploración; no forma parte del diseño
+- **Procedimiento y desviaciones:** ⚠️ Cambio de alcance pedido por Iván (2026-10-08): 'Vámonos directo con los quads'. El protocolo usa `remesh_sizing` (triángulos); esto es una exploración de factibilidad, sin enmienda adoptada todavía. ⚠️ Con `General.NumThreads` > 1 el mallado 1D de Gmsh se queda colgado (dos corridas de 10 min perdidas); se usa 1 hilo. ⚠️ El presupuesto se fijó con h = √(área/presupuesto) sin calibrar (sin bisección). ⚠️ El algoritmo quasi-estructurado de Gmsh (11) no siguió el gradiente en la esfera (aristas 0.046 vs 0.058 para h de 0.04 a 0.20). ⚠️ La prueba de variantes sobre las 4 piezas fallidas se interrumpió a la mitad por tiempo (6 de 16 corridas).
+- **Resultados crudos:** Esfera: 1,780 quads, 0 triángulos, mediana de arista 0.054 (zona fina) y 0.196 (zona gruesa), 0.3 s. Piezas reales: 4 de 8 remalladas con ambos campos (8 de 16 corridas): proporción de quads 0.991–1.000; 1 componente, 0 aristas no manifold, 0 de borde en las 8; E95 vs densa 0.0008–0.0103; error de presupuesto -10 % a 86 %; razón de arista zona gruesa/fina con gradiente 1.87–2.00; 0.9–4.4 s → `metricas/explora_quads_gmsh.csv`, `metricas/explora_quads_gmsh_variantes.csv`
+- **Fallos y exclusiones:** 4 de 8 piezas fallan con la configuración base: 3 por 'Wrong topology of boundary mesh for parametrization' y 1 por '1D mesh cannot be divided by 2'. En las variantes probadas (ángulo 180°, recombinación 1) dos de ellas producen malla, con 1–2 aristas no manifold, triángulos residuales y 10–22 s
+- **Duración:** ≈ 45 min, incluidos ≈ 20 min de corridas colgadas
 - **Operador:** Claude Code (sesión)
 
 <!-- fin:bitacora -->
@@ -544,6 +557,38 @@ Render de inspección (5 usables y 5 excluidas, semilla 2): `analisis/figuras/fa
 
 ### Fase 2: Etiquetas y mapas
 
+**[2026-10-08T21:45-06:00] Exploración E-008: remallado en quads con Gmsh** (`metricas/explora_quads_gmsh.csv`). Presupuesto 5,000 caras; `arista_baja`/`arista_alta` = mediana de arista en el cuarto de la pieza con h menor/mayor (en campo uniforme deben coincidir).
+
+| id                                  | campo     |   quads |   tris |   error_presupuesto |   componentes |   no_manifold |   e95_vs_densa |   aspecto_q50 |   aspecto_q95 |   arista_baja |   arista_alta |   segundos | fallo                                               |
+|:------------------------------------|:----------|--------:|-------:|--------------------:|--------------:|--------------:|---------------:|--------------:|--------------:|--------------:|--------------:|-----------:|:----------------------------------------------------|
+| ph_wine_bottles_01__p0017           | uniforme  |    4505 |      2 |             -0.0986 |             1 |             0 |      0.008781  |         1.651 |         3.229 |      0.01519  |      0.0127   |     0.9244 | nan                                                 |
+| ph_wine_bottles_01__p0017           | gradiente |    9318 |      4 |              0.8644 |             1 |             0 |      0.002866  |         1.465 |         2.706 |      0.008799 |      0.01763  |     0.9703 | nan                                                 |
+| xl_0f391faa36d823ed__p0025          | uniforme  |    7188 |     20 |              0.4416 |             1 |             0 |      0.006509  |         1.624 |         3.102 |      0.01646  |      0.01606  |     1.184  | nan                                                 |
+| xl_0f391faa36d823ed__p0025          | gradiente |    8678 |     28 |              0.7412 |             1 |             0 |      0.01031   |         1.572 |         2.938 |      0.0109   |      0.02034  |     1.463  | nan                                                 |
+| xl_00dc494274cf0ae8__p0004          | uniforme  |    7079 |     62 |              0.4282 |             1 |             0 |      0.0008302 |         1.374 |         2.58  |      0.004758 |      0.00474  |     4.403  | nan                                                 |
+| xl_00dc494274cf0ae8__p0004          | gradiente |    8921 |     70 |              0.7982 |             1 |             0 |      0.001081  |         1.309 |         2.499 |      0.00311  |      0.006121 |     3.83   | nan                                                 |
+| hbm_Skull___Realistic__p0001        | uniforme  |    6275 |     10 |              0.257  |             1 |             0 |      0.003011  |         1.486 |         2.808 |      0.01071  |      0.01019  |     0.9589 | nan                                                 |
+| hbm_Skull___Realistic__p0001        | gradiente |    8322 |      8 |              0.666  |             1 |             0 |      0.004431  |         1.456 |         2.863 |      0.006782 |      0.01348  |     0.9793 | nan                                                 |
+| ph_security_camera_02__p0016        | uniforme  |     nan |    nan |            nan      |           nan |           nan |    nan         |       nan     |       nan     |    nan        |    nan        |   nan      | Wrong topology of boundary mesh for parametrization |
+| ph_security_camera_02__p0016        | gradiente |     nan |    nan |            nan      |           nan |           nan |    nan         |       nan     |       nan     |    nan        |    nan        |   nan      | Wrong topology of boundary mesh for parametrization |
+| ph_book_encyclopedia_set_01__p0022  | uniforme  |     nan |    nan |            nan      |           nan |           nan |    nan         |       nan     |       nan     |    nan        |    nan        |   nan      | 1D mesh cannot be divided by 2                      |
+| ph_book_encyclopedia_set_01__p0022  | gradiente |     nan |    nan |            nan      |           nan |           nan |    nan         |       nan     |       nan     |    nan        |    nan        |   nan      | 1D mesh cannot be divided by 2                      |
+| xl_b517c313ab826a8d__p0008          | uniforme  |     nan |    nan |            nan      |           nan |           nan |    nan         |       nan     |       nan     |    nan        |    nan        |   nan      | Wrong topology of boundary mesh for parametrization |
+| xl_b517c313ab826a8d__p0008          | gradiente |     nan |    nan |            nan      |           nan |           nan |    nan         |       nan     |       nan     |    nan        |    nan        |   nan      | Wrong topology of boundary mesh for parametrization |
+| hbm_GEO_body_female_stylized__p0000 | uniforme  |     nan |    nan |            nan      |           nan |           nan |    nan         |       nan     |       nan     |    nan        |    nan        |   nan      | Wrong topology of boundary mesh for parametrization |
+| hbm_GEO_body_female_stylized__p0000 | gradiente |     nan |    nan |            nan      |           nan |           nan |    nan         |       nan     |       nan     |    nan        |    nan        |   nan      | Wrong topology of boundary mesh for parametrization |
+
+Variantes sobre piezas fallidas (`metricas/explora_quads_gmsh_variantes.csv`):
+
+| id                                 |   ángulo de clasificación (°) |   recombinación | resultado                                                        |
+|:-----------------------------------|------------------------------:|----------------:|:-----------------------------------------------------------------|
+| ph_security_camera_02__p0016       |                           180 |               3 | fallo: 1D mesh cannot be divided by 2                            |
+| ph_security_camera_02__p0016       |                           180 |               1 | 6,438 quads + 768 tris; 1 arista no manifold; E95 0.0036; 21.7 s |
+| ph_security_camera_02__p0016       |                            20 |               1 | fallo: wrong topology                                            |
+| ph_security_camera_02__p0016       |                            40 |               1 | fallo: wrong topology                                            |
+| ph_book_encyclopedia_set_01__p0022 |                           180 |               3 | 7,709 quads + 34 tris; 2 aristas no manifold; E95 0.0522; 9.9 s  |
+| ph_book_encyclopedia_set_01__p0022 |                           180 |               1 | 6,213 quads + 340 tris; 1 arista no manifold; E95 0.0109; 19.4 s |
+
 <!-- fin:fase2 -->
 
 ### Fase 3: Etapa A
@@ -642,6 +687,9 @@ Render de inspección (5 usables y 5 excluidas, semilla 2): `analisis/figuras/fa
 | `src/piloto/grupos.py` | Python | 1 | grupos y particiones | `8bf62b4d226386f9d04202c04d28580d6eead74e4c7c967d36e256c2a1950eb3` |
 | `src/blender/malla_densa.py` | Python (Blender) | 1 | Catmull-Clark + vóxeles | `7a5ffa777eb121787be59cf305b82e404c702d185b9b6c6fff92fde0cf82d327` |
 | `reportes/fase1_reporte.md` | Markdown | 1 | reporte de la fase | `499b49e3f48a6cd366eaf00e028762e6903b1e9ad94a25bb89948916055761fd` |
+| `src/piloto/remallado_quads.py` | Python | 2 (E-008) | remallado en quads con Gmsh | `4057d5196d27fa33722da720dac98cf66a33958ed61ed98bd14883cac13b8234` |
+| `metricas/explora_quads_gmsh.csv` | CSV | 2 (E-008) | exploración en 8 piezas | `4d07c71baed494679b6f1fa123f598085a29b74e3c8d5e33682f0cf5783f6ec2` |
+| `metricas/explora_quads_gmsh_variantes.csv` | CSV | 2 (E-008) | variantes en piezas fallidas | `203f4ebbefee88ff511c4c01617bde9069e50b00c00553c13887ff72ac8a0b90` |
 <!-- fin:inventario -->
 
 ## 4. Pendientes y preguntas abiertas
@@ -678,5 +726,8 @@ Render de inspección (5 usables y 5 excluidas, semilla 2): `analisis/figuras/fa
 - [2026-10-08T20:14-06:00] **Nuevo:** `test_proxy` y `val` tienen 86 piezas en 20 grupos cada uno; la unidad independiente para el análisis es el grupo. Decidir si se amplía la descarga de Objaverse-XL (solo se usó 1 tanda de 3,000) antes de la Fase 2.
 - [2026-10-08T20:14-06:00] **Nuevo:** el umbral de casi-duplicados (D2, L1 < 0.03) marca 269 de 569 piezas; es conservador contra fugas pero puede estar uniendo formas simples distintas.
 - [2026-10-08T20:14-06:00] **Sigue abierto:** `test_real` sin pares (0 de 10–12); etapa de quads del resultado final (el remallador produce triángulos); aplicar o no los modificadores de subdivisión de los originales.
+
+- [2026-10-08T21:45-06:00] **Nuevo (E-008, sin adoptar):** remallador en quads. Gmsh sigue el campo de tamaño y da ≥ 99 % de quads, pero falla en 4 de 8 piezas reales. Requiere decisión de Iván: aceptar esa tasa de fallo como 'medición no disponible', invertir en robustez, o probar otro remallador (p. ej. QuadriFlow modificado).
+- [2026-10-08T21:45-06:00] **Nuevo:** los quads de Gmsh son no estructurados (sin flujo de aristas de artista); falta definir la métrica de calidad de quads para la Etapa B.
 
 <!-- fin:pendientes -->
