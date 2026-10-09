@@ -1,0 +1,7 @@
+id,ángulo de clasificación (°),recombinación,resultado
+ph_security_camera_02__p0016,180,3,fallo: 1D mesh cannot be divided by 2
+ph_security_camera_02__p0016,180,1,"6,438 quads + 768 tris; 1 arista no manifold; E95 0.0036; 21.7 s"
+ph_security_camera_02__p0016,20,1,fallo: wrong topology
+ph_security_camera_02__p0016,40,1,fallo: wrong topology
+ph_book_encyclopedia_set_01__p0022,180,3,"7,709 quads + 34 tris; 2 aristas no manifold; E95 0.0522; 9.9 s"
+ph_book_encyclopedia_set_01__p0022,180,1,"6,213 quads + 340 tris; 1 arista no manifold; E95 0.0109; 19.4 s"
