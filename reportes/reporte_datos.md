@@ -179,6 +179,28 @@
 - **Duración:** 179 s
 - **Operador:** Claude Code (sesión)
 
+### [2026-10-08 20:14-06:00] Fase 1: Mallas densas, grupos y particiones
+- **Acción:** `python scripts/fase1_densa.py` (prueba con 16 y luego completo; log `ejecuciones/fase1_densa_log.txt`); `python scripts/fase1_grupos_particiones.py` con `config/fase1_densa.yaml`
+- **Unidades/tratamientos:** 862 piezas aceptadas → 569 usables → 126 grupos → train/val/test_proxy
+- **Equipo y calibración:** Blender 5.2.0 LTS (8 procesos, `--factory-startup`); métricas v1.0, N = 100,000, semilla 0
+- **Condiciones:** n/a
+- **Procedimiento y desviaciones:** Por pieza: normalizar (caja centrada, diagonal 1) → Catmull-Clark ×2 → remallado por vóxeles con ajuste del tamaño de vóxel hasta 100k–200k triángulos (objetivo 150k) → triangular → E95 contra la malla del artista. ⚠️ Umbrales fijados por Claude Code en YAML antes de correr: E95 densa-artista ≤ 0.02 y densa de una sola componente. ⚠️ Antes de calcular grupos se cambiaron en YAML `descriptor_muestras` (20,000 → 1,000,000) y `umbral_casi_duplicado` (0.02 → 0.03) por el ruido de muestreo del histograma D2; ningún resultado se había calculado con los valores anteriores. ⚠️ El agrupamiento por autor encadena a los autores de Poly Haven en un grupo de 229 piezas, asignado a train. ⚠️ La Catmull-Clark redondea aristas vivas: la malla densa es la superficie subdividida, no la malla del artista. ⚠️ El script que anexa estas entradas falló a la mitad en su primera ejecución (error al tabular exclusiones): la entrada de bitácora anterior y la línea de commit ya estaban anexadas; el resto se anexó en una segunda ejecución y `reportes/fase1_reporte.md` se regeneró completo.
+- **Resultados crudos:** Usables 569/862; E95 densa-artista de las usables: mediana 0.0011, máx. 0.0157; particiones 397/86/86 piezas en 86/20/20 grupos; no-fuga verificada (0 grupos repartidos) → `grupos/piezas_densas.csv`, `grupos/identidad.csv`, `particiones/*.csv`, `metricas/fase1_particiones_resumen.json`
+- **Fallos y exclusiones:** Exclusiones: {'la densa no tiene una sola componente': 259, 'E95 densa-artista sobre el umbral': 31, 'triángulos fuera de rango': 3}. De las 293 excluidas, 257 son piezas abiertas (con aristas de borde)
+- **Duración:** 134 s (densas) + ≈ 1 min (grupos)
+- **Operador:** Claude Code (sesión)
+
+### [2026-10-08 20:14-06:00] Fase 1 (C6): Repetibilidad de E95 con mallas reales
+- **Acción:** `python scripts/fase1_repetibilidad_reales.py`
+- **Unidades/tratamientos:** 3 piezas de train (la de mayor fracción de aristas vivas de cada fuente) × N ∈ {10k, 100k, 500k} × 10 semillas = 90 mediciones
+- **Equipo y calibración:** CPU; métricas v1.0; pymeshlab (QEM)
+- **Condiciones:** n/a
+- **Procedimiento y desviaciones:** ⚠️ La selección pedida en C6 ('estilos distintos, partes delgadas o aristas vivas') se operacionalizó como: una pieza por fuente, la de mayor fracción de aristas con diedro > 60° en la malla del artista. ⚠️ C5 (segundo lote de 50 de Objaverse++) no se ejecutó: quedó sin objeto al cambiar de fuente (E-006).
+- **Resultados crudos:** CV de E95 con N = 100,000: 0.311 %, 0.309 %, 0.628 % (máx. 0.628 %); con N = 10,000: máx. 1.106 %. Sesgo con 100k respecto a 500k: máx. abs. 0.077 % → `metricas/fase1_repetibilidad_reales_resumen.csv`
+- **Fallos y exclusiones:** ninguno; el CV con N = 100,000 no supera 1 % en ninguna malla
+- **Duración:** ≈ 30 s
+- **Operador:** Claude Code (sesión)
+
 <!-- fin:bitacora -->
 
 ## 2. Datos por fase
@@ -427,6 +449,97 @@ Estimación para Objaverse-XL/GitHub a partir del rendimiento del lote (3/47; ta
 
 Variante informativa, Poly Haven por objeto (`metricas/fase1_polyhaven_por_objeto.csv`): 211 de 2640 objetos pasan, repartidos en 117 de 509 activos.
 
+**[2026-10-08T20:14-06:00] Entrada nueva: conjunto final de la Fase 1** (reporte de fase: `reportes/fase1_reporte.md`; diccionario: `documentacion/diccionario_datos.md`).
+
+Unidad: **pieza** (componente conexa; enmienda E-007). Fuentes: Poly Haven, Human Base Meshes y Objaverse-XL/GitHub (enmienda E-006). Las mallas se leen sin triangular.
+
+**Embudo** (`metricas/fase1_piezas_archivos.csv`, `grupos/piezas.csv`, `grupos/piezas_densas.csv`):
+
+| filtro                                                                |      n |
+|:----------------------------------------------------------------------|-------:|
+| Archivos procesados (Poly Haven 509 + HBM 382 objetos + Objaverse-XL) |   3750 |
+| Componentes conexas (piezas candidatas)                               | 852668 |
+| con caras en [1,000, 30,000]                                          |   2434 |
+| y quads/caras > 0.8                                                   |   1037 |
+| y manifold sin reparar (piezas aceptadas)                             |    862 |
+| y malla densa en 100k–200k triángulos                                 |    859 |
+| y E95 densa-artista ≤ 0.02                                            |    828 |
+| y malla densa de una sola componente (piezas usables)                 |    569 |
+
+Por fuente (piezas con caras en rango → aceptadas → usables):
+
+| fuente              |   en_rango |   aceptadas |   archivos_con_aceptadas |   usables |
+|:--------------------|-----------:|------------:|-------------------------:|----------:|
+| human_base_meshes   |         13 |          13 |                       11 |         8 |
+| objaverse_xl_github |       1781 |         444 |                      148 |       279 |
+| polyhaven           |        640 |         405 |                      194 |       282 |
+
+Descarga de Objaverse-XL (`grupos/xl_descargas.csv`): 3,000 archivos intentados en orden fijo (semilla 4) de un pool de 286,180; estados: {'ok': 2818, 'fallo: HTTP 404': 130, 'ya presente': 47, 'fallo: supera 50 MB': 5}; 2.30 GB; SHA-256 coincide con la anotación en 2865 de 2865 descargados. Se detuvo tras la primera tanda al superar la meta de 500 piezas aceptadas.
+
+**Resultado al generar la malla densa** (`grupos/piezas_densas.csv`, columna `motivo_exclusion`):
+
+| motivo_exclusion                      |   piezas |
+|:--------------------------------------|---------:|
+| usable                                |      569 |
+| la densa no tiene una sola componente |      259 |
+| E95 densa-artista sobre el umbral     |       31 |
+| triángulos fuera de rango             |        3 |
+
+**Descriptivos de las 569 piezas usables** (`grupos/identidad.csv`):
+
+|                       |         mean |          std |          min |           5% |          50% |        95% |          max |
+|:----------------------|-------------:|-------------:|-------------:|-------------:|-------------:|-----------:|-------------:|
+| caras                 | 3140         | 3572         | 1000         | 1053         | 1812         |  1.107e+04 |    2.662e+04 |
+| prop_quads            |    0.9781    |    0.03769   |    0.8055    |    0.8994    |    1         |  1         |    1         |
+| aristas_borde         |   10.43      |   86.35      |    0         |    0         |    0         | 16         | 1736         |
+| tri_densa             |    1.602e+05 |    1.706e+04 |    1.168e+05 |    1.496e+05 |    1.505e+05 |  1.966e+05 |    1.999e+05 |
+| e95_densa_artista     |    0.001635  |    0.002063  |    7.606e-11 |    0.0001447 |    0.001124  |  0.005107  |    0.01574   |
+| chamfer_densa_artista |    0.00052   |    0.0004812 |    2.228e-07 |    4.326e-05 |    0.0003831 |  0.001439  |    0.002783  |
+
+Cerradas (sin aristas de borde): 532; con borde: 37.
+
+**Licencias** (por pieza):
+
+|                                         |   piezas |
+|:----------------------------------------|---------:|
+| CC0                                     |      290 |
+| MIT License                             |      199 |
+| Creative Commons - Attribution          |       34 |
+| Apache License 2.0                      |       27 |
+| Creative Commons Zero v1.0 Universal    |       15 |
+| The Unlicense                           |        2 |
+| BSD 3-Clause "New" or "Revised" License |        2 |
+
+**Grupos de identidad** (`metricas/fase1_particiones_resumen.json`): 126 grupos; 159 si solo se agrupa por archivo y autor; 1449 pares casi-duplicados (D2, L1 < 0.03) que involucran 269 piezas y fusionan 33 grupos. Tamaño de grupo: máximo 229, mediana 1, grupos de una pieza 74.
+
+**Particiones por grupo** (`particiones/train.csv`, `val.csv`, `test_proxy.csv`):
+
+| partición   |   piezas |   grupos |   fracción |   polyhaven |   objaverse_xl_github |   human_base_meshes |   mediana de caras |   prop. quads media |   mediana E95 densa-artista |
+|:------------|---------:|---------:|-----------:|------------:|----------------------:|--------------------:|-------------------:|--------------------:|----------------------------:|
+| train       |      397 |       86 |      0.698 |         205 |                   184 |                   8 |             1855   |               0.979 |                     0.001   |
+| val         |       86 |       20 |      0.151 |          38 |                    48 |                   0 |             1710.5 |               0.975 |                     0.00165 |
+| test_proxy  |       86 |       20 |      0.151 |          39 |                    47 |                   0 |             1778.5 |               0.979 |                     0.00106 |
+
+Verificación de no-fuga: grupos presentes en más de una partición = 0.
+
+**Conjunto real:** `referencias/reales/metadatos.yaml` creado como plantilla; 0 pares registrados.
+
+**Repetibilidad de E95 con mallas reales (C6)** (`metricas/fase1_repetibilidad_reales_resumen.csv`; crudo: `metricas/fase1_repetibilidad_reales.csv`, 90 mediciones). Par: malla densa vs. su decimación QEM al 10 %; 10 semillas por N; sesgo respecto a N = 500,000:
+
+| id                                | fuente              |   n_muestras |   e95_media |    e95_s |   e95_cv_pct |   sesgo_rel_pct |   segundos_media |
+|:----------------------------------|:--------------------|-------------:|------------:|---------:|-------------:|----------------:|-----------------:|
+| hbm_GEO_skeletion_skull__p0001    | human_base_meshes   |        10000 |  1.1026e-04 | 7.66e-07 |        0.695 |           0.238 |            0.084 |
+| hbm_GEO_skeletion_skull__p0001    | human_base_meshes   |       100000 |  1.1009e-04 | 3.42e-07 |        0.311 |           0.077 |            0.126 |
+| hbm_GEO_skeletion_skull__p0001    | human_base_meshes   |       500000 |  1.1000e-04 | 1.54e-07 |        0.140 |           0.000 |            0.300 |
+| ph_hanging_industrial_lamp__p0001 | polyhaven           |        10000 |  1.4035e-04 | 1.55e-06 |        1.106 |           0.783 |            0.090 |
+| ph_hanging_industrial_lamp__p0001 | polyhaven           |       100000 |  1.3932e-04 | 4.31e-07 |        0.309 |           0.046 |            0.134 |
+| ph_hanging_industrial_lamp__p0001 | polyhaven           |       500000 |  1.3926e-04 | 3.23e-07 |        0.232 |           0.000 |            0.325 |
+| xl_1a19b22a55ec910e__p0009        | objaverse_xl_github |        10000 |  3.7162e-04 | 3.47e-06 |        0.933 |           0.464 |            0.112 |
+| xl_1a19b22a55ec910e__p0009        | objaverse_xl_github |       100000 |  3.6972e-04 | 2.32e-06 |        0.628 |          -0.050 |            0.161 |
+| xl_1a19b22a55ec910e__p0009        | objaverse_xl_github |       500000 |  3.6991e-04 | 7.87e-07 |        0.213 |           0.000 |            0.368 |
+
+Render de inspección (5 usables y 5 excluidas, semilla 2): `analisis/figuras/fase1_inspeccion_piezas.png` (lista en `metricas/fase1_inspeccion_piezas.csv`).
+
 <!-- fin:fase1 -->
 
 ### Fase 2: Etiquetas y mapas
@@ -511,6 +624,24 @@ Variante informativa, Poly Haven por objeto (`metricas/fase1_polyhaven_por_objet
 | `scripts/fase1_fuentes_descarga.py` | Python | 1 (E-006) | descarga | `a35ac2c7a85dc50f151544c327a3383002c9fea80496de6118a4f42f34273bb2` |
 | `scripts/fase1_fuentes_analisis.py` | Python | 1 (E-006) | análisis | `73c33697df2a6c4563a5d7b3ee25601b0a391ed28c4cac8dfdab16bc0423c45d` |
 | `originales/polyhaven/assets_api.json` | JSON | 1 (E-006) | respuesta de la API de Poly Haven | `3ef364312ad76ac3b61fd5f4c2ae87015f013a226ec5770e5b1f27ca791e7d0d` |
+| `grupos/identidad.csv` | CSV | 1 | piezas usables: grupo, partición, procedencia, hashes | `4d33fc46bdd1f1692b60f3993b6f89339dba60a9f91616c032b02557303085ae` |
+| `particiones/train.csv` | CSV | 1 | partición train | `635f3644a50690c827f2cecce25486a936aabc61ab07e148332ba86eb5d6067c` |
+| `particiones/val.csv` | CSV | 1 | partición val | `ab0d48590419eedb6b53526ea05a5714bf48a66f633dd1b9ad922aa25a2e5a7f` |
+| `particiones/test_proxy.csv` | CSV | 1 | partición test_proxy | `94a0df11d9ef4d8112731405b2afca95255dfdd88d9b660fb0362fd3f8d62936` |
+| `grupos/piezas.csv` | CSV | 1 | piezas evaluadas | `c21a3b30f132d10ad6e8a4d02fe519538899e553950d28ff8a99d852e1a2f21c` |
+| `grupos/piezas_densas.csv` | CSV | 1 | mallas densas y exclusiones | `2b4cfde275c8592c9e5bcb02686a5c85bf33a629e772a81532e1703b5ec44412` |
+| `grupos/xl_descargas.csv` | CSV | 1 | descargas de Objaverse-XL | `582e27425a37ded74cc36b8fd8cce02d8436b9e7adb8de7712835b27df205d35` |
+| `metricas/fase1_piezas_archivos.csv` | CSV | 1 | conteo de piezas por archivo | `4869bd43b36caa35e5d63511e18c2397cae072218bac4ce5dc90938749c98c91` |
+| `metricas/fase1_particiones_resumen.json` | JSON | 1 | resumen de grupos y particiones | `6d9eb945c03573528cad6c61693afff0416b919f67051a918498bfd56cf91607` |
+| `metricas/fase1_repetibilidad_reales.csv` | CSV | 1 | repetibilidad con mallas reales | `e6d3af2b4786765a648c690a0e9be4a3833532bd0a749eac9dfd58d7c2cd7955` |
+| `metricas/fase1_repetibilidad_reales_resumen.csv` | CSV | 1 | CV y sesgo por malla × N | `d75fd873cd3162b0077815ba0b46e8a5a26596a6fb581cdd6c742a865580ac87` |
+| `config/fase1_densa.yaml` | YAML | 1 | malla densa, grupos y particiones | `f17691d0d94b6d361b2f30678f66602e21af3758eb062307af1eb9eb57ec05f3` |
+| `documentacion/diccionario_datos.md` | Markdown | 1 | diccionario de datos | `8fa31a402fb5e9f2da0f28548d51ee6c355da2de11d4e023ff518b58fc8fd5ba` |
+| `referencias/reales/metadatos.yaml` | YAML | 1 | plantilla del conjunto real | `dd70cdc1a295ccd7a80438ac0655abee5b35cc6b72c4e7e9711ab770e338f9b6` |
+| `analisis/figuras/fase1_inspeccion_piezas.png` | figura | 1 | renders de 5 usables y 5 excluidas | `46e9d3941b1b2e8c04eda653c75362f183fe3efa31c399220a08ac14382c65a4` |
+| `src/piloto/grupos.py` | Python | 1 | grupos y particiones | `8bf62b4d226386f9d04202c04d28580d6eead74e4c7c967d36e256c2a1950eb3` |
+| `src/blender/malla_densa.py` | Python (Blender) | 1 | Catmull-Clark + vóxeles | `7a5ffa777eb121787be59cf305b82e404c702d185b9b6c6fff92fde0cf82d327` |
+| `reportes/fase1_reporte.md` | Markdown | 1 | reporte de la fase | `499b49e3f48a6cd366eaf00e028762e6903b1e9ad94a25bb89948916055761fd` |
 <!-- fin:inventario -->
 
 ## 4. Pendientes y preguntas abiertas
@@ -539,5 +670,13 @@ Variante informativa, Poly Haven por objeto (`metricas/fase1_polyhaven_por_objet
 - [2026-10-08T15:20-06:00] **Resuelto por E-006 (si se aprueba):** el conteo de "caras entre 1k y 30k" se hace sobre caras poligonales reales; el proxy de quads (E-005) deja de ser necesario.
 - [2026-10-08T15:20-06:00] **Sigue abierto:** `umbral_area_principal` (tentativo 0.75). C5 y C6 se rehacen sobre las fuentes nuevas.
 - [2026-10-08T15:20-06:00] **Nuevo:** decidir si los modificadores de subdivisión de Poly Haven / Human Base Meshes se aplican antes de medir (hoy se mide la malla base).
+
+- [2026-10-08T20:14-06:00] **Resuelto (E-006 aprobada para pruebas, E-007):** fuentes con quads y unidad = pieza. Quedan sin efecto: `umbral_area_principal`, proxy de quads (E-005), C5.
+- [2026-10-08T20:14-06:00] **Resuelto (C6):** con N = 100,000 el CV de E95 es < 1 % en las 3 mallas reales; E-001 se mantiene.
+- [2026-10-08T20:14-06:00] **A confirmar por Iván/directores:** licencias permisivas de GitHub (MIT, Apache-2.0, BSD, Unlicense) para la tesis; hoy 230 de 569 piezas dependen de ellas.
+- [2026-10-08T20:14-06:00] **Nuevo:** 259 piezas se excluyen porque el remallado por vóxeles las fragmenta (casi todas abiertas). Decidir si se recuperan (p. ej. conservando la componente mayor) o si el piloto se limita a piezas cerradas.
+- [2026-10-08T20:14-06:00] **Nuevo:** `test_proxy` y `val` tienen 86 piezas en 20 grupos cada uno; la unidad independiente para el análisis es el grupo. Decidir si se amplía la descarga de Objaverse-XL (solo se usó 1 tanda de 3,000) antes de la Fase 2.
+- [2026-10-08T20:14-06:00] **Nuevo:** el umbral de casi-duplicados (D2, L1 < 0.03) marca 269 de 569 piezas; es conservador contra fugas pero puede estar uniendo formas simples distintas.
+- [2026-10-08T20:14-06:00] **Sigue abierto:** `test_real` sin pares (0 de 10–12); etapa de quads del resultado final (el remallador produce triángulos); aplicar o no los modificadores de subdivisión de los originales.
 
 <!-- fin:pendientes -->

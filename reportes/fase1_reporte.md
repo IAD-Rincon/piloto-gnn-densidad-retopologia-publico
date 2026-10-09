@@ -1,6 +1,6 @@
 # Fase 1: datos
 
-Generado: 2026-10-08T20:13-06:00 · commit del código y los datos: `f0d1bbd` · configuración: `config/fase1_fuentes_quads.yaml`, `config/fase1_densa.yaml` · enmiendas: E-003 a E-007 (`documentacion/enmiendas.md`) · diccionario: `documentacion/diccionario_datos.md`
+Generado: 2026-10-08T20:14-06:00 · commit del código y los datos: `f0d1bbd` · configuración: `config/fase1_fuentes_quads.yaml`, `config/fase1_densa.yaml` · enmiendas: E-003 a E-007 (`documentacion/enmiendas.md`) · diccionario: `documentacion/diccionario_datos.md`
 
 Este reporte describe el conjunto final. El recorrido previo (Objaverse 1.0/++, lote de 50, proxy de quads, componente principal) está en `reportes/reporte_datos.md`.
 
@@ -29,10 +29,11 @@ Por fuente (piezas con caras en rango → aceptadas → usables):
 
 Descarga de Objaverse-XL (`grupos/xl_descargas.csv`): 3,000 archivos intentados en orden fijo (semilla 4) de un pool de 286,180; estados: {'ok': 2818, 'fallo: HTTP 404': 130, 'ya presente': 47, 'fallo: supera 50 MB': 5}; 2.30 GB; SHA-256 coincide con la anotación en 2865 de 2865 descargados. Se detuvo tras la primera tanda al superar la meta de 500 piezas aceptadas.
 
-**Exclusiones al generar la malla densa** (`grupos/piezas_densas.csv`, columna `motivo_exclusion`):
+**Resultado al generar la malla densa** (`grupos/piezas_densas.csv`, columna `motivo_exclusion`):
 
 | motivo_exclusion                      |   piezas |
 |:--------------------------------------|---------:|
+| usable                                |      569 |
 | la densa no tiene una sola componente |      259 |
 | E95 densa-artista sobre el umbral     |       31 |
 | triángulos fuera de rango             |        3 |
@@ -50,7 +51,7 @@ Descarga de Objaverse-XL (`grupos/xl_descargas.csv`): 3,000 archivos intentados 
 
 Cerradas (sin aristas de borde): 532; con borde: 37.
 
-**Licencias** (por pieza): 
+**Licencias** (por pieza):
 
 |                                         |   piezas |
 |:----------------------------------------|---------:|
@@ -90,5 +91,6 @@ Verificación de no-fuga: grupos presentes en más de una partición = 0.
 | xl_1a19b22a55ec910e__p0009        | objaverse_xl_github |       100000 |  3.6972e-04 | 2.32e-06 |        0.628 |          -0.050 |            0.161 |
 | xl_1a19b22a55ec910e__p0009        | objaverse_xl_github |       500000 |  3.6991e-04 | 7.87e-07 |        0.213 |           0.000 |            0.368 |
 
-Render de inspección (5 usables y 5 excluidas, semilla 2): `analisis/figuras/fase1_inspeccion_piezas.png` — ![inspección](../analisis/figuras/fase1_inspeccion_piezas.png) `` (lista en `metricas/fase1_inspeccion_piezas.csv`).
+Render de inspección (5 usables y 5 excluidas, semilla 2): `analisis/figuras/fase1_inspeccion_piezas.png` (lista en `metricas/fase1_inspeccion_piezas.csv`).
 
+![Inspección de piezas](../analisis/figuras/fase1_inspeccion_piezas.png)
