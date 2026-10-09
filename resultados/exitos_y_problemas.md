@@ -155,3 +155,26 @@ Decisión de Iván (2026-10-08): continuar con el protocolo tal cual y dejar el 
 - **Alternativa considerada:** medir qué tan parecida es la densidad de la malla resultante a la del artista (por ejemplo, correlación de rangos o error entre la densidad obtenida y la etiqueta), o una métrica funcional de deformación (Edef), en lugar de o además de la E95.
 - **Condición:** si se adopta, debe fijarse como enmienda antes de abrir `test_proxy`.
 - **Lo que no depende de esto:** la hipótesis H1a (la GNN predice la densidad del artista mejor que la curvatura) se evalúa con correlación de rangos contra la etiqueta, no con E95.
+
+---
+
+## Actualización del 2026-10-09: Fase 3 (Etapa A, GNN aislada)
+
+Fuente: `reportes/fase3_reporte.md`, `metricas/fase3_resumen_arquitectura.csv`, `metricas/fase3_estadistica.json`. Medido en val; test no se ha tocado.
+
+### Éxitos
+
+- Las 36 corridas terminaron sin fallos (16 de búsqueda y 20 finales).
+- Usar las aristas aporta: ρ en val de 0.582 (GAT), 0.569 (GraphSAGE) y 0.529 (GCN) frente a 0.416 de la MLP; las seis comparaciones de Tukey son significativas y los supuestos del ANOVA se cumplen (Shapiro p = 0.73; Levene p = 0.40).
+- 100 % de los mapas predichos pasan el verificador (criterio: menos de 10 % de rechazo).
+- El entrenamiento más largo tomó 39.6 minutos (criterio: menos de 2 horas).
+- Modelo congelado: GAT, semilla 3, ρ = 0.584 en val.
+
+### Problemas
+
+- **La ventaja sobre la curvatura es de 0.040, no de 0.10.** CURV alcanza ρ = 0.541; el criterio prefijado "ρ_GNN − ρ_CURV ≥ 0.10" no se cumple en val.
+- **Por grupos, la GNN no se distingue de CURV:** la supera en 47 % de los 19 grupos de val (Wilcoxon p = 0.57).
+- GCN queda por debajo de CURV (0.529 frente a 0.541).
+- La GPU del equipo (MPS) resultó más lenta que la CPU para las redes de grafos (1.5 a 2.4 veces); se entrenó en CPU.
+- El mejor ajuste de las cuatro arquitecturas cayó en el borde de la rejilla de búsqueda.
+- La variación entre semillas es mínima (s de 0.001 a 0.005), así que el ANOVA detecta diferencias muy pequeñas; esa variación mide el ruido del entrenamiento, no la variación entre piezas.
