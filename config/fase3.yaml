@@ -1,0 +1,26 @@
+# Fase 3 (Etapa A): factibilidad de la GNN aislada. Fijado antes de entrenar.
+semilla_datos: 20261008
+dispositivo: cpu                 # medido antes de entrenar (metricas/fase3_velocidad.csv): en este equipo la CPU es
+                                 # 1.5–2.4 veces más rápida que MPS para GCN, SAGE y GAT; MPS solo gana en la MLP.
+                                 # Las 4 arquitecturas usan el mismo dispositivo para no confundir factor y equipo.
+hilos_por_corrida: 4
+corridas_en_paralelo: 3
+caracteristicas: [x, y, z, nx, ny, nz, H, K, log_area, log_presupuesto]
+recorte_curvatura_percentil: 99  # H y K se recortan por malla y se pasan por asinh antes de estandarizar
+presupuestos: [2000, 5000, 10000]
+arquitecturas: [MLP, GCN, SAGE, GAT]
+capas: 4
+gat_cabezas: 4
+dropout: 0.0
+lote_grafos: 8
+optimizador: {nombre: adam, weight_decay: 0.0}
+busqueda:                        # misma rejilla y mismo presupuesto de épocas para las 4 arquitecturas
+  lr: [0.001, 0.003]
+  ancho: [64, 128]
+  epocas: 40
+  semilla: 100
+final:
+  semillas: [0, 1, 2, 3, 4]
+  epocas: 80
+evaluar_cada: 5                  # épocas; el punto de control es la época de mayor rho en val
+seleccion: rho_val               # Spearman medio por pieza en val

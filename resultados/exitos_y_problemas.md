@@ -128,3 +128,30 @@ Se modificó el código de QuadriFlow (el remallador de quads que usa Blender) p
 - **El presupuesto se desvía con el mapa:** el error de caras va de −37 % a +73 % con gradiente (sin mapa, de −12 % a +35 %). Falta la calibración por bisección.
 - **Los quads se alargan:** el percentil 95 de la relación de aspecto sube con el gradiente en 5 de 8 piezas (hasta 2.5).
 - **Primer intento sin efecto:** la escala no cambiaba nada hasta activar también el mapa entero (`ComputeIndexMap`), que el programa original siempre calcula con escala uniforme.
+
+---
+
+## Actualización del 2026-10-08 (2): Fase 2 y posible cambio de métrica
+
+Fuente: `reportes/fase2_reporte.md` y `metricas/fase2_val_contrastes_e95.csv`. Todo medido en val; test no se ha tocado.
+
+### Éxitos
+
+- QuadriFlow modificado adoptado como remallador (E-008): 763 de 765 corridas terminan, 100 % de quads, 98–99.6 % de vértices regulares.
+- Etiquetas ORÁCULO y mapas UNI y CURV generados para 561 de 569 piezas; el verificador acepta el 100 % en val y test.
+- CURV reduce la E95 entre 25 y 32 % respecto a UNI, de forma consistente entre grupos.
+
+### Problemas
+
+- **El ORÁCULO da más E95 que CURV** (entre 23 y 45 % más, mediana por grupo; p = 0.014, 0.049 y < 0.001) y no se distingue de UNI.
+- El remallador traduce el mapa solo en parte (pendiente log-log 0.69–0.78).
+- 15–27 % de las corridas con mapa no llegan a ±5 % del presupuesto; 46 de 763 mallas no son válidas; las cáscaras delgadas salen con artefactos.
+
+### Posibilidad abierta: cambiar la métrica principal de la Etapa B
+
+Decisión de Iván (2026-10-08): continuar con el protocolo tal cual y dejar el cambio de métrica como posibilidad.
+
+- **Motivo:** el criterio "mejora del ORÁCULO sobre CURV en E95 ≥ 10 %" y el indicador "fracción del techo" suponen que la densidad del artista reduce el error geométrico. En val ocurre lo contrario, así que con E95 el "techo" queda por debajo de la línea base.
+- **Alternativa considerada:** medir qué tan parecida es la densidad de la malla resultante a la del artista (por ejemplo, correlación de rangos o error entre la densidad obtenida y la etiqueta), o una métrica funcional de deformación (Edef), en lugar de o además de la E95.
+- **Condición:** si se adopta, debe fijarse como enmienda antes de abrir `test_proxy`.
+- **Lo que no depende de esto:** la hipótesis H1a (la GNN predice la densidad del artista mejor que la curvatura) se evalúa con correlación de rangos contra la etiqueta, no con E95.
