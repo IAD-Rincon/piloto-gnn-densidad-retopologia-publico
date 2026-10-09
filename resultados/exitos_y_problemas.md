@@ -98,3 +98,33 @@ Partes del plan que no se ejecutaron: el segundo lote de 50 de Objaverse++ (perd
 4. Recuperar o no las piezas abiertas.
 5. Confirmar con los directores las licencias permisivas de GitHub.
 6. Pares propios para el conjunto real.
+
+---
+
+## Actualización del 2026-10-08: QuadriFlow modificado
+
+Añadida después del balance anterior; no lo sustituye. Fuente: `metricas/explora_quads_quadriflow.csv` y la bitácora de `reportes/reporte_datos.md`.
+
+### Éxito
+
+Se modificó el código de QuadriFlow (el remallador de quads que usa Blender) para que reciba un mapa de escala por vértice (`terceros/LEEME.md`, `terceros/quadriflow_piloto.patch`). En las mismas 8 piezas reales donde Gmsh falló en 4:
+
+| Medida (presupuesto de 5,000 quads) | QuadriFlow modificado | Gmsh |
+|---|---|---|
+| Corridas que terminan | 24 de 24 (8 piezas × 3 modos) | 8 de 16 |
+| Proporción de quads | 100 % | 99.1–99.96 % |
+| Una componente, sin aristas no manifold | 24 de 24 | 8 de 8 de las que terminan |
+| E95 contra la malla densa | 0.0001–0.0050 | 0.0008–0.0103 |
+| Vértices regulares (valencia 4) | 96.9–99.9 % | no medido |
+| Tiempo por corrida | 1.3–12.2 s | 0.9–4.4 s |
+
+- Sin mapa de escala, o con escala 1 en todos los vértices, el resultado es idéntico al de QuadriFlow original (las 8 piezas coinciden en caras, E95 y forma).
+- Con un gradiente de escala de 0.5 a 1.5, la arista de la zona gruesa es entre 1.6 y 2.4 veces la de la zona fina en 7 de las 8 piezas.
+
+### Problemas
+
+- **Una pieza no siguió el gradiente:** en `ph_wine_bottles_01__p0017` la razón de aristas fue 0.69 (la zona que debía ser gruesa quedó más fina); sin mapa ya era 0.77.
+- **El gradiente se sigue solo en parte:** se pidió una razón de ≈ 2.2 entre zonas y se obtuvo 1.6–2.4. En la esfera de prueba, con un gradiente de 0.4 a 2.0 se obtuvo una razón de 2.0 frente a ≈ 3.1 pedida.
+- **El presupuesto se desvía con el mapa:** el error de caras va de −37 % a +73 % con gradiente (sin mapa, de −12 % a +35 %). Falta la calibración por bisección.
+- **Los quads se alargan:** el percentil 95 de la relación de aspecto sube con el gradiente en 5 de 8 piezas (hasta 2.5).
+- **Primer intento sin efecto:** la escala no cambiaba nada hasta activar también el mapa entero (`ComputeIndexMap`), que el programa original siempre calcula con escala uniforme.

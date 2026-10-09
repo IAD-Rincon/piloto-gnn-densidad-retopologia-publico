@@ -56,3 +56,58 @@ def remallar_quads_gmsh(V, F, h, algoritmo: int = 8, recombinacion: int = 3, ang
         return X, Q, T
     finally:
         gmsh.finalize()
+
+
+# ------------------------------------------------------------------ QuadriFlow modificado (escala por vértice)
+def remallar_quads_quadriflow(V, F, caras: int, escala=None, limite_s: float = 300.0, dir_trabajo=None,
+                              opciones=()):
+    """QuadriFlow (terceros/quadriflow, parche terceros/quadriflow_piloto.patch).
+
+    escala: multiplicador por vértice de la longitud de arista objetivo (1 = tamaño uniforme para `caras`);
+    None = QuadriFlow original. Devuelve (X, caras_poligonales, info). Lanza RuntimeError si falla o excede el límite.
+    """
+    import subprocess
+    import tempfile
+    import time
+    from pathlib import Path
+
+    from .io_mallas import RAIZ
+    from .poligonal import leer_obj_poligonal
+
+    exe = RAIZ / "terceros/quadriflow/build/quadriflow"
+    # el cargador de QuadriFlow numera los vértices por orden de primera aparición en las caras
+    orden = np.asarray(F).ravel()
+    _, primero = np.unique(orden, return_index=True)
+    perm = orden[np.sort(primero)]
+    inv = np.empty(len(V), dtype=np.int64)
+    inv[:] = -1
+    inv[perm] = np.arange(len(perm))
+    Vo, Fo = np.asarray(V, float)[perm], inv[np.asarray(F)]
+    tmp = None
+    if dir_trabajo is None:
+        tmp = tempfile.TemporaryDirectory()
+        dir_trabajo = tmp.name
+    d = Path(dir_trabajo)
+    d.mkdir(parents=True, exist_ok=True)
+    try:
+        with open(d / "entrada.obj", "w") as f:
+            np.savetxt(f, Vo, fmt="v %.17g %.17g %.17g")
+            np.savetxt(f, Fo + 1, fmt="f %d %d %d")
+        cmd = [str(exe), "-i", str(d / "entrada.obj"), "-o", str(d / "salida.obj"), "-f", str(int(caras)), *opciones]
+        if escala is not None:
+            np.savetxt(d / "escala.txt", np.asarray(escala, float)[perm], fmt="%.17g")
+            cmd += ["-scale", str(d / "escala.txt")]
+        t0 = time.perf_counter()
+        try:
+            p = subprocess.run(cmd, capture_output=True, text=True, timeout=limite_s)
+        except subprocess.TimeoutExpired:
+            raise RuntimeError(f"límite de tiempo ({limite_s:.0f} s)")
+        seg = time.perf_counter() - t0
+        if p.returncode != 0 or not (d / "salida.obj").exists():
+            ultima = (p.stdout.strip().splitlines() or [""])[-1]
+            raise RuntimeError(f"quadriflow código {p.returncode}: {ultima[:120]}")
+        X, pol = leer_obj_poligonal(d / "salida.obj")
+        return X, pol, {"segundos": seg}
+    finally:
+        if tmp is not None:
+            tmp.cleanup()
