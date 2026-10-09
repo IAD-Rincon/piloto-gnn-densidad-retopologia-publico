@@ -19,6 +19,8 @@
 
 - **Commit E-006 (fuentes con quads conservados):** `9d97c5e`. Paquete añadido: pyarrow (lectura de anotaciones de Objaverse-XL).
 
+- **Commit Fase 1 (conjunto de piezas, densas, particiones):** `f0d1bbd`
+
 <!-- fin:entorno -->
 
 ## 1. Bitácora cronológica
@@ -164,6 +166,17 @@
 - **Resultados crudos:** Pasan todos los filtros: Poly Haven 71/509; Human Base Meshes 11/382; Objaverse-XL/GitHub 3/47 (IC95 Wilson 2.2–17.2 %). Variante informativa, Poly Haven por objeto: 211/2640 objetos de 117 activos → `metricas/fase1_fuentes_quads.csv`, `metricas/fase1_fuentes_quads_resumen.json`, `metricas/fase1_polyhaven_por_objeto.csv`, `grupos/fuentes_quads_manifiesto.csv` (hashes, licencias, autores)
 - **Fallos y exclusiones:** Descarga: 12 de Poly Haven por tamaño, 3 de Objaverse-XL por 404. Lectura: 1 archivo de Objaverse-XL sin mallas; 18 objetos de Poly Haven con error en la variante por objeto. Ninguna exclusión definitiva todavía
 - **Duración:** ≈ 25 min (descarga + análisis)
+- **Operador:** Claude Code (sesión)
+
+### [2026-10-08 20:13-06:00] Fase 1: Conjunto de piezas con quads (E-006 aprobada, E-007)
+- **Acción:** `python scripts/fase1_piezas.py` (`config/fase1_fuentes_quads.yaml`, bloque `piezas`; log `ejecuciones/fase1_piezas_log.txt`); `pytest -q` (30 pruebas pasan)
+- **Unidades/tratamientos:** 3,750 archivos: Poly Haven 509, Human Base Meshes 382 objetos, Objaverse-XL/GitHub 2,865 descargados de 3,000 intentados. 852,668 componentes conexas
+- **Equipo y calibración:** CPU (12 procesos); Blender 5.2.0 LTS para FBX→OBJ (8 procesos); pymeshlab; métricas v1.0
+- **Condiciones:** 2.30 GB descargados de Objaverse-XL
+- **Procedimiento y desviaciones:** ⚠️ E-007: la unidad pasa a ser la pieza (componente conexa); sustituye a E-004. ⚠️ E-006 aprobada 'para pruebas' por Iván (2026-10-08): licencias permisivas de GitHub y sin anotaciones de Objaverse++. ⚠️ Solo se aceptan piezas ya manifold (sin reparación), más estricto que el protocolo. ⚠️ Los `.obj` de Objaverse-XL se leen directamente; los `.fbx` pasan por Blender. ⚠️ Archivos repetidos byte a byte dentro de la descarga se procesan una sola vez. ⚠️ Poly Haven se procesó desde el OBJ por activo ya importado (todas sus mallas unidas y luego separadas por conectividad); modificadores sin aplicar. ⚠️ La descarga se detuvo tras la primera tanda de 3,000 (meta de 500 piezas superada), por lo que el tope de 25,000 no se alcanzó.
+- **Resultados crudos:** 2,434 piezas con caras en rango; 862 aceptadas (Poly Haven 405, HBM 13, Objaverse-XL 444); rechazos: proporción de quads 1397, no manifold 175 → `grupos/piezas.csv`, `metricas/fase1_piezas_archivos.csv`, `grupos/xl_descargas.csv`
+- **Fallos y exclusiones:** Descarga de Objaverse-XL: {'ok': 2818, 'fallo: HTTP 404': 130, 'ya presente': 47, 'fallo: supera 50 MB': 5}. Lectura: 6 archivos con error. Piezas fuera de rango de caras: 850,234 (no se listan individualmente)
+- **Duración:** 179 s
 - **Operador:** Claude Code (sesión)
 
 <!-- fin:bitacora -->
