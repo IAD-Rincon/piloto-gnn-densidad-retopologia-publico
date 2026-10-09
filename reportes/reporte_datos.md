@@ -214,6 +214,17 @@
 - **Duración:** ≈ 45 min, incluidos ≈ 20 min de corridas colgadas
 - **Operador:** Claude Code (sesión)
 
+### [2026-10-08 21:47-06:00] Fase 0–1: Balance de éxitos y problemas
+- **Acción:** Redacción de `resultados/exitos_y_problemas.md` a partir de este reporte de datos
+- **Unidades/tratamientos:** n/a
+- **Equipo y calibración:** n/a
+- **Condiciones:** n/a
+- **Procedimiento y desviaciones:** Pedido por Iván (2026-10-08). ⚠️ Carpeta nueva `resultados/`, no prevista en el protocolo ni en E-002. Documento de síntesis: no contiene mediciones nuevas; cada cifra cita su archivo fuente.
+- **Resultados crudos:** `resultados/exitos_y_problemas.md`
+- **Fallos y exclusiones:** ninguno
+- **Duración:** n/a
+- **Operador:** Claude Code (sesión)
+
 <!-- fin:bitacora -->
 
 ## 2. Datos por fase
@@ -690,6 +701,7 @@ Variantes sobre piezas fallidas (`metricas/explora_quads_gmsh_variantes.csv`):
 | `src/piloto/remallado_quads.py` | Python | 2 (E-008) | remallado en quads con Gmsh | `4057d5196d27fa33722da720dac98cf66a33958ed61ed98bd14883cac13b8234` |
 | `metricas/explora_quads_gmsh.csv` | CSV | 2 (E-008) | exploración en 8 piezas | `4d07c71baed494679b6f1fa123f598085a29b74e3c8d5e33682f0cf5783f6ec2` |
 | `metricas/explora_quads_gmsh_variantes.csv` | CSV | 2 (E-008) | variantes en piezas fallidas | `203f4ebbefee88ff511c4c01617bde9069e50b00c00553c13887ff72ac8a0b90` |
+| `resultados/exitos_y_problemas.md` | Markdown | 0–1 | balance de éxitos, problemas, enmiendas y decisiones abiertas | `c33ba5a4de9d3f7e4dc16c2599d408d6dd289ca031a15ec8a0e3789fc4e691a9` |
 <!-- fin:inventario -->
 
 ## 4. Pendientes y preguntas abiertas
