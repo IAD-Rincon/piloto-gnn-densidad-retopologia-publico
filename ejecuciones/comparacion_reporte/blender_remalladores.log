@@ -1,0 +1,21 @@
+00:00.562  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_3a0c57d5b1e3c320__p0213_5_triangulos_cgal.png'
+00:00.734  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_056e48c4fb14d290__p0010_5_triangulos_cgal.png'
+00:00.885  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_056e48c4fb14d290__p0010_6_quads_gmsh.png'
+00:01.040  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_3a0c57d5b1e3c320__p0148_5_triangulos_cgal.png'
+00:01.197  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/ph_fire_hydrant__p0049_5_triangulos_cgal.png'
+00:01.359  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/ph_modular_pipes_plastic_01__p0001_5_triangulos_cgal.png'
+00:01.514  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/ph_modular_pipes_plastic_01__p0001_6_quads_gmsh.png'
+00:01.671  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_3a0c57d5b1e3c320__p0153_5_triangulos_cgal.png'
+00:01.821  render           | Saved: '~/Documents/Experimentos Tesis/resultados/imagenes/xl_3a0c57d5b1e3c320__p0153_6_quads_gmsh.png'
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+OBJ import of 'xl_3a0c57d5b1e3c320__p0213.obj' took 1.91 ms
+OBJ import of 'xl_056e48c4fb14d290__p0010.obj' took 1.95 ms
+OBJ import of 'xl_056e48c4fb14d290__p0010.obj' took 1.53 ms
+OBJ import of 'xl_3a0c57d5b1e3c320__p0148.obj' took 1.80 ms
+OBJ import of 'ph_fire_hydrant__p0049.obj' took 1.92 ms
+OBJ import of 'ph_modular_pipes_plastic_01__p0001.obj' took 1.88 ms
+OBJ import of 'ph_modular_pipes_plastic_01__p0001.obj' took 1.59 ms
+OBJ import of 'xl_3a0c57d5b1e3c320__p0153.obj' took 1.83 ms
+OBJ import of 'xl_3a0c57d5b1e3c320__p0153.obj' took 1.68 ms
+
+Blender quit

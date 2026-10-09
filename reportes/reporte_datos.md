@@ -297,6 +297,17 @@
 - **Duración:** ≈ 5 min
 - **Operador:** Claude Code (sesión)
 
+### [2026-10-09 09:03-06:00] Fase 3 (ilustración): Imágenes de los cuatro remalladores
+- **Acción:** `python scripts/comparacion_remalladores.py`
+- **Unidades/tratamientos:** las mismas 6 piezas de val × {remesh_sizing (CGAL, triángulos), Gmsh (quads), QuadriFlow base, QuadriFlow + GNN}
+- **Equipo y calibración:** CPU; remesh_sizing 1.0 (CGAL 6.2.1), gmsh (pip), QuadriFlow modificado; Blender 5.2.0 LTS; métricas v1.0
+- **Condiciones:** Gmsh en un proceso aparte con límite de 240 s por pieza
+- **Procedimiento y desviaciones:** Pedido por Iván (2026-10-09). Todos con tamaño uniforme salvo la columna de la GNN. ⚠️ Triángulos: 10,000 por pieza (mismo número de vértices que 5,000 quads), ajustado a ±5 %; no es el mismo número de caras que los quads. ⚠️ Gmsh sin calibrar el presupuesto (h = √(área/5,000)). ⚠️ Piezas de val; ilustrativo.
+- **Resultados crudos:** Triángulos: 6/6 válidas, E95 0.0005–0.0036. Gmsh: 3/6 producen malla (E95 0.0022–0.0081, 99.9 % quads); 3/6 fallan (2 'Wrong topology of boundary mesh for parametrization', 1 '1D mesh cannot be divided by 2') → `metricas/comparacion_remalladores.csv`, `resultados/imagenes/remalladores_pieza_1..6.png` (9,000 × 1,950 px), `resultados/imagenes/remalladores_todas.png` (6,000 × 8,100 px)
+- **Fallos y exclusiones:** 3 de 6 piezas con Gmsh (se muestran como panel de fallo)
+- **Duración:** ≈ 3 min
+- **Operador:** Claude Code (sesión)
+
 <!-- fin:bitacora -->
 
 ## 2. Datos por fase
@@ -870,6 +881,35 @@ Figuras: `analisis/figuras/fase3_rho_por_arquitectura.png`, `analisis/figuras/fa
 | ph_modular_pipes_plastic_01__p0001 |      195828 |    5093.0000 |     0.0020 |        4786 |    0.0021 | False          |
 | xl_3a0c57d5b1e3c320__p0153         |      150208 |    5005.0000 |     0.0006 |        5247 |    0.0004 | False          |
 
+**[2026-10-09T09:03-06:00] Entrada nueva: comparación visual de remalladores** (val, 6 piezas; `metricas/comparacion_remalladores.csv`). Ilustrativo.
+
+| id                                 | remallador      |      caras |   prop_quads |      e95 |   valida | fallo                                               |
+|:-----------------------------------|:----------------|-----------:|-------------:|---------:|---------:|:----------------------------------------------------|
+| xl_3a0c57d5b1e3c320__p0213         | triangulos_cgal |  9914.0000 |       0.0000 |   0.0036 |   1.0000 | nan                                                 |
+| xl_056e48c4fb14d290__p0010         | triangulos_cgal |  9984.0000 |       0.0000 |   0.0006 |   1.0000 | nan                                                 |
+| xl_3a0c57d5b1e3c320__p0148         | triangulos_cgal |  9844.0000 |       0.0000 |   0.0034 |   1.0000 | nan                                                 |
+| ph_fire_hydrant__p0049             | triangulos_cgal |  9922.0000 |       0.0000 |   0.0018 |   1.0000 | nan                                                 |
+| ph_modular_pipes_plastic_01__p0001 | triangulos_cgal | 10002.0000 |       0.0000 |   0.0032 |   1.0000 | nan                                                 |
+| xl_3a0c57d5b1e3c320__p0153         | triangulos_cgal |  9994.0000 |       0.0000 |   0.0005 |   1.0000 | nan                                                 |
+| xl_3a0c57d5b1e3c320__p0213         | quads_gmsh      |   nan      |     nan      | nan      | nan      | Wrong topology of boundary mesh for parametrization |
+| xl_056e48c4fb14d290__p0010         | quads_gmsh      |  5266.0000 |       0.9992 |   0.0028 |   1.0000 | nan                                                 |
+| xl_3a0c57d5b1e3c320__p0148         | quads_gmsh      |   nan      |     nan      | nan      | nan      | Wrong topology of boundary mesh for parametrization |
+| ph_fire_hydrant__p0049             | quads_gmsh      |   nan      |     nan      | nan      | nan      | 1D mesh cannot be divided by 2                      |
+| ph_modular_pipes_plastic_01__p0001 | quads_gmsh      |  5603.0000 |       0.9996 |   0.0081 |   1.0000 | nan                                                 |
+| xl_3a0c57d5b1e3c320__p0153         | quads_gmsh      |  5807.0000 |       0.9990 |   0.0022 |   1.0000 | nan                                                 |
+| xl_3a0c57d5b1e3c320__p0213         | quadriflow_base |  4900.0000 |       1.0000 |   0.0188 |   1.0000 | nan                                                 |
+| xl_056e48c4fb14d290__p0010         | quadriflow_base |  4845.0000 |       1.0000 |   0.0007 |   1.0000 | nan                                                 |
+| xl_3a0c57d5b1e3c320__p0148         | quadriflow_base |  5113.0000 |       1.0000 |   0.0362 |   1.0000 | nan                                                 |
+| ph_fire_hydrant__p0049             | quadriflow_base |  4924.0000 |       1.0000 |   0.0014 |   1.0000 | nan                                                 |
+| ph_modular_pipes_plastic_01__p0001 | quadriflow_base |  5093.0000 |       1.0000 |   0.0020 |   1.0000 | nan                                                 |
+| xl_3a0c57d5b1e3c320__p0153         | quadriflow_base |  5005.0000 |       1.0000 |   0.0006 |   1.0000 | nan                                                 |
+| xl_3a0c57d5b1e3c320__p0213         | quadriflow_gnn  |  4963.0000 |       1.0000 |   0.0029 |   1.0000 | nan                                                 |
+| xl_056e48c4fb14d290__p0010         | quadriflow_gnn  |  5001.0000 |       1.0000 |   0.0006 |   1.0000 | nan                                                 |
+| xl_3a0c57d5b1e3c320__p0148         | quadriflow_gnn  |  4756.0000 |       1.0000 |   0.0012 |   1.0000 | nan                                                 |
+| ph_fire_hydrant__p0049             | quadriflow_gnn  |  5025.0000 |       1.0000 |   0.0010 |   1.0000 | nan                                                 |
+| ph_modular_pipes_plastic_01__p0001 | quadriflow_gnn  |  4786.0000 |       1.0000 |   0.0021 |   1.0000 | nan                                                 |
+| xl_3a0c57d5b1e3c320__p0153         | quadriflow_gnn  |  5247.0000 |       1.0000 |   0.0004 |   1.0000 | nan                                                 |
+
 <!-- fin:fase3 -->
 
 ### Fase 4: Etapa B
@@ -1009,6 +1049,9 @@ Figuras: `analisis/figuras/fase3_rho_por_arquitectura.png`, `analisis/figuras/fa
 | `metricas/comparacion_reporte.csv` | CSV | 3 | remallado con GNN de las 6 piezas | `8f16b5109c5562f5bfabe27f6b5a0fec41437117dd118742f9dbcbaae6da86ac` |
 | `scripts/comparacion_reporte.py` | Python | 3 | genera las imágenes | `c91efcae12719db662b71f5dac97ba2c974cf220d0bcee8691b0691920e5c710` |
 | `src/piloto/prediccion.py` | Python | 3 | inferencia con el modelo congelado | `b90ac80647fb92c0a89988661914ff2a7008d8c68f036030c5d5b17efb80ab2d` |
+| `resultados/imagenes/remalladores_todas.png` | figura | 3 | 4 remalladores × 6 piezas | `bb9522ac253629e8a5e67c8172354088c6c5bb1977a0de1145ce4ecc4e7e9b64` |
+| `metricas/comparacion_remalladores.csv` | CSV | 3 | métricas de la comparación | `2e217bd6e10fff6024224ae87bcd416ad51468a504b9d6e744b441b5523fc9b3` |
+| `scripts/comparacion_remalladores.py` | Python | 3 | genera las imágenes | `21cb2cf28057ec3e2996843195c952a2e3416ae2eda532fe6dc815e032ddab9c` |
 <!-- fin:inventario -->
 
 ## 4. Pendientes y preguntas abiertas
