@@ -119,3 +119,73 @@ def motivo_rechazo(r: dict, f: dict) -> str:
     if not (f["caras_min"] <= r["caras_principal"] <= f["caras_max"]):
         return "número de caras"
     return ""
+
+
+# ------------------------------------------------------------------ piezas (enmienda E-007)
+def separar_piezas(V, caras):
+    """Separa una malla poligonal en componentes conexas. Devuelve (lista de (Vc, caras_c, area), info).
+
+    Antes fusiona vértices coincidentes y quita caras duplicadas y degeneradas.
+    """
+    V, inv = C.fusionar_vertices(V, np.arange(len(V)).reshape(-1, 1))
+    inv = inv.ravel()
+    vistas, limpias, n_dup, n_deg = set(), [], 0, 0
+    for c in caras:
+        c = inv[c]
+        if len(set(c.tolist())) < 3:
+            n_deg += 1
+            continue
+        clave = tuple(sorted(c.tolist()))
+        if clave in vistas:
+            n_dup += 1
+            continue
+        vistas.add(clave)
+        limpias.append(c)
+    info = {"caras_duplicadas": n_dup, "caras_degeneradas": n_deg, "caras_limpias": len(limpias)}
+    if not limpias:
+        return [], info
+    a = np.concatenate(limpias)
+    b = np.concatenate([np.roll(c, -1) for c in limpias])
+    _, et_v = connected_components(sp.coo_matrix((np.ones(len(a)), (a, b)), shape=(len(V), len(V))), directed=False)
+    et = np.fromiter((et_v[c[0]] for c in limpias), dtype=np.int64, count=len(limpias))
+    orden = np.argsort(et, kind="stable")
+    cortes = np.flatnonzero(np.diff(et[orden])) + 1
+    piezas = []
+    for idx in np.split(orden, cortes):
+        cs = [limpias[i] for i in idx]
+        usados, remap = np.unique(np.concatenate(cs), return_inverse=True)
+        lim = np.cumsum([len(c) for c in cs])[:-1]
+        piezas.append((V[usados], np.split(remap, lim)))
+    info["piezas"] = len(piezas)
+    return piezas, info
+
+
+def evaluar_pieza(Vc, caras_c, f: dict, n_muestras: int) -> dict:
+    """Filtros del protocolo sobre una pieza: caras en rango, proporción de quads, manifold o reparable."""
+    lados = np.fromiter((len(c) for c in caras_c), dtype=np.int64, count=len(caras_c))
+    r = {"caras": int(len(lados)), "quads": int((lados == 4).sum()), "tris": int((lados == 3).sum()),
+         "ngons": int((lados > 4).sum()), "prop_quads": float((lados == 4).mean()), "vertices": int(len(Vc))}
+    if not (f["caras_min"] <= r["caras"] <= f["caras_max"]):
+        r["motivo_rechazo"] = "número de caras"
+    elif r["prop_quads"] <= f["proporcion_quads_min"]:
+        r["motivo_rechazo"] = "proporción de quads"
+    else:
+        F, _ = _abanico(caras_c)
+        _, _, rep = C.reparar_manifold(Vc, F, f["tol_e95_reparacion"], n_muestras)
+        r.update({"rep_total": rep["reparaciones_total"], "e95_reparacion": rep["e95_reparacion"],
+                  "aristas_borde": rep["aristas_borde"], "manifold": rep["manifold"]})
+        # solo se aceptan piezas que ya son manifold: una pieza "reparada" dejaría de coincidir con sus caras poligonales
+        if rep["reparaciones_total"] > 0 or not rep["manifold"]:
+            r["motivo_rechazo"] = "no manifold"
+        else:
+            r["motivo_rechazo"] = ""
+    r["pasa"] = r["motivo_rechazo"] == ""
+    return r
+
+
+def guardar_obj_poligonal(ruta, V, caras):
+    ruta = Path(ruta)
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    with open(ruta, "w") as fh:
+        np.savetxt(fh, V, fmt="v %.17g %.17g %.17g")
+        fh.write("".join("f " + " ".join(str(int(i) + 1) for i in c) + "\n" for c in caras))

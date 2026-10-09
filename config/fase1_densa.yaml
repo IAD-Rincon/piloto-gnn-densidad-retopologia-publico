@@ -1,0 +1,14 @@
+# Fase 1, paso 4: malla densa por pieza. Fijado antes de generar.
+niveles_catmull_clark: 2
+tri_objetivo: 150000
+tri_rango: [100000, 200000]
+max_iter_voxel: 6
+e95_densa_artista_max: 0.02   # x diagonal; si se supera, la pieza se excluye (motivo registrado)
+procesos_blender: 8
+grupos:
+  descriptor_bins: 32
+  descriptor_muestras: 1000000   # pares de puntos
+  descriptor_semilla: 0
+  umbral_casi_duplicado: 0.03   # distancia L1 entre histogramas D2 normalizados
+particiones: {train: 0.70, val: 0.15, test_proxy: 0.15}
+semilla_particion: 20261008

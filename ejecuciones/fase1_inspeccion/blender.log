@@ -1,0 +1,23 @@
+00:00.421  render           | Saved: '~/Documents/Experimentos Tesis/ejecuciones/fase1_inspeccion/xl_b517c313ab826a8d__p0036.png'
+00:00.457  render           | Saved: '~/Documents/Experimentos Tesis/ejecuciones/fase1_inspeccion/xl_004ef2ff625867ad__p0199.png'
+00:00.497  render           | Saved: '~/Documents/Experimentos Tesis/ejecuciones/fase1_inspeccion/xl_84c22f8e04fdb361__p0012.png'
+00:00.531  render           | Saved: '~/Documents/Experimentos Tesis/ejecuciones/fase1_inspeccion/ph_drawer_cabinet__p0032.png'
+00:00.581  render           | Saved: '~/Documents/Experimentos Tesis/ejecuciones/fase1_inspeccion/xl_0ff42d22b969284c__p0041.png'
+00:00.615  render           | Saved: '~/Documents/Experimentos Tesis/ejecuciones/fase1_inspeccion/ph_vintage_telephone_wall_clock__p0003.png'
+00:00.652  render           | Saved: '~/Documents/Experimentos Tesis/ejecuciones/fase1_inspeccion/xl_4fa216dd378360b1__p0571.png'
+00:00.733  render           | Saved: '~/Documents/Experimentos Tesis/ejecuciones/fase1_inspeccion/ph_fancy_picture_frame_02__p0000.png'
+00:00.772  render           | Saved: '~/Documents/Experimentos Tesis/ejecuciones/fase1_inspeccion/ph_Lantern_01__p0019.png'
+00:00.806  render           | Saved: '~/Documents/Experimentos Tesis/ejecuciones/fase1_inspeccion/xl_3a0c57d5b1e3c320__p0150.png'
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+OBJ import of 'xl_b517c313ab826a8d__p0036.obj' took 0.72 ms
+OBJ import of 'xl_004ef2ff625867ad__p0199.obj' took 0.51 ms
+OBJ import of 'xl_84c22f8e04fdb361__p0012.obj' took 0.88 ms
+OBJ import of 'ph_drawer_cabinet__p0032.obj' took 0.49 ms
+OBJ import of 'xl_0ff42d22b969284c__p0041.obj' took 1.71 ms
+OBJ import of 'ph_vintage_telephone_wall_clock__p0003.obj' took 0.44 ms
+OBJ import of 'xl_4fa216dd378360b1__p0571.obj' took 0.45 ms
+OBJ import of 'ph_fancy_picture_frame_02__p0000.obj' took 4.44 ms
+OBJ import of 'ph_Lantern_01__p0019.obj' took 0.56 ms
+OBJ import of 'xl_3a0c57d5b1e3c320__p0150.obj' took 0.50 ms
+
+Blender quit

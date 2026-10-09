@@ -1,0 +1,39 @@
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Info: File exported successfully
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+OBJ import of 'hbm_Foot___Realistic__p0000.obj' took 0.72 ms
+PLY export of 'hbm_Foot___Realistic__p0000.ply' took 3.82 ms
+OBJ import of 'hbm_GEO_body_female_realistic__p0000.obj' took 14.50 ms
+PLY export of 'hbm_GEO_body_female_realistic__p0000.ply' took 13.90 ms
+OBJ import of 'hbm_GEO_body_female_stylized__p0000.obj' took 15.09 ms
+PLY export of 'hbm_GEO_body_female_stylized__p0000.ply' took 2.82 ms
+OBJ import of 'hbm_GEO_body_male_realistic__p0000.obj' took 31.89 ms
+PLY export of 'hbm_GEO_body_male_realistic__p0000.ply' took 3.22 ms
+OBJ import of 'hbm_GEO_body_male_stylized__p0000.obj' took 4.81 ms
+PLY export of 'hbm_GEO_body_male_stylized__p0000.ply' took 2.84 ms
+OBJ import of 'hbm_GEO_head_animation_realistic__p0000.obj' took 1.98 ms
+PLY export of 'hbm_GEO_head_animation_realistic__p0000.ply' took 2.89 ms
+OBJ import of 'hbm_GEO_head_sculpting_realistic__p0000.obj' took 4.96 ms
+PLY export of 'hbm_GEO_head_sculpting_realistic__p0000.ply' took 2.87 ms
+OBJ import of 'hbm_GEO_head_stylized__p0000.obj' took 1.68 ms
+PLY export of 'hbm_GEO_head_stylized__p0000.ply' took 8.86 ms
+OBJ import of 'hbm_GEO_skeletion_skull__p0000.obj' took 1.93 ms
+PLY export of 'hbm_GEO_skeletion_skull__p0000.ply' took 4.64 ms
+OBJ import of 'hbm_GEO_skeletion_skull__p0001.obj' took 0.51 ms
+PLY export of 'hbm_GEO_skeletion_skull__p0001.ply' took 2.97 ms
+OBJ import of 'hbm_Jaw___Realistic__p0000.obj' took 1.00 ms
+PLY export of 'hbm_Jaw___Realistic__p0000.ply' took 5.06 ms
+OBJ import of 'hbm_Skull___Realistic__p0000.obj' took 1.95 ms
+PLY export of 'hbm_Skull___Realistic__p0000.ply' took 9.93 ms
+
+Blender quit

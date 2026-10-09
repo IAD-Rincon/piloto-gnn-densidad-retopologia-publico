@@ -1,0 +1,605 @@
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+Info: File exported successfully
+FBX version: 7400
+Error, could not find any file path in  FBXElem(id=b'Texture', props=[62478992, b'TopArmour\x00\x01Texture', b''], props_type=bytearray(b'LSS'), elems=[FBXElem(id=b'Type', props=[b'TextureVideoClip'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Version', props=[202], props_type=bytearray(b'I'), elems=[]), FBXElem(id=b'TextureName', props=[b'TopArmour\x00\x01Texture'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Properties70', props=[], props_type=bytearray(b''), elems=[FBXElem(id=b'P', props=[b'UVSet', b'KString', b'', b'', b'UVChannel_1'], props_type=bytearray(b'SSSSS'), elems=[])]), FBXElem(id=b'Media', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'FileName', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'RelativeFilename', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'ModelUVTranslation', props=[0.0, 0.0], props_type=bytearray(b'DD'), elems=[]), FBXElem(id=b'ModelUVScaling', props=[1.0, 1.0], props_type=bytearray(b'DD'), elems=[]), FBXElem(id=b'Texture_Alpha_Source', props=[b'None'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Cropping', props=[0, 0, 0, 0], props_type=bytearray(b'IIII'), elems=[])])
+       Falling back to:  TopArmour
+Error, could not find any file path in  FBXElem(id=b'Texture', props=[62482416, b'DownArmour\x00\x01Texture', b''], props_type=bytearray(b'LSS'), elems=[FBXElem(id=b'Type', props=[b'TextureVideoClip'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Version', props=[202], props_type=bytearray(b'I'), elems=[]), FBXElem(id=b'TextureName', props=[b'DownArmour\x00\x01Texture'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Properties70', props=[], props_type=bytearray(b''), elems=[FBXElem(id=b'P', props=[b'UVSet', b'KString', b'', b'', b'UVChannel_1'], props_type=bytearray(b'SSSSS'), elems=[])]), FBXElem(id=b'Media', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'FileName', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'RelativeFilename', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'ModelUVTranslation', props=[0.0, 0.0], props_type=bytearray(b'DD'), elems=[]), FBXElem(id=b'ModelUVScaling', props=[1.0, 1.0], props_type=bytearray(b'DD'), elems=[]), FBXElem(id=b'Texture_Alpha_Source', props=[b'None'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Cropping', props=[0, 0, 0, 0], props_type=bytearray(b'IIII'), elems=[])])
+       Falling back to:  DownArmour
+Error, could not find any file path in  FBXElem(id=b'Texture', props=[62485616, b'TopArmour\x00\x01Texture', b''], props_type=bytearray(b'LSS'), elems=[FBXElem(id=b'Type', props=[b'TextureVideoClip'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Version', props=[202], props_type=bytearray(b'I'), elems=[]), FBXElem(id=b'TextureName', props=[b'TopArmour\x00\x01Texture'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Properties70', props=[], props_type=bytearray(b''), elems=[FBXElem(id=b'P', props=[b'UVSet', b'KString', b'', b'', b'UVChannel_1'], props_type=bytearray(b'SSSSS'), elems=[])]), FBXElem(id=b'Media', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'FileName', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'RelativeFilename', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'ModelUVTranslation', props=[0.0, 0.0], props_type=bytearray(b'DD'), elems=[]), FBXElem(id=b'ModelUVScaling', props=[1.0, 1.0], props_type=bytearray(b'DD'), elems=[]), FBXElem(id=b'Texture_Alpha_Source', props=[b'None'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Cropping', props=[0, 0, 0, 0], props_type=bytearray(b'IIII'), elems=[])])
+       Falling back to:  TopArmour
+Error, could not find any file path in  FBXElem(id=b'Texture', props=[62488320, b'Skin\x00\x01Texture', b''], props_type=bytearray(b'LSS'), elems=[FBXElem(id=b'Type', props=[b'TextureVideoClip'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Version', props=[202], props_type=bytearray(b'I'), elems=[]), FBXElem(id=b'TextureName', props=[b'Skin\x00\x01Texture'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Properties70', props=[], props_type=bytearray(b''), elems=[FBXElem(id=b'P', props=[b'UVSet', b'KString', b'', b'', b'UVChannel_1'], props_type=bytearray(b'SSSSS'), elems=[])]), FBXElem(id=b'Media', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'FileName', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'RelativeFilename', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'ModelUVTranslation', props=[0.0, 0.0], props_type=bytearray(b'DD'), elems=[]), FBXElem(id=b'ModelUVScaling', props=[1.0, 1.0], props_type=bytearray(b'DD'), elems=[]), FBXElem(id=b'Texture_Alpha_Source', props=[b'None'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Cropping', props=[0, 0, 0, 0], props_type=bytearray(b'IIII'), elems=[])])00:02.681  image.read       | ERROR IMB_load_image_from_file_descriptor: couldn't get mapping for "~/Documents/Experimentos Tesis/originales/objaverse_xl_github/."
+00:02.681  image.read       | ERROR IMB_load_image_from_file_descriptor: couldn't get mapping for "~/Documents/Experimentos Tesis/originales/objaverse_xl_github/."
+
+       Falling back to:  Skin
+Info: File exported successfully
+FBX version: 7500
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+WARNING: material link b'AmbientFactor' ignored
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7500
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7500
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7500
+Info: File exported successfully
+FBX version: 7500
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7500
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7200
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+Info: File exported successfully
+FBX version: 7700
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+WARNING: User property type 'charptr' is not supported
+WARNING: User property type 'KTime' is not supported
+WARNING: User property type 'KTime' is not supported
+WARNING: User property type 'charptr' is not supported
+WARNING: User property type 'KTime' is not supported
+WARNING: User property type 'KTime' is not supported
+WARNING: User property type 'charptr' is not supported
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7500
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7700
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7700
+Info: File exported successfully
+FBX version: 7500
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7500
+Info: File exported successfully
+FBX version: 7700
+Info: File exported successfully
+FBX version: 7500
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7700
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+Info: File exported successfully
+FBX version: 7500
+Info: File exported successfully
+FBX version: 7500
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7500
+Info: File exported successfully
+FBX version: 7400
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+Info: File exported successfully
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_09271c39e4a1656b.obj
+OBJ export of 'xl_09271c39e4a1656b.obj' took 0.14 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_abc63371e1d882f5.obj
+OBJ export of 'xl_abc63371e1d882f5.obj' took 0.30 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_7c2e9b829ac0ad34.obj
+OBJ export of 'xl_7c2e9b829ac0ad34.obj' took 0.24 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_3b44af80abdf2156.obj
+OBJ export of 'xl_3b44af80abdf2156.obj' took 3.84 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_479a449cf980d2bf.obj
+OBJ export of 'xl_479a449cf980d2bf.obj' took 1.56 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_aa52cbca6af1ba75.obj
+OBJ export of 'xl_aa52cbca6af1ba75.obj' took 0.30 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_ee9166a8a6777005.obj
+OBJ export of 'xl_ee9166a8a6777005.obj' took 0.27 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_1dea0e48c8717634.obj
+OBJ export of 'xl_1dea0e48c8717634.obj' took 0.65 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_6aac31d9621f3d28.obj
+OBJ export of 'xl_6aac31d9621f3d28.obj' took 1.73 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_be8411afabefdead.obj
+OBJ export of 'xl_be8411afabefdead.obj' took 0.17 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_015ec53ad11d75af.obj
+OBJ export of 'xl_015ec53ad11d75af.obj' took 0.61 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_e94a8769650b01e4.obj
+OBJ export of 'xl_e94a8769650b01e4.obj' took 0.16 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_3eda6ca6d0c58098.obj
+OBJ export of 'xl_3eda6ca6d0c58098.obj' took 0.30 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_c4b89706f0cf003c.obj
+OBJ export of 'xl_c4b89706f0cf003c.obj' took 6.22 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_82bb189ebbb0102e.obj
+OBJ export of 'xl_82bb189ebbb0102e.obj' took 1.60 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_a6910becd941a1bf.obj
+OBJ export of 'xl_a6910becd941a1bf.obj' took 0.84 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_4f53e674c0c22289.obj
+OBJ export of 'xl_4f53e674c0c22289.obj' took 0.19 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_a649e49c3e64d2b2.obj
+OBJ export of 'xl_a649e49c3e64d2b2.obj' took 13.23 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_8043c69c2b4bfbfc.obj
+OBJ export of 'xl_8043c69c2b4bfbfc.obj' took 1.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_fbc4371efcdade75.obj
+OBJ export of 'xl_fbc4371efcdade75.obj' took 0.17 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_35974b39228923b4.obj
+OBJ export of 'xl_35974b39228923b4.obj' took 0.37 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_c90ef9d046c468c3.obj
+OBJ export of 'xl_c90ef9d046c468c3.obj' took 0.41 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_69de7604a3317595.obj
+OBJ export of 'xl_69de7604a3317595.obj' took 0.20 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_bee82aafde58bbbb.obj
+OBJ export of 'xl_bee82aafde58bbbb.obj' took 0.40 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_05232ce5141967f8.obj
+OBJ export of 'xl_05232ce5141967f8.obj' took 0.16 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_7af27fb377a5ee45.obj
+OBJ export of 'xl_7af27fb377a5ee45.obj' took 0.31 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_a373168bda540eac.obj
+OBJ export of 'xl_a373168bda540eac.obj' took 8.10 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_3ecb96876ba16f55.obj
+OBJ export of 'xl_3ecb96876ba16f55.obj' took 0.69 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_ee0f5779ee4434fe.obj
+OBJ export of 'xl_ee0f5779ee4434fe.obj' took 0.21 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_8bca97d4b75893a9.obj
+OBJ export of 'xl_8bca97d4b75893a9.obj' took 0.49 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_303ad1924571325b.obj
+OBJ export of 'xl_303ad1924571325b.obj' took 5.25 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_065e760c7737a5e4.obj
+OBJ export of 'xl_065e760c7737a5e4.obj' took 0.21 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_2aa947db4bab80f8.obj
+OBJ export of 'xl_2aa947db4bab80f8.obj' took 0.32 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_dc3c53992b0157a6.obj
+OBJ export of 'xl_dc3c53992b0157a6.obj' took 2.68 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_b524615e1865bed5.obj
+OBJ export of 'xl_b524615e1865bed5.obj' took 0.32 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_64047d23da5d023e.obj
+OBJ export of 'xl_64047d23da5d023e.obj' took 0.22 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_8f522e0cd5be74e3.obj
+OBJ export of 'xl_8f522e0cd5be74e3.obj' took 0.31 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_79d146fa96893448.obj
+OBJ export of 'xl_79d146fa96893448.obj' took 0.43 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_399caae25814ebd3.obj
+OBJ export of 'xl_399caae25814ebd3.obj' took 0.50 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_610ec4d2f042666d.obj
+OBJ export of 'xl_610ec4d2f042666d.obj' took 0.18 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_24d5702cff417d69.obj
+OBJ export of 'xl_24d5702cff417d69.obj' took 0.46 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_4f56fd71d86c0572.obj
+OBJ export of 'xl_4f56fd71d86c0572.obj' took 1.47 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_8c2d59a5d43e48e5.obj
+OBJ export of 'xl_8c2d59a5d43e48e5.obj' took 1.91 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_ae5e94042f239aa5.obj
+OBJ export of 'xl_ae5e94042f239aa5.obj' took 0.33 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_c404e5eb049bdb85.obj
+OBJ export of 'xl_c404e5eb049bdb85.obj' took 0.18 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_9c15a7eca96e507e.obj
+OBJ export of 'xl_9c15a7eca96e507e.obj' took 0.50 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_bed4b6fe459155a8.obj
+OBJ export of 'xl_bed4b6fe459155a8.obj' took 1.75 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_fbc863bcec96cf1c.obj
+OBJ export of 'xl_fbc863bcec96cf1c.obj' took 0.59 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_b9f579a94e0df7a0.obj
+OBJ export of 'xl_b9f579a94e0df7a0.obj' took 0.15 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_4ba7d11319673725.obj
+OBJ export of 'xl_4ba7d11319673725.obj' took 0.34 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_f050cb50d4a83c69.obj
+OBJ export of 'xl_f050cb50d4a83c69.obj' took 0.16 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_1f84ce969200a279.obj
+OBJ export of 'xl_1f84ce969200a279.obj' took 0.32 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_ec27c6dc9dae00ed.obj
+OBJ export of 'xl_ec27c6dc9dae00ed.obj' took 0.17 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_63b275b617678237.obj
+OBJ export of 'xl_63b275b617678237.obj' took 2.23 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_d66328a7806d51db.obj
+OBJ export of 'xl_d66328a7806d51db.obj' took 1.30 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_d1800accb7873dbc.obj
+OBJ export of 'xl_d1800accb7873dbc.obj' took 0.38 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_8a9dc0eb95e29a68.obj
+OBJ export of 'xl_8a9dc0eb95e29a68.obj' took 0.80 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_1e4152761add2a1f.obj
+OBJ export of 'xl_1e4152761add2a1f.obj' took 0.18 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_209132225dd4a6a3.obj
+OBJ export of 'xl_209132225dd4a6a3.obj' took 0.20 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_f7ca6fd32dd81de2.obj
+OBJ export of 'xl_f7ca6fd32dd81de2.obj' took 5.95 ms
+
+Blender quit

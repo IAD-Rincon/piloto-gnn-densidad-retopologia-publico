@@ -1,0 +1,15 @@
+862 piezas; Blender 92 s; total 134 s
+motivo_exclusion
+usable                                   569
+la densa no tiene una sola componente    259
+E95 densa-artista sobre el umbral         31
+triángulos fuera de rango                  3
+         tri_densa  iteraciones_voxel  e95_densa_artista  p95_artista_a_densa  p95_densa_a_artista  densa_componentes  densa_aristas_borde
+count     862.0000           862.0000           862.0000             862.0000             862.0000           862.0000                862.0
+mean   156698.9513             1.8063             0.0047               0.0046               0.0015            43.3561                  0.0
+std     16659.1013             0.5607             0.0152               0.0152               0.0019           114.4946                  0.0
+min     94996.0000             1.0000             0.0000               0.0000               0.0000             1.0000                  0.0
+25%    150160.0000             2.0000             0.0008               0.0007               0.0005             1.0000                  0.0
+50%    150524.0000             2.0000             0.0018               0.0018               0.0010             1.0000                  0.0
+75%    154610.0000             2.0000             0.0030               0.0030               0.0019            24.7500                  0.0
+max    199892.0000             6.0000             0.2143               0.2143               0.0292          2291.0000                  0.0

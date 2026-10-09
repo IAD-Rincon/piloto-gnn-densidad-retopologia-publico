@@ -21,3 +21,16 @@ objaverse_xl_github:
   n_lote: 50
   semilla: 4
   bytes_max: 50000000
+
+# ---- E-007 (2026-10-08): la unidad es la PIEZA (componente conexa). Sustituye a la componente principal (E-004).
+piezas:
+  proporcion_quads_min: 0.8         # quads / caras poligonales de la pieza
+  caras_min: 1000
+  caras_max: 30000
+  tol_e95_reparacion: 1.0e-4
+  objaverse_xl:
+    semilla_orden: 4                # permutación fija del pool; se descarga por prefijos de ese orden
+    tanda: 3000
+    meta_piezas: 500                # se detiene al alcanzarla o al llegar al tope
+    tope_archivos: 25000
+    bytes_max: 50000000

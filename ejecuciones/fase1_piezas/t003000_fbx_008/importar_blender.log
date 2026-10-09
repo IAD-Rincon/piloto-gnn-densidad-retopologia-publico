@@ -1,0 +1,426 @@
+00:00.437  image.read       | ERROR IMB_load_image_from_file_descriptor: couldn't get mapping for "~/Documents/Experimentos Tesis/originales/objaverse_xl_github/."
+00:00.438  image.read       | ERROR IMB_load_image_from_file_descriptor: couldn't get mapping for "~/Documents/Experimentos Tesis/originales/objaverse_xl_github/."
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7100
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7500
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7300
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7200
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+WARNING: User property type 'charptr' is not supported
+WARNING: User property type 'KTime' is not supported
+WARNING: User property type 'KTime' is not supported
+WARNING: User property type 'charptr' is not supported
+WARNING: User property type 'KTime' is not supported
+WARNING: User property type 'KTime' is not supported
+WARNING: User property type 'charptr' is not supported
+Info: File exported successfully
+FBX version: 7500
+Info: File exported successfully
+FBX version: 7200
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Error, could not find any file path in  FBXElem(id=b'Texture', props=[2680125336624, b'Map #26\x00\x01Texture', b''], props_type=bytearray(b'LSS'), elems=[FBXElem(id=b'Type', props=[b'TextureVideoClip'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Version', props=[202], props_type=bytearray(b'I'), elems=[]), FBXElem(id=b'TextureName', props=[b'Map #26\x00\x01Texture'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Properties70', props=[], props_type=bytearray(b''), elems=[FBXElem(id=b'P', props=[b'3dsMax', b'Compound', b'', b''], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ClassIDa', b'int', b'Integer', b'', -2004549882], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ClassIDb', b'int', b'Integer', b'', -1611286923], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|SuperClassID', b'int', b'Integer', b'', 3088], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params', b'Compound', b'', b''], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|coords', b'Reference', b'', b'A'], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|preset', b'Integer', b'', b'A', 0], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|roughness', b'Float', b'', b'A', 0.1599999964237213], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|early_wood_color', b'Color', b'', b'A', 0.4588235318660736, 0.16862745583057404, 0.0235294122248888], props_type=bytearray(b'SSSSDDD'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|early_wood_color_map', b'Reference', b'', b'A'], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|late_wood_color_power', b'Float', b'', b'A', 1.0], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|use_manual_late_wood_color', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|manual_late_wood_color', b'Color', b'', b'A', 0.5795469880104065, 0.415147989988327, 0.21576400101184845], props_type=bytearray(b'SSSSDDD'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|manual_late_wood_color_map', b'Reference', b'', b'A'], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|ring_thickness', b'Float', b'', b'A', 0.5], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|diffuse_lobe_weight', b'Float', b'', b'A', 0.800000011920929], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|use_pores', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|pore_type', b'Integer', b'', b'A', 0], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|pore_cell_dim', b'Float', b'', b'A', 0.15000000596046448], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|pore_radius', b'Float', b'', b'A', 0.03999999910593033], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|pore_color_power', b'Float', b'', b'A', 1.399999976158142], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|pore_depth', b'Float', b'', b'A', 0.02500000037252903], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|use_rays', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|ray_color_power', b'Float', b'', b'A', 1.25], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|ray_seg_length_z', b'Float', b'', b'A', 5.0], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|ray_num_slices', b'Integer', b'', b'A', 30], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|ray_ellipse_scale_x', b'Float', b'', b'A', 0.5], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|ray_ellipse_z2x', b'Float', b'', b'A', 10.0], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|late_wood_ratio', b'Float', b'', b'A', 0.09799999743700027], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|early_wood_sharpness', b'Float', b'', b'A', 0.39500001072883606], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|late_wood_sharpness', b'Float', b'', b'A', 0.6679999828338623], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|fiber_perlin_scale_z', b'Float', b'', b'A', 0.10000000149011612], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|diffuse_perlin_scale_z', b'Float', b'', b'A', 0.05000000074505806], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|use_late_wood_bump', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|late_wood_bump_depth', b'Float', b'', b'A', 0.009999999776482582], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|use_groove_roughness', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|groove_roughness', b'Float', b'', b'A', 0.2199999988079071], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|use_fiber_perlin', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|use_fiber_cosine', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|use_growth_perlin', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|use_early_wood_color_perlin', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|use_late_wood_color_perlin', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|use_diffuse_perlin', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|fiber_perlin_prof', b'KString', b'', b'A', b'50 8 25 3 10 1 3 0.2'], props_type=bytearray(b'SSSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|fiber_cosine_prof', b'KString', b'', b'A', b'25 1.5 10 0.5'], props_type=bytearray(b'SSSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|growth_perlin_prof', b'KString', b'', b'A', b'6 2 0.75 0.35'], props_type=bytearray(b'SSSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|diffuse_perlin_prof', b'KString', b'', b'A', b'5.0 0.1 1.0 0.1 0.02 1.0'], props_type=bytearray(b'SSSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|early_wood_color_perlin_prof', b'KString', b'', b'A', b'8 0.4 3 0.6'], props_type=bytearray(b'SSSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|late_wood_color_perlin_prof', b'KString', b'', b'A', b'4.5 0.75'], props_type=bytearray(b'SSSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|scale', b'Float', b'', b'A', 1.0], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|axis', b'Integer', b'', b'A', 2], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|unit_dependent', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[])]), FBXElem(id=b'Media', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'FileName', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'RelativeFilename', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'ModelUVTranslation', props=[0.0, 0.0], props_type=bytearray(b'DD'), elems=[]), FBXElem(id=b'ModelUVScaling', props=[1.0, 1.0], props_type=bytearray(b'DD'), elems=[]), FBXElem(id=b'Texture_Alpha_Source', props=[b'None'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Cropping', props=[0, 0, 0, 0], props_type=bytearray(b'IIII'), elems=[])])
+       Falling back to:  Map #26
+Error, could not find any file path in  FBXElem(id=b'Texture', props=[2680125337104, b'\xe8\xb4\xb4\xe5\x9b\xbe #15\x00\x01Texture', b''], props_type=bytearray(b'LSS'), elems=[FBXElem(id=b'Type', props=[b'TextureVideoClip'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Version', props=[202], props_type=bytearray(b'I'), elems=[]), FBXElem(id=b'TextureName', props=[b'\xe8\xb4\xb4\xe5\x9b\xbe #15\x00\x01Texture'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Properties70', props=[], props_type=bytearray(b''), elems=[FBXElem(id=b'P', props=[b'3dsMax', b'Compound', b'', b''], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ClassIDa', b'int', b'Integer', b'', 329196230], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ClassIDb', b'int', b'Integer', b'', 334932244], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|SuperClassID', b'int', b'Integer', b'', 3088], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params', b'Compound', b'', b''], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|solidcolor', b'ColorAndAlpha', b'', b'A', 0.47058823704719543, 0.26274511218070984, 0.0784313753247261, 1.0], props_type=bytearray(b'SSSSDDDD'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|map', b'Reference', b'', b'A'], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|mapEnabled', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|gamma', b'Float', b'', b'A', 2.200000047683716], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|gain', b'Float', b'', b'A', 1.0], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|params|ReverseGamma', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[])]), FBXElem(id=b'Media', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'FileName', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'RelativeFilename', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'ModelUVTranslation', props=[0.0, 0.0], props_type=bytearray(b'DD'), elems=[]), FBXElem(id=b'ModelUVScaling', props=[1.0, 1.0], props_type=bytearray(b'DD'), elems=[]), FBXElem(id=b'Texture_Alpha_Source', props=[b'None'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Cropping', props=[0, 0, 0, 0], props_type=bytearray(b'IIII'), elems=[])])
+       Falling back to:  贴图 #15
+Error, could not find any file path in  FBXElem(id=b'Texture', props=[2680125334224, b'\xe8\xb4\xb4\xe5\x9b\xbe #16\x00\x01Texture', b''], props_type=bytearray(b'LSS'), elems=[FBXElem(id=b'Type', props=[b'TextureVideoClip'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Version', props=[202], props_type=bytearray(b'I'), elems=[]), FBXElem(id=b'TextureName', props=[b'\xe8\xb4\xb4\xe5\x9b\xbe #16\x00\x01Texture'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Properties70', props=[], props_type=bytearray(b''), elems=[FBXElem(id=b'P', props=[b'3dsMax', b'Compound', b'', b''], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ClassIDa', b'int', b'Integer', b'', -1989217540], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ClassIDb', b'int', b'Integer', b'', 1153266751], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|SuperClassID', b'int', b'Integer', b'', 3088], props_type=bytearray(b'SSSSI'), elems=[])]), FBXElem(id=b'Media', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'FileName', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'RelativeFilename', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'ModelUVTranslation', props=[0.0, 0.0], props_type=bytearray(b'DD'), elems=[]), FBXElem(id=b'ModelUVScaling', props=[1.0, 1.0], props_type=bytearray(b'DD'), elems=[]), FBXElem(id=b'Texture_Alpha_Source', props=[b'None'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Cropping', props=[0, 0, 0, 0], props_type=bytearray(b'IIII'), elems=[])])
+       Falling back to:  贴图 #16
+Error, could not find any file path in  FBXElem(id=b'Texture', props=[2680125324624, b'\xe8\xb4\xb4\xe5\x9b\xbe #14\x00\x01Texture', b''], props_type=bytearray(b'LSS'), elems=[FBXElem(id=b'Type', props=[b'TextureVideoClip'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Version', props=[202], props_type=bytearray(b'I'), elems=[]), FBXElem(id=b'TextureName', props=[b'\xe8\xb4\xb4\xe5\x9b\xbe #14\x00\x01Texture'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Properties70', props=[], props_type=bytearray(b''), elems=[FBXElem(id=b'P', props=[b'3dsMax', b'Compound', b'', b''], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ClassIDa', b'int', b'Integer', b'', 2121471519], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ClassIDb', b'int', b'Integer', b'', 1176483724], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|SuperClassID', b'int', b'Integer', b'', 3088], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections', b'Compound', b'', b''], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|input', b'Vector', b'', b'A', 0.0, 0.0, 0.0], props_type=bytearray(b'SSSSDDD'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|input.connected', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|input.shader', b'Reference', b'', b'A'], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|tangent', b'Vector', b'', b'A', 0.0, 0.0, 0.0], props_type=bytearray(b'SSSSDDD'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|tangent.connected', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|tangent.shader', b'Reference', b'', b'A'], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|normal', b'Vector', b'', b'A', 0.0, 0.0, 0.0], props_type=bytearray(b'SSSSDDD'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|normal.connected', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|normal.shader', b'Reference', b'', b'A'], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|order', b'Integer', b'', b'A', 0], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|invert_x', b'Bool', b'', b'A', 0], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|invert_y', b'Bool', b'', b'A', 0], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|invert_z', b'Bool', b'', b'A', 0], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|color_to_signed', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|tangent_space', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|strength', b'Float', b'', b'A', 1.0], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|strength.connected', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|strength.shader', b'Reference', b'', b'A'], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Results', b'Compound', b'', b''], props_type=bytearray(b'SSSS'), elems=[])]), FBXElem(id=b'Media', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'FileName', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'RelativeFilename', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'ModelUVTranslation', props=[0.0, 0.0], props_type=bytearray(b'DD'), elems=[]), FBXElem(id=b'ModelUVScaling', props=[1.0, 1.0], props_type=bytearray(b'DD'), elems=[]), FBXElem(id=b'Texture_Alpha_Source', props=[b'None'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Cropping', props=[0, 0, 0, 0], props_type=bytearray(b'IIII'), elems=[])])
+       Falling back to:  贴图 #14
+Error, could not find any file path in  FBXElem(id=b'Texture', props=[2680125324144, b'\xe8\xb4\xb4\xe5\x9b\xbe #11\x00\x01Texture', b''], props_type=bytearray(b'LSS'), elems=[FBXElem(id=b'Type', props=[b'TextureVideoClip'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Version', props=[202], props_type=bytearray(b'I'), elems=[]), FBXElem(id=b'TextureName', props=[b'\xe8\xb4\xb4\xe5\x9b\xbe #11\x00\x01Texture'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Properties70', props=[], props_type=bytearray(b''), elems=[FBXElem(id=b'P', props=[b'3dsMax', b'Compound', b'', b''], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ClassIDa', b'int', b'Integer', b'', -1989217540], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ClassIDb', b'int', b'Integer', b'', 1153266751], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|SuperClassID', b'int', b'Integer', b'', 3088], props_type=bytearray(b'SSSSI'), elems=[])]), FBXElem(id=b'Media', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'FileName', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'RelativeFilename', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'ModelUVTranslation', props=[0.0, 0.0], props_type=bytearray(b'DD'), elems=[]), FBXElem(id=b'ModelUVScaling', props=[1.0, 1.0], props_type=bytearray(b'DD'), elems=[]), FBXElem(id=b'Texture_Alpha_Source', props=[b'None'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Cropping', props=[0, 0, 0, 0], props_type=bytearray(b'IIII'), elems=[])])
+       Falling back to:  贴图 #11
+Error, could not find any file path in  FBXElem(id=b'Texture', props=[2680125332304, b'\xe8\xb4\xb4\xe5\x9b\xbe #8\x00\x01Texture', b''], props_type=bytearray(b'LSS'), elems=[FBXElem(id=b'Type', props=[b'TextureVideoClip'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Version', props=[202], props_type=bytearray(b'I'), elems=[]), FBXElem(id=b'TextureName', props=[b'\xe8\xb4\xb4\xe5\x9b\xbe #8\x00\x01Texture'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Properties70', props=[], props_type=bytearray(b''), elems=[FBXElem(id=b'P', props=[b'3dsMax', b'Compound', b'', b''], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ClassIDa', b'int', b'Integer', b'', 2121471519], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ClassIDb', b'int', b'Integer', b'', 1176483724], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|SuperClassID', b'int', b'Integer', b'', 3088], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections', b'Compound', b'', b''], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|input', b'Vector', b'', b'A', 0.0, 0.0, 0.0], props_type=bytearray(b'SSSSDDD'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|input.connected', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|input.shader', b'Reference', b'', b'A'], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|tangent', b'Vector', b'', b'A', 0.0, 0.0, 0.0], props_type=bytearray(b'SSSSDDD'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|tangent.connected', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|tangent.shader', b'Reference', b'', b'A'], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|normal', b'Vector', b'', b'A', 0.0, 0.0, 0.0], props_type=bytearray(b'SSSSDDD'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|normal.connected', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|normal.shader', b'Reference', b'', b'A'], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|order', b'Integer', b'', b'A', 0], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|invert_x', b'Bool', b'', b'A', 0], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|invert_y', b'Bool', b'', b'A', 0], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|invert_z', b'Bool', b'', b'A', 0], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|color_to_signed', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|tangent_space', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|strength', b'Float', b'', b'A', 1.0], props_type=bytearray(b'SSSSF'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|strength.connected', b'Bool', b'', b'A', 1], props_type=bytearray(b'SSSSI'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Parameters/Connections|strength.shader', b'Reference', b'', b'A'], props_type=bytearray(b'SSSS'), elems=[]), FBXElem(id=b'P', props=[b'3dsMax|ai_normal_map Results', b'Compound', b'', b''], props_type=bytearray(b'SSSS'), elems=[])]), FBXElem(id=b'Media', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'FileName', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'RelativeFilename', props=[b''], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'ModelUVTranslation', props=[0.0, 0.0], props_type=bytearray(b'DD'), elems=[]), FBXElem(id=b'ModelUVScaling', props=[1.0, 1.0], props_type=bytearray(b'DD'), elems=[]), FBXElem(id=b'Texture_Alpha_Source', props=[b'None'], props_type=bytearray(b'S'), elems=[]), FBXElem(id=b'Cropping', props=[0, 0, 0, 0], props_type=bytearray(b'IIII'), elems=[])])
+       Falling back to:  贴图 #8
+WARNING: material link b'3dsMax|Parameters|base_color_map' ignored
+WARNING: material link b'3dsMax|Parameters|reflectivity_map' ignored
+WARNING: material link b'3dsMax|Parameters|bump_map' ignored
+WARNING: material link b'3dsMax|Parameters|base_color_map' ignored
+WARNING: material link b'3dsMax|Parameters|bump_map' ignored
+Info: File exported successfully
+FBX version: 7300
+Info: File exported successfully
+FBX version: 7400
+WARNING: User property type 'charptr' is not supported
+WARNING: User property type 'KTime' is not supported
+WARNING: User property type 'KTime' is not supported
+WARNING: User property type 'charptr' is not supported
+WARNING: User property type 'KTime' is not supported
+WARNING: User property type 'KTime' is not supported
+WARNING: User property type 'charptr' is not supported
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7700
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7500
+Info: File exported successfully
+FBX version: 7500
+WARNING: material link b'Maya|TEX_global_diffuse_cube' ignored
+WARNING: material link b'Maya|TEX_global_specular_cube' ignored
+WARNING: material link b'Maya|TEX_brdf_lut' ignored
+WARNING: material link b'Maya|TEX_color_map' ignored
+WARNING: material link b'Maya|TEX_global_diffuse_cube' ignored
+WARNING: material link b'Maya|TEX_global_specular_cube' ignored
+WARNING: material link b'Maya|TEX_brdf_lut' ignored
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7500
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7500
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+WARNING: User property type 'Short' is not supported
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7700
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+cannot parse UDP3DSMAX custom property '*********************************************', ignoring...
+cannot parse UDP3DSMAX custom property '              Vertex Declaration', ignoring...
+cannot parse UDP3DSMAX custom property '*********************************************', ignoring...
+cannot parse UDP3DSMAX custom property '*********************************************', ignoring...
+cannot parse UDP3DSMAX custom property '              Vertex streams', ignoring...
+cannot parse UDP3DSMAX custom property '*********************************************', ignoring...
+cannot parse UDP3DSMAX custom property '*********************************************', ignoring...
+cannot parse UDP3DSMAX custom property '              Index stream', ignoring...
+cannot parse UDP3DSMAX custom property '*********************************************', ignoring...
+cannot parse UDP3DSMAX custom property '*********************************************', ignoring...
+cannot parse UDP3DSMAX custom property '              Vertex Shader', ignoring...
+cannot parse UDP3DSMAX custom property '*********************************************', ignoring...
+cannot parse UDP3DSMAX custom property '*********************************************', ignoring...
+cannot parse UDP3DSMAX custom property '              Pixel Shader', ignoring...
+cannot parse UDP3DSMAX custom property '*********************************************', ignoring...
+cannot parse UDP3DSMAX custom property '*********************************************', ignoring...
+cannot parse UDP3DSMAX custom property '              Textures', ignoring...
+cannot parse UDP3DSMAX custom property '*********************************************', ignoring...
+cannot parse UDP3DSMAX custom property '*********************************************', ignoring...
+cannot parse UDP3DSMAX custom property '              RenderState', ignoring...
+cannot parse UDP3DSMAX custom property '*********************************************', ignoring...
+cannot parse UDP3DSMAX custom property '*********************************************', ignoring...
+cannot parse UDP3DSMAX custom property '              Render Target', ignoring...
+cannot parse UDP3DSMAX custom property '*********************************************', ignoring...
+cannot parse UDP3DSMAX custom property '*********************************************', ignoring...
+cannot parse UDP3DSMAX custom property '              ViewPort', ignoring...
+cannot parse UDP3DSMAX custom property '*********************************************', ignoring...
+Info: File exported successfully
+FBX version: 7100
+Info: File exported successfully
+FBX version: 7400
+WARNING: User property type 'charptr' is not supported
+WARNING: User property type 'KTime' is not supported
+WARNING: User property type 'KTime' is not supported
+WARNING: User property type 'charptr' is not supported
+WARNING: User property type 'KTime' is not supported
+WARNING: User property type 'KTime' is not supported
+WARNING: User property type 'charptr' is not supported
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7700
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+FBX version: 7400
+Info: File exported successfully
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_59c101e3db74e19b.obj
+OBJ export of 'xl_59c101e3db74e19b.obj' took 0.22 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_91c15acd6cd8dd07.obj
+OBJ export of 'xl_91c15acd6cd8dd07.obj' took 1.35 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_a15601ec975f76bd.obj
+OBJ export of 'xl_a15601ec975f76bd.obj' took 0.18 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_fc6a26c49cb208d6.obj
+OBJ export of 'xl_fc6a26c49cb208d6.obj' took 0.22 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_a8a537b75ead4613.obj
+OBJ export of 'xl_a8a537b75ead4613.obj' took 1.34 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_8432eb19f234fb92.obj
+OBJ export of 'xl_8432eb19f234fb92.obj' took 0.23 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_d430cb8f64a025e0.obj
+OBJ export of 'xl_d430cb8f64a025e0.obj' took 1.84 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_3403809821439273.obj
+OBJ export of 'xl_3403809821439273.obj' took 0.33 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_7f08c80e8390c8aa.obj
+OBJ export of 'xl_7f08c80e8390c8aa.obj' took 0.14 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_c79f6c3a355c49a9.obj
+OBJ export of 'xl_c79f6c3a355c49a9.obj' took 0.48 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_18bb094c83dac737.obj
+OBJ export of 'xl_18bb094c83dac737.obj' took 0.21 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_0ca880d5b4520210.obj
+OBJ export of 'xl_0ca880d5b4520210.obj' took 0.16 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_840dbcbd48e9a36d.obj
+OBJ export of 'xl_840dbcbd48e9a36d.obj' took 0.38 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_2444e2a2d66e2e6d.obj
+OBJ export of 'xl_2444e2a2d66e2e6d.obj' took 0.48 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_c1c4bfa7c1486f8d.obj
+OBJ export of 'xl_c1c4bfa7c1486f8d.obj' took 0.28 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_18b601038a4c3a1e.obj
+OBJ export of 'xl_18b601038a4c3a1e.obj' took 2.68 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_2d336ab6ed124330.obj
+OBJ export of 'xl_2d336ab6ed124330.obj' took 0.22 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_b42394471a2c77c6.obj
+OBJ export of 'xl_b42394471a2c77c6.obj' took 0.17 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_710acec94064d0f1.obj
+OBJ export of 'xl_710acec94064d0f1.obj' took 0.39 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_686dcd3d0f5ba132.obj
+OBJ export of 'xl_686dcd3d0f5ba132.obj' took 8.24 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_833f6bdd40cedb50.obj
+OBJ export of 'xl_833f6bdd40cedb50.obj' took 0.24 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_1ead9a68a8f1f157.obj
+OBJ export of 'xl_1ead9a68a8f1f157.obj' took 0.16 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_cfc81e58b8cec1b3.obj
+OBJ export of 'xl_cfc81e58b8cec1b3.obj' took 2.65 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_594c8610b0be9b1b.obj
+OBJ export of 'xl_594c8610b0be9b1b.obj' took 0.36 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_c4e3255d4ef59885.obj
+OBJ export of 'xl_c4e3255d4ef59885.obj' took 0.58 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_c4863e6e72323bbb.obj
+OBJ export of 'xl_c4863e6e72323bbb.obj' took 0.26 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_583ac19d516859ac.obj
+OBJ export of 'xl_583ac19d516859ac.obj' took 0.42 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_6cdb65ca731dbd39.obj
+OBJ export of 'xl_6cdb65ca731dbd39.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_3dc94d496de1f6da.obj
+OBJ export of 'xl_3dc94d496de1f6da.obj' took 0.43 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_2d869bf1680f6c45.obj
+OBJ export of 'xl_2d869bf1680f6c45.obj' took 0.21 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_93a2997c7ea5636f.obj
+OBJ export of 'xl_93a2997c7ea5636f.obj' took 2.18 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_06cafa8d9fc80d3d.obj
+OBJ export of 'xl_06cafa8d9fc80d3d.obj' took 0.21 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_8b10ce04abaafd3d.obj
+OBJ export of 'xl_8b10ce04abaafd3d.obj' took 3.76 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_bb90332fb85b8bd9.obj
+OBJ export of 'xl_bb90332fb85b8bd9.obj' took 0.26 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_4a62412978329b37.obj
+OBJ export of 'xl_4a62412978329b37.obj' took 10.46 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_1ab2615711adab90.obj
+OBJ export of 'xl_1ab2615711adab90.obj' took 3.92 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_cbfab5f24679cdd4.obj
+OBJ export of 'xl_cbfab5f24679cdd4.obj' took 0.59 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_f37f797fe790fda8.obj
+OBJ export of 'xl_f37f797fe790fda8.obj' took 0.17 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_0004634d221e7c04.obj
+OBJ export of 'xl_0004634d221e7c04.obj' took 0.43 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_5d2dbcc1da8a148e.obj
+OBJ export of 'xl_5d2dbcc1da8a148e.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_2b61dd64338244e8.obj
+OBJ export of 'xl_2b61dd64338244e8.obj' took 0.29 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_ce7512ca56212444.obj
+OBJ export of 'xl_ce7512ca56212444.obj' took 4.89 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_d7756d3349ff89e0.obj
+OBJ export of 'xl_d7756d3349ff89e0.obj' took 0.32 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_a3d4e2923323f7a5.obj
+OBJ export of 'xl_a3d4e2923323f7a5.obj' took 0.36 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_7d83522851a316ff.obj
+OBJ export of 'xl_7d83522851a316ff.obj' took 2.63 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_cae5cae0f5052205.obj
+OBJ export of 'xl_cae5cae0f5052205.obj' took 0.60 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_1265ddd860d65772.obj
+OBJ export of 'xl_1265ddd860d65772.obj' took 0.13 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_ff08650ea4bb4b1e.obj
+OBJ export of 'xl_ff08650ea4bb4b1e.obj' took 0.40 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_23f1adf70b44da7a.obj
+OBJ export of 'xl_23f1adf70b44da7a.obj' took 0.33 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_52b5b35c4d7796ff.obj
+OBJ export of 'xl_52b5b35c4d7796ff.obj' took 2.62 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_eb7e8bca9919d739.obj
+OBJ export of 'xl_eb7e8bca9919d739.obj' took 0.45 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_3fd284305a72bf71.obj
+OBJ export of 'xl_3fd284305a72bf71.obj' took 0.31 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_6a5e03999e7a15a6.obj
+OBJ export of 'xl_6a5e03999e7a15a6.obj' took 1.68 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_23ca041c03b57db3.obj
+OBJ export of 'xl_23ca041c03b57db3.obj' took 0.35 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_fd8a9f208666542e.obj
+OBJ export of 'xl_fd8a9f208666542e.obj' took 0.54 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_4609bf8b2fc7b816.obj
+OBJ export of 'xl_4609bf8b2fc7b816.obj' took 1.97 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_ee02e29674dcb394.obj
+OBJ export of 'xl_ee02e29674dcb394.obj' took 2.87 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_0c8fb0cd78e4aea5.obj
+OBJ export of 'xl_0c8fb0cd78e4aea5.obj' took 0.14 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_3aa52a5a2dfa961d.obj
+OBJ export of 'xl_3aa52a5a2dfa961d.obj' took 0.16 ms
+Writing to ~/Documents/Experimentos Tesis/derivados/fase1/xl_importado/xl_ecdc83c70a340887.obj
+OBJ export of 'xl_ecdc83c70a340887.obj' took 0.30 ms
+
+Blender quit

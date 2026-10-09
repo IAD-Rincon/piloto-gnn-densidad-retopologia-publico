@@ -67,3 +67,15 @@ Con N = 10,000 el sesgo llega a +1.05 % (toro), del mismo orden que el CV; con N
 - **Desviaciones que implica y que requieren confirmación:** (a) en Objaverse-XL/GitHub no existen las anotaciones de calidad, escena, multiobjeto ni transparencia de Objaverse++; (b) las licencias de GitHub no son CC-BY/CC0 en su mayoría: se propone admitir licencias permisivas (MIT, Apache-2.0, BSD, Unlicense, CC0, CC-BY); (c) no se abren `.blend` de repositorios arbitrarios.
 - **Resultado del lote piloto:** `metricas/fase1_fuentes_quads_resumen.json`. Pasan todos los filtros: Poly Haven 71/509, Human Base Meshes 11/382 objetos, Objaverse-XL/GitHub 3/47.
 - **Estado:** pendiente de aprobación de Iván antes de la descarga masiva.
+
+### Adenda a E-006 (2026-10-08): aprobada para pruebas
+
+Iván Rincón, sesión del 2026-10-08: "Hagamos pruebas con lo que se pueda." Se adoptan Poly Haven, Human Base Meshes y Objaverse-XL/GitHub (`.obj`/`.fbx`) con licencias CC0, CC-BY, MIT, Apache-2.0, BSD y Unlicense. Human Base Meshes entra al conjunto (no se reservó como control). La descarga de Objaverse-XL se detuvo en la primera tanda (3,000 archivos intentados) al superar la meta de 500 piezas. Licencia, autor, URL y SHA-256 de cada original: `grupos/identidad.csv`, `grupos/xl_descargas.csv`, `grupos/fuentes_quads_manifiesto.csv`.
+
+## E-007 · La unidad es la pieza (componente conexa) (2026-10-08)
+
+- **Sustituye a:** E-004 (componente principal) y al filtro "una sola componente" del protocolo. `umbral_area_principal` deja de existir.
+- **Instrucción de Iván Rincón (2026-10-08):** "El objetivo de ahora mismo es un remesher de una sola malla; si hay objetos con varias piezas, hay que separarlos y usarlos como individuales."
+- **Regla:** cada archivo se separa en componentes conexas (tras fusionar vértices y quitar caras duplicadas/degeneradas). Cada pieza se evalúa por separado: caras poligonales en [1,000, 30,000], quads/caras > 0.8 y manifold. Las piezas de un mismo archivo o autor quedan en el mismo grupo de identidad y nunca se reparten entre particiones.
+- **Decisiones de implementación (Claude Code), fijadas en YAML antes de correr:** (a) solo se aceptan piezas ya manifold, sin reparación, para conservar sus caras poligonales (más estricto que "o reparable" del protocolo); (b) la malla densa debe tener una sola componente, 100k–200k triángulos y E95 densa-artista ≤ 0.02 (`config/fase1_densa.yaml`); (c) casi-duplicados por histograma D2 (1,000,000 pares, 32 intervalos, distancia L1 < 0.03).
+- **Consecuencia para el diseño:** la unidad independiente pasa de "modelo 3D" a "grupo de identidad"; las piezas son observaciones anidadas en su grupo.

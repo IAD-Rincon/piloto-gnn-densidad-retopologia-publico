@@ -1,0 +1,508 @@
+{
+ "xl_26160422be4b8b4f": {
+  "objetos_malla": 1,
+  "caras": 92,
+  "tris": 92,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_1b99f18c0234ac74": {
+  "objetos_malla": 1,
+  "caras": 940,
+  "tris": 200,
+  "quads": 657,
+  "ngons": 83,
+  "modificadores": []
+ },
+ "xl_10a19af8f2514d07": {
+  "objetos_malla": 8,
+  "caras": 1251,
+  "tris": 26,
+  "quads": 1221,
+  "ngons": 4,
+  "modificadores": [
+   "ARMATURE"
+  ]
+ },
+ "xl_6d0f598a80a92957": {
+  "objetos_malla": 1,
+  "caras": 669,
+  "tris": 1,
+  "quads": 632,
+  "ngons": 36,
+  "modificadores": []
+ },
+ "xl_bf700363e78d8217": {
+  "objetos_malla": 1,
+  "caras": 64,
+  "tris": 16,
+  "quads": 48,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_aeccdd78c08b3a70": {
+  "objetos_malla": 1,
+  "caras": 1056,
+  "tris": 1056,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_55c0a1110ee8dcd0": {
+  "objetos_malla": 1,
+  "caras": 120,
+  "tris": 120,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_0a7a73bf44cdb6a2": {
+  "objetos_malla": 1,
+  "caras": 377,
+  "tris": 1,
+  "quads": 365,
+  "ngons": 11,
+  "modificadores": []
+ },
+ "xl_788d970446ae582c": {
+  "objetos_malla": 1,
+  "caras": 160,
+  "tris": 1,
+  "quads": 143,
+  "ngons": 16,
+  "modificadores": [
+   "ARMATURE"
+  ]
+ },
+ "xl_94d9ff83c6eb4f62": {
+  "objetos_malla": 1,
+  "caras": 91,
+  "tris": 0,
+  "quads": 91,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_7b0480aeadd522bc": {
+  "objetos_malla": 2,
+  "caras": 1450,
+  "tris": 8,
+  "quads": 1424,
+  "ngons": 18,
+  "modificadores": [
+   "ARMATURE"
+  ]
+ },
+ "xl_582fec47796aa8d9": {
+  "objetos_malla": 1,
+  "caras": 94,
+  "tris": 0,
+  "quads": 94,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_2a9c2157fb3814c6": {
+  "objetos_malla": 1,
+  "caras": 4629,
+  "tris": 0,
+  "quads": 4628,
+  "ngons": 1,
+  "modificadores": [
+   "ARMATURE"
+  ]
+ },
+ "xl_ff086e8a9152c0d8": {
+  "objetos_malla": 1,
+  "caras": 288,
+  "tris": 32,
+  "quads": 256,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_233ccf925582fcac": {
+  "objetos_malla": 3,
+  "caras": 379875,
+  "tris": 112222,
+  "quads": 267653,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_374fa9aa9c3bd40d": {
+  "objetos_malla": 2,
+  "caras": 346,
+  "tris": 2,
+  "quads": 342,
+  "ngons": 2,
+  "modificadores": []
+ },
+ "xl_fef1a89a6ead7004": {
+  "objetos_malla": 1,
+  "caras": 14646,
+  "tris": 16,
+  "quads": 14620,
+  "ngons": 10,
+  "modificadores": []
+ },
+ "xl_cd736e43a69b73b6": {
+  "objetos_malla": 1,
+  "caras": 33,
+  "tris": 32,
+  "quads": 0,
+  "ngons": 1,
+  "modificadores": []
+ },
+ "xl_931bfd1c506af1a2": {
+  "objetos_malla": 9,
+  "caras": 779,
+  "tris": 716,
+  "quads": 63,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_dae88a31d06a7629": {
+  "objetos_malla": 1,
+  "caras": 13050,
+  "tris": 13050,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": [
+   "ARMATURE"
+  ]
+ },
+ "xl_8c8c29e8852ff404": {
+  "objetos_malla": 1,
+  "caras": 142,
+  "tris": 20,
+  "quads": 120,
+  "ngons": 2,
+  "modificadores": []
+ },
+ "xl_cb81a3c15ca8733f": {
+  "objetos_malla": 2,
+  "caras": 25342,
+  "tris": 1572,
+  "quads": 23770,
+  "ngons": 0,
+  "modificadores": [
+   "ARMATURE"
+  ]
+ },
+ "xl_1c6d5616e8328057": {
+  "objetos_malla": 3,
+  "caras": 7857,
+  "tris": 7857,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": [
+   "ARMATURE"
+  ]
+ },
+ "xl_40b38247467afaba": {
+  "objetos_malla": 7,
+  "caras": 5174,
+  "tris": 0,
+  "quads": 5174,
+  "ngons": 0,
+  "modificadores": [
+   "ARMATURE"
+  ]
+ },
+ "xl_044ad20ebd824408": {
+  "objetos_malla": 1,
+  "caras": 32,
+  "tris": 15,
+  "quads": 15,
+  "ngons": 2,
+  "modificadores": []
+ },
+ "xl_f4c9ac0764545a86": {
+  "objetos_malla": 2,
+  "caras": 367,
+  "tris": 0,
+  "quads": 367,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_519a7961f304dba9": {
+  "objetos_malla": 7,
+  "caras": 2788,
+  "tris": 2780,
+  "quads": 8,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_7f7ba717d6cfbad6": {
+  "objetos_malla": 21,
+  "caras": 10680,
+  "tris": 0,
+  "quads": 10656,
+  "ngons": 24,
+  "modificadores": []
+ },
+ "xl_ff3b0d4f30236d81": {
+  "objetos_malla": 1,
+  "caras": 111,
+  "tris": 0,
+  "quads": 103,
+  "ngons": 8,
+  "modificadores": []
+ },
+ "xl_3f06575776d37e7b": {
+  "objetos_malla": 1,
+  "caras": 455,
+  "tris": 1,
+  "quads": 447,
+  "ngons": 7,
+  "modificadores": []
+ },
+ "xl_6ab78cd673083595": {
+  "objetos_malla": 7,
+  "caras": 1337,
+  "tris": 144,
+  "quads": 1171,
+  "ngons": 22,
+  "modificadores": []
+ },
+ "xl_d4442aecf262f890": {
+  "objetos_malla": 1,
+  "caras": 10000,
+  "tris": 0,
+  "quads": 10000,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_4b2666a2ff574ecd": {
+  "objetos_malla": 1,
+  "caras": 51,
+  "tris": 0,
+  "quads": 51,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_b1372d29ff80a4f6": {
+  "objetos_malla": 1,
+  "caras": 20,
+  "tris": 20,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_056e48c4fb14d290": {
+  "objetos_malla": 24,
+  "caras": 42129,
+  "tris": 171,
+  "quads": 41958,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_c68ad22362034602": {
+  "objetos_malla": 1,
+  "caras": 46108,
+  "tris": 46108,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": [
+   "ARMATURE"
+  ]
+ },
+ "xl_35a7321d8177fceb": {
+  "objetos_malla": 1,
+  "caras": 220,
+  "tris": 188,
+  "quads": 32,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_b05c30e38d783aa9": {
+  "objetos_malla": 1,
+  "caras": 1512,
+  "tris": 1512,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_5acce295b6e0d468": {
+  "objetos_malla": 1,
+  "caras": 34,
+  "tris": 0,
+  "quads": 34,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_ad1819fdaf98c5ba": {
+  "objetos_malla": 25,
+  "caras": 31476,
+  "tris": 2985,
+  "quads": 28444,
+  "ngons": 47,
+  "modificadores": [
+   "ARMATURE"
+  ]
+ },
+ "xl_e901a64ddc7e0299": {
+  "objetos_malla": 1,
+  "caras": 85,
+  "tris": 0,
+  "quads": 81,
+  "ngons": 4,
+  "modificadores": []
+ },
+ "xl_4c7976d1b50c1013": {
+  "objetos_malla": 5,
+  "caras": 9249,
+  "tris": 9249,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_16b3514655da92e9": {
+  "objetos_malla": 1,
+  "caras": 142,
+  "tris": 39,
+  "quads": 102,
+  "ngons": 1,
+  "modificadores": []
+ },
+ "xl_3c7bee19fb7beb8d": {
+  "objetos_malla": 1,
+  "caras": 6,
+  "tris": 0,
+  "quads": 6,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_c29f5e265426ec80": {
+  "objetos_malla": 1,
+  "caras": 108,
+  "tris": 0,
+  "quads": 84,
+  "ngons": 24,
+  "modificadores": []
+ },
+ "xl_f7ac379dd4fe7956": {
+  "objetos_malla": 1,
+  "caras": 304,
+  "tris": 28,
+  "quads": 276,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_dc7c290bedb2e9dd": {
+  "objetos_malla": 1,
+  "caras": 84,
+  "tris": 27,
+  "quads": 56,
+  "ngons": 1,
+  "modificadores": []
+ },
+ "xl_e028e78fc83eb2cb": {
+  "objetos_malla": 3,
+  "caras": 40,
+  "tris": 0,
+  "quads": 40,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_734ef8a927b52135": {
+  "objetos_malla": 1,
+  "caras": 197,
+  "tris": 18,
+  "quads": 166,
+  "ngons": 13,
+  "modificadores": []
+ },
+ "xl_2ce7da8c61d3f753": {
+  "objetos_malla": 1,
+  "caras": 72,
+  "tris": 72,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_6ff16de3dd37c2cd": {
+  "objetos_malla": 5,
+  "caras": 878,
+  "tris": 34,
+  "quads": 844,
+  "ngons": 0,
+  "modificadores": [
+   "ARMATURE"
+  ]
+ },
+ "xl_20e4d2f097965ea0": {
+  "objetos_malla": 1,
+  "caras": 6,
+  "tris": 0,
+  "quads": 6,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_4c38b79dfa016705": {
+  "objetos_malla": 1,
+  "caras": 40,
+  "tris": 0,
+  "quads": 40,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_f122d8239a58715a": {
+  "objetos_malla": 93,
+  "caras": 1649958,
+  "tris": 1612194,
+  "quads": 37764,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_cd7d36d58bbf236b": {
+  "objetos_malla": 1,
+  "caras": 7068,
+  "tris": 1488,
+  "quads": 5580,
+  "ngons": 0,
+  "modificadores": [
+   "ARMATURE"
+  ]
+ },
+ "xl_fbfad8eb59e7e833": {
+  "objetos_malla": 1,
+  "caras": 4549,
+  "tris": 4549,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": [
+   "ARMATURE"
+  ]
+ },
+ "xl_77f0271690af2cea": {
+  "objetos_malla": 1,
+  "caras": 88,
+  "tris": 12,
+  "quads": 76,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_eeea62b1a32aaa26": {
+  "objetos_malla": 1,
+  "caras": 900,
+  "tris": 60,
+  "quads": 840,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_953bc01a53115770": {
+  "objetos_malla": 1,
+  "caras": 12,
+  "tris": 12,
+  "quads": 0,
+  "ngons": 0,
+  "modificadores": []
+ },
+ "xl_1bb75840470c9bb1": {
+  "objetos_malla": 2,
+  "caras": 347,
+  "tris": 90,
+  "quads": 257,
+  "ngons": 0,
+  "modificadores": []
+ }
+}

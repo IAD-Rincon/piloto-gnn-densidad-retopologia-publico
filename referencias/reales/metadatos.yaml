@@ -1,0 +1,10 @@
+# Conjunto real (test_real): pares propios de Iván. NO se usa para entrenar ni para elegir nada.
+# Agrega de 10 a 12 pares; una entrada por par. Unidad: una sola malla (pieza) por par.
+pares:
+  # - id: real_001
+  #   procedencia: "esculpido propio en ZBrush, 2026"
+  #   licencia: "propia"
+  #   malla_densa: real_001_densa.ply           # relativo a esta carpeta
+  #   retopologia_manual: real_001_retopo.obj   # quads, SIN triangular
+  #   tiempo_humano_min: 0                      # tiempo de la retopología manual
+  #   notas: ""
