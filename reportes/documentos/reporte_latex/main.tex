@@ -1,0 +1,631 @@
+% !TEX program = xelatex
+% Compilar con: latexmk -xelatex main.tex
+\documentclass[11pt]{article}
+
+% ---------- Tipografía e idioma ----------
+\usepackage{mathptmx}
+\usepackage[no-math]{fontspec}
+\setmainfont{texgyretermes}[
+  Path = ./fuentes/,
+  Extension = .otf,
+  UprightFont = *-regular,
+  BoldFont = *-bold,
+  ItalicFont = *-italic,
+  BoldItalicFont = *-bolditalic]
+\setmonofont{lmmono10-regular.otf}[Path = ./fuentes/, Scale=0.92]
+\usepackage{polyglossia}
+\setmainlanguage{spanish}
+\gappto\captionsspanish{\renewcommand{\tablename}{Tabla}\renewcommand{\listtablename}{Índice de tablas}}
+\usepackage{microtype}
+
+% ---------- Página ----------
+\usepackage[letterpaper, top=2.5cm, bottom=2.5cm, left=2.6cm, right=2.6cm]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancyhead[L]{\small\itshape Piloto de factibilidad GNN--densidad}
+\fancyhead[R]{\small\itshape Rincón Grajales}
+\fancyfoot[C]{\small\thepage}
+\setlength{\headheight}{14pt}
+
+% ---------- Tablas, figuras, listas ----------
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage[para]{threeparttable}
+\usepackage[font=small, labelfont=bf, labelsep=period, justification=justified, singlelinecheck=false]{caption}
+\usepackage{subcaption}
+\usepackage{enumitem}
+\setlist{itemsep=2pt, topsep=4pt, parsep=0pt}
+\usepackage{float}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning, fit}
+\usepackage{amsmath}
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries}{\thesection.}{0.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection.}{0.6em}{}
+\titleformat{\subsubsection}{\normalsize\itshape}{\thesubsubsection.}{0.6em}{}
+\titlespacing*{\section}{0pt}{14pt}{6pt}
+\titlespacing*{\subsection}{0pt}{10pt}{4pt}
+\usepackage[hidelinks]{hyperref}
+
+\renewcommand{\arraystretch}{1.12}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcommand{\tp}{\texttt{test\_proxy}}
+\newcommand{\vl}{\texttt{val}}
+\newcommand{\tr}{\texttt{train}}
+\newcommand{\Ecf}{\mathrm{E}_{95}}
+\newcommand{\term}[1]{\emph{#1}}
+
+\title{\vspace{-1.2cm}\textbf{Piloto de factibilidad de una red neuronal de grafos\\ para predecir la densidad poligonal en retopología 3D}\\[4pt]
+\large Fases 0 a 3: instrumentos, datos, mapas de densidad y Etapa A}
+\author{Iván Antonio Rincón Grajales\\[2pt]
+\small Maestría en Ciencias e Innovación Tecnológica, Universidad Politécnica de Chiapas\\
+\small Técnicas Experimentales (E-TEX-01)\\[2pt]
+\small Director de tesis: Mtro.\ Josué Renán Velázquez González\\ \small Codirector: Mtro.\ Ali Santiago López Zunún}
+\date{\small Reporte de avance, versión 0.3 · 9 de octubre de 2026\\ \small Código y datos: \textit{commit} \texttt{6ecafb2}}
+
+\begin{document}
+\maketitle
+\thispagestyle{fancy}
+
+\begin{abstract}
+\noindent La retopología convierte una malla 3D densa en una malla ligera de cuadriláteros, y la decisión central es dónde concentrar los polígonos. Este piloto evalúa un sistema híbrido en el que una red neuronal de grafos (GNN) estima únicamente un mapa de densidad poligonal y un remallador determinista construye la malla. Se calibró el instrumento principal de error geométrico, $\Ecf$, contra desplazamientos conocidos (pendiente 0.9995, $R^2 = 0.9999997$; coeficiente de variación $<1\,\%$; concordancia con una implementación independiente dentro de 0.43\,\%). Se construyó un conjunto de 569 piezas con topología de artista en 126 grupos de identidad, particionado sin fuga, y se adaptó QuadriFlow para aceptar un campo de tamaño por vértice (763 de 765 corridas completadas, 100\,\% de cuadriláteros). En validación, el mapa de densidad derivado del artista produjo entre 23 y 45\,\% más $\Ecf$ que un mapa basado en curvatura, lo que contradice un supuesto del protocolo. En la Etapa A, las tres arquitecturas de grafos superaron a un perceptrón sin aristas ($F(3,16) = 2184.6$, $p < 10^{-20}$). La mejor (GAT) alcanzó $\rho = 0.582$ frente a $0.541$ de la curvatura, una ventaja de 0.040 [IC 95\,\%: 0.037, 0.043], inferior al umbral prefijado de 0.10 y no distinguible de cero al nivel de grupo de identidad (Wilcoxon, $p = 0.57$, $n = 19$). El conjunto de prueba no se ha abierto.
+
+\medskip
+\noindent\textbf{Palabras clave:} retopología, redes neuronales de grafos, densidad poligonal, remallado en cuadriláteros, diseño experimental, calibración de instrumentos.
+\end{abstract}
+
+\section{Introducción}
+
+Los objetos tridimensionales que se usan en animación, videojuegos y realidad virtual se representan con \term{mallas poligonales}: superficies formadas por \term{vértices} (puntos con coordenadas $x, y, z$), \term{aristas} (segmentos entre vértices) y \term{caras} (los polígonos que delimitan las aristas). Las mallas que producen los escáneres o la escultura digital tienen cientos de miles de caras y no se pueden animar ni mostrar en tiempo real con eficiencia. La \term{retopología} consiste en reconstruirlas como mallas ligeras, de unos pocos miles de caras, que conserven la forma.
+
+Los artistas hacen la retopología a mano y en \term{cuadriláteros} (\term{quads}), porque los quads se organizan en filas que siguen los contornos del objeto, se deforman de manera predecible y son fáciles de editar. La decisión de fondo es cuántos polígonos colocar en cada zona: muchos donde hay detalle o deformación y pocos en superficies lisas. Esa decisión se puede expresar como un \term{mapa de densidad}, un campo escalar sobre la superficie que indica la densidad de polígonos deseada en cada punto, y el programa que construye la malla nueva a partir del mapa se llama \term{remallador}.
+
+La tesis propone un sistema híbrido (figura~\ref{fig:sistema}) en el que una \term{red neuronal de grafos} (GNN) estima únicamente el mapa de densidad, y módulos deterministas se encargan del remallado, la validación y una ruta de respaldo. La GNN nunca genera vértices ni conectividad. Esta división tiene una ventaja experimental: si el remallador y el número de polígonos se mantienen fijos y solo cambia el origen del mapa, cualquier diferencia en la malla resultante se puede atribuir al mapa.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  node distance=0.5cm and 0.5cm,
+  caja/.style={draw, line width=0.5pt, minimum height=1.2cm, text width=2.35cm, align=center, font=\small},
+  flecha/.style={-{Stealth[length=2mm]}, line width=0.5pt}]
+\node[caja] (a) {\textbf{Malla densa}\\[1pt]{\footnotesize $\sim$150\,000 triángulos}};
+\node[caja, right=of a, line width=1.1pt] (b) {\textbf{GNN}\\[1pt]{\footnotesize mapa de densidad}};
+\node[caja, right=of b] (c) {\textbf{Verificador}\\[1pt]{\footnotesize rechaza mapas inválidos}};
+\node[caja, right=of c] (d) {\textbf{Remallador}\\[1pt]{\footnotesize QuadriFlow modificado}};
+\node[caja, right=of d] (e) {\textbf{Malla ligera}\\[1pt]{\footnotesize $\sim$5\,000 quads}};
+\node[caja, below=0.85cm of c, dashed, text width=3.0cm] (f) {\textbf{Mapa sin aprendizaje}\\[1pt]{\footnotesize UNI o CURV (control y respaldo)}};
+\draw[flecha] (a) -- (b);
+\draw[flecha] (b) -- (c);
+\draw[flecha] (c) -- (d);
+\draw[flecha] (d) -- (e);
+\draw[flecha, dashed] ([xshift=-0.45cm]c.south) -- node[left, font=\footnotesize] {rechazo} ([xshift=-0.45cm]f.north);
+\draw[flecha, dashed] (f.east) -| (d.south);
+\end{tikzpicture}
+\caption{Sistema híbrido evaluado. La GNN produce solo el mapa de densidad; la malla la construye siempre el mismo remallador determinista. En la comparación experimental, el mapa de la GNN se sustituye por un mapa uniforme (UNI) o basado en curvatura (CURV), que además sirve de respaldo si el verificador rechaza el mapa aprendido.}
+\label{fig:sistema}
+\end{figure}
+
+La principal incertidumbre de la tesis es si una GNN puede aprender un mapa de densidad útil. Este reporte describe el \term{experimento piloto} diseñado para responderla antes del experimento definitivo: un estudio previo cuyo propósito es construir y calibrar los instrumentos, obtener datos adecuados, cerrar decisiones de procedimiento y estimar la variabilidad. El piloto se desarrolla también como el experimento de la asignatura de Técnicas Experimentales.
+
+Los datos se dividen en tres particiones: entrenamiento (\tr), con la que aprende la red; validación (\vl), con la que se ajusta y compara; y prueba (\tp), reservada para la evaluación final. \textbf{Todos los resultados con mapas o con la GNN de este reporte son de validación; la partición de prueba no se ha abierto}, de modo que la evaluación final no quede contaminada por decisiones tomadas al ver los datos.
+
+\section{Conceptos y terminología}
+\label{sec:conceptos}
+
+\paragraph{Propiedades de una malla.} Una malla es \term{manifold} si cada arista pertenece como máximo a dos caras, como en una superficie física; las aristas compartidas por tres o más caras rompen la mayoría de los programas. Una \term{componente conexa} es un fragmento de malla desconectado del resto. La \term{valencia} de un vértice es el número de aristas que lo tocan; en una malla de quads, los vértices de valencia 4 se llaman \term{regulares}, y una proporción alta de ellos indica una cuadrícula ordenada. El \term{presupuesto} es el número de caras que se permite a la malla ligera.
+
+\paragraph{Mapas de densidad.} La \term{curvatura} mide cuánto se dobla la superficie en un punto: es nula en un plano y alta en bordes y esquinas. Se comparan tres mapas sin aprendizaje: \textbf{UNI}, densidad constante; \textbf{CURV}, densidad creciente con la curvatura media, la referencia clásica que la GNN debe superar; y \textbf{ORÁCULO}, el mapa derivado de la malla del artista, que es lo que la GNN intenta imitar y funciona como su etiqueta de entrenamiento.
+
+\paragraph{Redes neuronales de grafos.} Una red neuronal es una función con miles de \term{parámetros} ajustables que se aprenden a partir de ejemplos: la red produce una predicción, se mide su error con una \term{función de pérdida} y un optimizador (aquí, Adam) ajusta los parámetros para reducirlo. Una \term{época} es una pasada completa por los datos de entrenamiento y la \term{semilla} fija el azar del proceso para hacerlo reproducible. Los \term{hiperparámetros}, como la tasa de aprendizaje o el ancho de las capas, se fijan antes de entrenar. Una malla es naturalmente un \term{grafo}, cuyos nodos son los vértices y cuyas conexiones son las aristas. Una GNN calcula, para cada vértice, una combinación de su información con la de sus vecinos; al apilar varias \term{capas}, cada vértice integra información de una vecindad cada vez mayor. Se comparan un perceptrón multicapa (MLP), que procesa cada vértice de forma aislada y sirve de control, y tres GNN: GCN, que promedia a los vecinos con pesos fijos; GraphSAGE, que combina por separado la información propia y un resumen de los vecinos; y GAT, que aprende pesos de atención para cada vecino.
+
+\paragraph{Fuga de datos.} Si un objeto de evaluación es casi idéntico a uno de entrenamiento, el modelo puede acertar por memorización y el resultado se infla. Para evitarlo, las piezas se agrupan en \term{grupos de identidad} (mismo archivo, mismo autor o forma casi idéntica) y cada grupo se asigna completo a una sola partición. En consecuencia, la unidad estadística independiente es el grupo y no la pieza.
+
+\section{Planteamiento}
+
+\subsection{Pregunta, objetivo e hipótesis}
+
+\textbf{Pregunta.} Con el mismo presupuesto y el mismo remallador, ¿el mapa de densidad estimado por una GNN reproduce la distribución de densidad del artista mejor que la curvatura, y mejora la malla resultante?
+
+\textbf{Objetivo.} Determinar la factibilidad técnica de la GNN predictora de densidad y dejar establecidos los instrumentos, los datos y las reglas de decisión del experimento final, sin abrir la partición de prueba.
+
+El piloto descompone la hipótesis de ablación de la tesis en dos hipótesis, una por etapa:
+\begin{itemize}
+\item \textbf{H1a} (Etapa A, el mapa): $\rho_{\mathrm{GNN}} > \rho_{\mathrm{CURV}}$, donde $\rho$ es la correlación de Spearman entre un mapa y la etiqueta ORÁCULO. Hipótesis nula H0a: $\rho_{\mathrm{GNN}} \le \rho_{\mathrm{CURV}}$.
+\item \textbf{H1b} (Etapa B, la malla): $\Ecf^{\mathrm{GNN}} < \Ecf^{\mathrm{CURV}}$ con el mismo presupuesto. Hipótesis nula H0b: $\Ecf^{\mathrm{GNN}} \ge \Ecf^{\mathrm{CURV}}$.
+\end{itemize}
+H1a se evalúa comparando mapas, sin construir mallas; H1b requiere remallar. Es posible que se cumpla la primera y no la segunda, por ejemplo si el remallador no reproduce bien el mapa o si imitar al artista no reduce el error geométrico.
+
+\subsection{Criterios de factibilidad}
+
+El protocolo fijó los criterios de la tabla~\ref{tab:criterios} antes de cualquier corrida. Ninguno se ha modificado.
+
+\begin{table}[ht]
+\centering
+\caption{Criterios de factibilidad fijados de antemano.}
+\label{tab:criterios}
+\small
+\begin{tabularx}{\textwidth}{@{}l l L@{}}
+\toprule
+Criterio & Umbral & Interpretación \\
+\midrule
+$\rho_{\mathrm{GNN}} - \rho_{\mathrm{CURV}}$ & $\ge 0.10$ & La GNN imita al artista claramente mejor que la curvatura. \\
+GNN frente a MLP & diferencia significativa & Usar la conectividad de la malla aporta información. \\
+Mejora de ORÁCULO sobre CURV en $\Ecf$ & $\ge 10\,\%$ & Imitar al artista tiene sentido para la medida de error elegida. \\
+Fracción del techo capturada & $\ge 30\,\%$ & La GNN recupera al menos un 30\,\% de la mejora que daría el ORÁCULO. \\
+Tasa de rechazo de mapas & $< 10\,\%$ & Los mapas de la GNN rara vez son inválidos. \\
+Tiempo de entrenamiento por corrida & $< 2$\,h & El método es práctico con el equipo disponible. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Método}
+
+\subsection{Diseño experimental}
+
+\paragraph{Elementos comunes.} La unidad de observación es la \term{pieza}, una componente conexa con topología de artista. La unidad independiente es el grupo de identidad: \vl\ tiene 19 grupos útiles y \tp, 20. Se mantienen constantes la normalización por tamaño, el número de muestras del instrumento, el remallador, las versiones del software, las semillas y el procedimiento de etiquetas. Las semillas de muestreo y de entrenamiento son \term{réplicas técnicas}: miden el ruido del procedimiento, no la variación entre objetos. El orden de ejecución se aleatorizó en las fases 2 y 3, para que factores que cambian con el tiempo, como la carga del equipo, no se confundan con los tratamientos. Las comparaciones entre mapas se hacen dentro de cada pieza y se resumen por grupo, lo que equivale a bloquear por grupo de identidad.
+
+\paragraph{Etapa A (fase 3).} Diseño completamente aleatorizado con un factor, la arquitectura, de cuatro niveles (MLP, GCN, GraphSAGE, GAT), y cinco semillas por nivel: 20 corridas, siendo la corrida la unidad experimental. Respuesta principal: $\rho$ en \vl\ entre el mapa predicho y la etiqueta. Respuestas secundarias: error absoluto medio (MAE), proporción de mapas aceptados por el verificador y tiempo de entrenamiento. Referencia: $\rho$ de CURV. Análisis: ANOVA de un factor con comparaciones de Tukey, verificación de supuestos y pruebas de respaldo no paramétricas.
+
+\paragraph{Etapa B (fase 4, planificada).} Diseño factorial $4 \times 3$ con medidas repetidas: mapa $\in$ \{UNI, CURV, GNN, ORÁCULO\} por presupuesto $\in$ \{2\,000, 5\,000, 10\,000\} quads, con cada pieza sometida a las 12 condiciones. Respuesta principal prevista: $\Ecf$ frente a la malla densa (en revisión, sección~\ref{sec:metrica}). Análisis previsto: modelo mixto $\Ecf \sim \text{mapa} \times \text{presupuesto} + (1 \mid \text{grupo}/\text{pieza})$, prueba de Friedman por presupuesto y contrastes planeados GNN--CURV y ORÁCULO--CURV con corrección de Holm.
+
+\subsection{Instrumentos de medición}
+
+Todas las distancias se expresan como fracción de la diagonal de la caja envolvente de la malla original, lo que hace comparables objetos de cualquier tamaño.
+
+\paragraph{Error geométrico $\Ecf$.} Se muestrean $N$ puntos uniformemente por área sobre la superficie $A$ y se calcula la distancia de cada uno a la superficie $B$; se repite en sentido inverso. Sea $P_{95}$ el percentil 95 de cada conjunto de distancias:
+\begin{equation}
+\Ecf(A,B) = \frac{\max\{P_{95}(d_{A\to B}),\, P_{95}(d_{B\to A})\}}{\text{diagonal}}.
+\end{equation}
+La medición bidireccional detecta tanto superficie sobrante como faltante. Se usa el percentil 95 en lugar del máximo (distancia de Hausdorff) porque el máximo depende de un único punto y es inestable entre mediciones. Un valor de 0.001 indica que el 95\,\% de la superficie está a menos de una milésima del tamaño del objeto de su posición correcta.
+
+\paragraph{Distancia de Chamfer.} Promedio de las distancias medias en ambos sentidos, dividido entre la diagonal. Complementa a $\Ecf$ resumiendo el error típico en lugar del de las zonas peores.
+
+\paragraph{Presupuesto, validez y forma.} El \term{error de presupuesto} es $(\text{caras} - \text{presupuesto})/\text{presupuesto}$, con tolerancia de $\pm 5\,\%$, necesaria porque con más caras cualquier método reproduce mejor la forma. La \term{validez} exige cero aristas no manifold, cero caras degeneradas (de área nula), una sola componente y ausencia de autointersecciones. La \term{forma de cara} se resume con cuantiles de la relación de aspecto de las aristas de cada quad (1 para un cuadrado) y con la fracción de vértices regulares.
+
+\paragraph{Parecido entre mapas.} En la Etapa A se compara el mapa con la etiqueta vértice por vértice. La correlación de Spearman $\rho$ mide si ambos ordenan igual las zonas de mayor a menor densidad, con independencia de la escala, que después fija el presupuesto. El MAE es el error absoluto medio del logaritmo de la densidad; se usa la escala logarítmica porque la densidad varía en órdenes de magnitud y en ella duplicar y reducir a la mitad pesan lo mismo.
+
+\paragraph{Seguimiento del mapa.} Para cuantificar cuánto del mapa traduce el remallador, se compara la densidad pedida con la obtenida (el inverso del área de cada quad) mediante la correlación de Spearman y la pendiente de la regresión log-log. Una pendiente de 1 indica seguimiento perfecto; valores menores atenúan las diferencias entre mapas.
+
+\subsection{Calibración de los instrumentos (fase 0)}
+
+Aunque los instrumentos son programas, pueden tener errores de cálculo, sesgos de muestreo o discrepancias con otras implementaciones. Se calibró $\Ecf$ con un procedimiento análogo al de una balanza con pesas patrón. Se generaron tres mallas procedurales de geometría conocida (esfera, toro y una forma irregular) de 20\,480 caras, y cada vértice se desplazó a lo largo de su normal una distancia $d \in \{0, 0.001, 0.002, 0.005, 0.01\}$ veces la diagonal. Si el instrumento es exacto, la malla desplazada debe medir $\Ecf = d$. Se midió con $N = 100\,000$ y tres semillas (45 mediciones) y se ajustó $\Ecf = \beta_1 d + \beta_0$ por mínimos cuadrados; la respuesta ideal es $\beta_1 = 1$, $\beta_0 = 0$ y $R^2 = 1$.
+
+La \term{repetibilidad} se evaluó midiendo cada malla frente a su simplificación por QEM (un método estándar de decimación) al 10\,\% de las caras, con $N \in \{10^4, 5\cdot10^4, 10^5, 5\cdot10^5\}$ y diez semillas (120 mediciones); se cuantificó con el coeficiente de variación (CV) y con el sesgo de la media respecto a $N = 5\cdot10^5$. El criterio prefijado era el mínimo $N$ con CV $< 1\,\%$. La \term{reproducibilidad} se evaluó comparando con pymeshlab, una implementación independiente de uso extendido, en 15 pares.
+
+\subsection{Conjunto de datos (fase 1)}
+
+El protocolo preveía Objaverse 1.0 con las anotaciones de calidad de Objaverse++. Un lote de 50 modelos mostró que el formato GLB en que se distribuye almacena solo triángulos, lo que elimina la estructura de quads del artista, y que 42 de 50 modelos tenían varias componentes. Un procedimiento para reconstruir los quads no superó su validación (AUC = 0.644 frente a un criterio de 0.90, donde 0.5 equivale al azar). Se adoptaron tres fuentes que conservan las caras originales (enmienda E-006): Poly Haven y Blender Human Base Meshes, ambas con licencia CC0, y la parte de GitHub de Objaverse-XL, con licencias permisivas. Cada archivo se dividió en componentes conexas y cada una pasó a ser una unidad (E-007). Se registraron licencia, autor, URL y huella SHA-256 de cada original.
+
+Las piezas se filtraron con criterios fijados de antemano (tabla~\ref{tab:embudo}). Para cada pieza se generó la entrada del sistema, una malla densa sin la conectividad del artista: normalización a diagonal unitaria, dos niveles de subdivisión Catmull-Clark y remallado por vóxeles a entre 100\,000 y 200\,000 triángulos. El remallado por vóxeles reconstruye la superficie desde cero e impide que la entrada contenga la respuesta, otra forma de fuga de datos. Los casi-duplicados se detectaron con el histograma D2, la distribución de distancias entre pares de puntos aleatorios de la superficie, considerando duplicados los pares con distancia L1 $< 0.03$.
+
+\subsection{Remallador en cuadriláteros}
+
+El remallador del protocolo (CGAL) produce triángulos. Se compararon Gmsh, un generador de mallas de ingeniería, y QuadriFlow, un remallador de quads de código abierto que también usa Blender. QuadriFlow se modificó para aceptar un multiplicador de tamaño por vértice, $s = \sqrt{\rho_{\mathrm{uni}}/\rho}$, acotado a $[0.25, 4]$: si el mapa pide el doble de densidad, el área de los quads se reduce a la mitad y sus aristas en un factor $\sqrt{2}$. Con escala unitaria, el resultado es idéntico al del programa original, lo que verifica que la modificación no introdujo errores. Se adoptó antes de calcular etiquetas (E-008).
+
+\subsection{Etiquetas y mapas deterministas (fase 2)}
+
+\paragraph{Grafo.} Cada malla densa se simplificó por QEM a 40\,000 triángulos (alrededor de 20\,000 vértices), que forman el grafo sobre el que opera la red. Las medidas de error se calculan siempre contra la malla densa completa.
+
+\paragraph{Etiqueta ORÁCULO.} Cada vértice del grafo se proyecta a la cara más cercana de la malla del artista; la densidad local es el inverso del área media de esa cara y sus vecinas inmediatas (1-anillo); el campo resultante se suaviza por difusión de calor sobre la superficie con radio $0.02$ veces la diagonal ($t = r^2$) y se normaliza para que su integral sea igual al presupuesto. Se almacena el logaritmo.
+
+\paragraph{Mapas deterministas.} UNI es constante. CURV es proporcional a $\varepsilon + |H|$, con $H$ la curvatura media recortada en su percentil 99 y $\varepsilon = 1$ (en unidades de 1/diagonal), suavizado y normalizado como el ORÁCULO.
+
+\paragraph{Verificador y respaldo.} El verificador rechaza valores no finitos o negativos, valores fuera de límites y saltos entre vecinos superiores a un umbral. Los umbrales son los percentiles 0.5 y 99.5 de los mapas ORÁCULO de \tr\ con una holgura de 1.25 (logaritmo mínimo $-5.226$, máximo $4.841$, salto máximo $5.747$). Un mapa rechazado se sustituye por CURV.
+
+\paragraph{Calibración del presupuesto.} Como QuadriFlow no entrega el número exacto de caras pedido, se ajusta el número solicitado por bisección hasta quedar dentro de $\pm 5\,\%$, con un máximo de seis iteraciones.
+
+\subsection{Entrenamiento de la GNN (fase 3)}
+
+Cada vértice recibe su posición, su normal, las curvaturas media y gaussiana (recortadas en el percentil 99 y comprimidas con $\operatorname{asinh}$), el logaritmo del área local y el logaritmo del presupuesto. Las entradas se estandarizan con estadísticos de \tr. La red predice el logaritmo de la densidad con pérdida de error cuadrático medio (MSE), y la predicción se renormaliza al presupuesto antes de compararla. En cada lote se sortea el presupuesto (2\,000, 5\,000 o 10\,000) para cada grafo, y $\rho$ y MAE se promedian sobre los tres.
+
+Se entrenó con Adam, lotes de 8 grafos y 4 capas (GAT con 4 cabezas de atención), en CPU con 4 hilos y 3 corridas simultáneas; la GPU del equipo resultó entre 1.5 y 2.4 veces más lenta para estas capas. Se evaluó $\rho$ en \vl\ cada 5 épocas y se conservó la mejor época, lo que protege contra el sobreajuste. Se usaron 388 grafos de \tr\ (dos se excluyeron porque el verificador rechazó su etiqueta) y 85 de \vl. Los hiperparámetros se eligieron con la misma rejilla para todas las arquitecturas: tasa de aprendizaje $\in \{0.001, 0.003\}$ y ancho $\in \{64, 128\}$, 40 épocas y selección por $\rho$ en \vl. Las corridas finales fueron 20, de 80 épocas, en orden aleatorizado.
+
+\section{Resultados}
+
+\subsection{Calibración de los instrumentos}
+
+La respuesta de $\Ecf$ es lineal y prácticamente insesgada (tabla~\ref{tab:calibracion}, figura~\ref{fig:calibracion}). La pendiente se aparta de 1 en menos de 0.1\,\% en el peor caso (toro) y el residuo máximo es $5.5\times10^{-6}$ de la diagonal, por lo que el instrumento no requiere ajuste. Las tres semillas de cada combinación son remuestreos de una misma malla, de modo que los errores estándar de la regresión global son optimistas.
+
+\begin{table}[ht]
+\centering
+\caption{Regresión de $\Ecf$ medido sobre el desplazamiento conocido $d$.}
+\label{tab:calibracion}
+\small
+\begin{tabular}{@{}lrlllr@{}}
+\toprule
+Ajuste & $n$ & Pendiente & IC 95\,\% de la pendiente & Intercepto & $R^2$ \\
+\midrule
+Global & 45 & 0.999544 & [0.999365, 0.999723] & $-9.52\times10^{-8}$ & 0.9999997 \\
+Forma irregular & 15 & 0.999865 & [0.999864, 0.999865] & $-9.16\times10^{-10}$ & 1.0000000 \\
+Esfera & 15 & 0.999774 & [0.999774, 0.999774] & $-1.35\times10^{-9}$ & 1.0000000 \\
+Toro & 15 & 0.998992 & [0.998936, 0.999048] & $-2.83\times10^{-7}$ & 0.9999999 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{figuras/calibracion.pdf}
+\caption{Calibración de $\Ecf$. (a) Valor medido frente al desplazamiento aplicado; los marcadores de las tres mallas se superponen sobre la recta identidad. (b) Residuos del ajuste global; el toro concentra los residuos negativos.}
+\label{fig:calibracion}
+\end{figure}
+
+El criterio de repetibilidad lo cumple ya $N = 10\,000$ (CV máximo 0.907\,\%), pero con un sesgo de la media de hasta $+1.05\,\%$ (tabla~\ref{tab:repetibilidad}, figura~\ref{fig:repetibilidad}). Se fijó $N = 100\,000$ (E-001), con CV $\le 0.27\,\%$ y sesgo $< 0.25\,\%$ a un costo de 0.03\,s adicionales por evaluación. En tres piezas reales con aristas vivas, el CV máximo fue 0.63\,\% y el sesgo 0.08\,\%.
+
+\begin{table}[ht]
+\centering
+\caption{Repetibilidad de $\Ecf$ según el número de muestras (máximos sobre las tres mallas).}
+\label{tab:repetibilidad}
+\small
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+$N$ & CV máximo (\%) & Sesgo máximo frente a $N = 5\cdot10^5$ (\%) & Tiempo medio (s) \\
+\midrule
+10\,000 & 0.907 & $+1.05$ & 0.013 \\
+50\,000 & 0.357 & $+0.21$ & 0.027 \\
+100\,000 & 0.270 & $+0.23$ & 0.043 \\
+500\,000 & 0.171 & referencia & 0.169 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{figuras/repetibilidad.pdf}
+\caption{Repetibilidad de $\Ecf$. (a) Coeficiente de variación entre diez semillas. (b) Sesgo de la media respecto a $N = 500\,000$. La línea punteada vertical marca el valor adoptado, $N = 100\,000$.}
+\label{fig:repetibilidad}
+\end{figure}
+
+Frente a pymeshlab, la diferencia relativa de $\Ecf$ fue de 0.055\,\% en promedio y 0.43\,\% como máximo; la de Chamfer, 0.33\,\% como máximo, y la del máximo (Hausdorff), 1.80\,\% (figura~\ref{fig:reproducibilidad}). La correlación entre ambas $\Ecf$ fue 0.99999998. Las fuentes de incertidumbre identificadas (muestreo, sesgo por $N$, exactitud e implementación) son menores al 1\,\%, uno o dos órdenes de magnitud por debajo de las diferencias entre mapas observadas en la sección~\ref{sec:res-mapas}.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{figuras/reproducibilidad.pdf}
+\caption{Reproducibilidad frente a pymeshlab en 15 pares. (a) $\Ecf$ propio frente al percentil 95 de pymeshlab. (b) Diferencias relativas por métrica; las mayores corresponden a los pares de decimación (cuadrados), y el máximo es la medida menos estable.}
+\label{fig:reproducibilidad}
+\end{figure}
+
+\subsection{Conjunto de datos}
+
+De 852\,668 componentes conexas en 3\,750 archivos se obtuvieron 569 piezas usables (tabla~\ref{tab:embudo}), con una mediana de 1\,812 caras y 98\,\% de quads en promedio. La fidelidad de la malla densa frente a la del artista fue $\Ecf$ = 0.0011 en mediana (máximo 0.0157). Las piezas formaron 126 grupos de identidad, asignados completos a cada partición, sin ningún grupo compartido (tabla~\ref{tab:particiones}).
+
+\begin{table}[ht]
+\centering
+\begin{minipage}[t]{0.57\textwidth}
+\centering
+\caption{Embudo de filtrado.}
+\label{tab:embudo}
+\small
+\begin{tabular}{@{}lr@{}}
+\toprule
+Filtro & $n$ \\
+\midrule
+Componentes conexas (3\,750 archivos) & 852\,668 \\
+\quad con 1\,000 a 30\,000 caras & 2\,434 \\
+\quad y más de 80\,\% de quads & 1\,037 \\
+\quad y manifold sin reparación & 862 \\
+\quad y densa de 100k a 200k triángulos & 859 \\
+\quad y $\Ecf$ densa--artista $\le 0.02$ & 828 \\
+\quad y densa de una componente & 569 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.40\textwidth}
+\centering
+\caption{Particiones.}
+\label{tab:particiones}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+ & Piezas & Grupos & Fase 3 \\
+\midrule
+\tr & 397 & 86 & 388 \\
+\vl & 86 & 20 & 85 \\
+\tp & 86 & 20 & --- \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize La columna «Fase 3» indica las piezas con grafo y etiqueta válidos usadas en el entrenamiento y la validación.
+\end{minipage}
+\end{table}
+
+\subsection{Remallador}
+
+En ocho piezas reales con presupuesto de 5\,000, QuadriFlow modificado terminó 24 de 24 corridas con 100\,\% de quads, una componente, cero aristas no manifold, $\Ecf$ entre 0.0001 y 0.0050 y entre 96.9 y 99.9\,\% de vértices regulares; Gmsh terminó 8 de 16. Con un gradiente de escala de 0.5 a 1.5, la arista de la zona gruesa fue entre 1.6 y 2.4 veces la de la fina en siete de ocho piezas.
+
+\subsection{Mapas deterministas y oráculo en validación}
+\label{sec:res-mapas}
+
+Se ejecutaron 765 corridas (85 piezas, 3 mapas, 3 presupuestos) en orden aleatorizado. Terminaron 763; de ellas, 46 produjeron mallas no válidas, sobre todo en piezas de pared delgada. El verificador aceptó el 100\,\% de los mapas en \vl\ y \tp. La tabla~\ref{tab:fase2} resume la calibración del presupuesto y las respuestas.
+
+\begin{table}[ht]
+\centering
+\begin{threeparttable}
+\caption{Calibración del presupuesto y respuestas por mapa y presupuesto en validación (medianas entre piezas salvo indicación).}
+\label{tab:fase2}
+\small
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Mapa & Presup. & En $\pm5\,\%$ & Válidas & Regulares & $\Ecf$ & $\rho$ seguim. & Pendiente \\
+\midrule
+UNI & 2\,000 & 91.8 & 95.3 & 98.3 & 0.00309 & --- & --- \\
+    & 5\,000 & 95.2 & 90.5 & 99.1 & 0.00142 & --- & --- \\
+    & 10\,000 & 94.1 & 96.5 & 99.6 & 0.00068 & --- & --- \\
+\addlinespace
+CURV & 2\,000 & 72.9 & 91.8 & 97.9 & 0.00200 & 0.79 & 0.71 \\
+     & 5\,000 & 83.3 & 97.6 & 99.0 & 0.00088 & 0.81 & 0.72 \\
+     & 10\,000 & 78.8 & 95.3 & 99.4 & 0.00045 & 0.80 & 0.69 \\
+\addlinespace
+ORÁCULO & 2\,000 & 84.7 & 88.2 & 97.9 & 0.00316 & 0.80 & 0.75 \\
+        & 5\,000 & 81.2 & 95.3 & 98.9 & 0.00141 & 0.80 & 0.77 \\
+        & 10\,000 & 81.2 & 95.3 & 99.3 & 0.00068 & 0.82 & 0.78 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item «En $\pm5\,\%$», «Válidas» y «Regulares» en porcentaje de corridas (las dos primeras) y de vértices (la tercera). «$\rho$ seguim.» y «Pendiente»: correlación de Spearman y pendiente log-log entre la densidad pedida y la obtenida.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+El remallador sigue el mapa solo en parte (pendiente de 0.69 a 0.78), y con mapa entre el 15 y el 27\,\% de las corridas no alcanza la tolerancia de presupuesto, frente al 5--8\,\% con UNI.
+
+Para comparar mapas se calculó, en cada pieza y presupuesto, el cociente de sus $\Ecf$; se resumió por grupo con la mediana y se aplicó la prueba de rangos con signo de Wilcoxon a los 19 grupos, adecuada con pocas unidades y sin suponer normalidad (tabla~\ref{tab:contrastes}, figura~\ref{fig:fase2}). CURV redujo $\Ecf$ entre 25 y 32\,\% respecto a UNI de forma consistente. En cambio, \textbf{el ORÁCULO produjo entre 23 y 45\,\% más $\Ecf$ que CURV} y no se distinguió de UNI.
+
+\begin{table}[ht]
+\centering
+\caption{Contrastes pareados de $\Ecf$ en validación. Cociente $<1$: el primer mapa tiene menos error.}
+\label{tab:contrastes}
+\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Presupuesto & Contraste & Cociente mediano por grupo & Grupos a favor del 1.\textsuperscript{o} & $p$ (Wilcoxon) \\
+\midrule
+2\,000 & CURV / UNI & 0.750 & 17 / 19 & 0.0046 \\
+5\,000 & CURV / UNI & 0.679 & 17 / 19 & 0.00097 \\
+10\,000 & CURV / UNI & 0.729 & 19 / 19 & $<0.0001$ \\
+\addlinespace
+2\,000 & ORÁCULO / CURV & 1.271 & 3 / 19 & 0.014 \\
+5\,000 & ORÁCULO / CURV & 1.226 & 4 / 19 & 0.049 \\
+10\,000 & ORÁCULO / CURV & 1.449 & 1 / 19 & $<0.0001$ \\
+\addlinespace
+2\,000 & ORÁCULO / UNI & 0.891 & 12 / 19 & 0.57 \\
+5\,000 & ORÁCULO / UNI & 0.952 & 12 / 19 & 0.33 \\
+10\,000 & ORÁCULO / UNI & 0.970 & 10 / 19 & 0.35 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{figuras/fase2_mapas.pdf}
+\caption{Mapas deterministas y oráculo en validación. (a) $\Ecf$ mediano por presupuesto; las curvas de UNI y ORÁCULO prácticamente coinciden. (b) Cociente de $\Ecf$ entre mapas, mediana por grupo; los asteriscos indican $p < 0.05$ en la prueba de Wilcoxon sobre 19 grupos.}
+\label{fig:fase2}
+\end{figure}
+
+\subsection{Etapa A: la GNN aislada}
+
+Las 36 corridas (16 de búsqueda y 20 finales) terminaron sin fallos. Las cuatro arquitecturas eligieron la misma combinación, tasa de aprendizaje 0.003 y ancho 128, situada en el borde de la rejilla (figura~\ref{fig:busqueda}). La tabla~\ref{tab:etapaA} y la figura~\ref{fig:etapaA} resumen las corridas finales.
+
+\begin{table}[ht]
+\centering
+\begin{threeparttable}
+\caption{Resultados de la Etapa A por arquitectura (5 semillas cada una).}
+\label{tab:etapaA}
+\small
+\begin{tabular}{@{}lrrcrcrr@{}}
+\toprule
+Arquitectura & $\bar\rho$ & $s$ & IC 95\,\% & MAE & $\bar\rho - \rho_{\mathrm{CURV}}$ [IC 95\,\%] & Minutos & Parámetros \\
+\midrule
+GAT & 0.5816 & 0.0023 & [0.5786, 0.5845] & 0.422 & $+0.040$ [0.037, 0.043] & 38.3 & 52\,097 \\
+GraphSAGE & 0.5687 & 0.0049 & [0.5626, 0.5747] & 0.431 & $+0.027$ [0.021, 0.033] & 18.6 & 101\,505 \\
+GCN & 0.5294 & 0.0045 & [0.5238, 0.5350] & 0.461 & $-0.012$ [$-0.018$, $-0.006$] & 21.5 & 51\,073 \\
+MLP & 0.4163 & 0.0014 & [0.4146, 0.4181] & 0.533 & $-0.125$ [$-0.127$, $-0.123$] & 6.2 & 51\,073 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item $\bar\rho$: media de $\rho$ en validación; $s$: desviación estándar entre semillas; intervalos con la distribución $t$ de Student. $\rho_{\mathrm{CURV}} = 0.5413$ (media sobre 85 piezas). El 100\,\% de los mapas predichos pasó el verificador en las 20 corridas.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{figuras/etapaA.pdf}
+\caption{Etapa A. (a) $\rho$ en validación de cada corrida; las barras horizontales son las medias por arquitectura, la línea discontinua es la referencia CURV y la punteada, el umbral prefijado CURV + 0.10. (b) Gráfica cuantil-cuantil de los residuos del ANOVA frente a la distribución normal. (c) Residuos frente a la media de cada arquitectura.}
+\label{fig:etapaA}
+\end{figure}
+
+El ANOVA de un factor descompone la variación de $\rho$ en la parte debida a la arquitectura y la residual entre semillas (tabla~\ref{tab:anova}). El cociente $F$ compara ambas. Los supuestos se sostienen: normalidad de residuos (Shapiro-Wilk, $W = 0.969$, $p = 0.73$) y homogeneidad de varianzas (Levene, $W = 1.047$, $p = 0.40$). Dos pruebas que no dependen de esos supuestos coinciden: Kruskal-Wallis ($H = 17.86$, $p = 0.0005$) y el ANOVA de Welch ($F = 6126.3$, $p < 0.001$). Las seis comparaciones de Tukey, que controlan la tasa de error conjunta, son significativas (tabla~\ref{tab:tukey}).
+
+\begin{table}[ht]
+\centering
+\begin{minipage}[t]{0.44\textwidth}
+\centering
+\caption{ANOVA de un factor sobre $\rho$.}
+\label{tab:anova}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Fuente & SC & gl & $F$ & $p$ \\
+\midrule
+Arquitectura & 0.08463 & 3 & 2184.6 & $4.1\times10^{-21}$ \\
+Residual & 0.00021 & 16 & & \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize SC: suma de cuadrados; gl: grados de libertad. $\eta^2 = 0.998$, $\omega^2 = 0.997$.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.53\textwidth}
+\centering
+\caption{Comparaciones de Tukey (HSD, $\alpha = 0.05$).}
+\label{tab:tukey}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrcr@{}}
+\toprule
+Comparación & Diferencia & IC 95\,\% & $d$ \\
+\midrule
+GAT -- GraphSAGE & 0.0129 & [0.0064, 0.0194] & 3.6 \\
+GAT -- GCN & 0.0521 & [0.0456, 0.0586] & 14.5 \\
+GAT -- MLP & 0.1652 & [0.1587, 0.1717] & 46.0 \\
+GraphSAGE -- GCN & 0.0393 & [0.0328, 0.0458] & 10.9 \\
+GraphSAGE -- MLP & 0.1523 & [0.1458, 0.1588] & 42.4 \\
+GCN -- MLP & 0.1131 & [0.1066, 0.1196] & 31.5 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize $d$: tamaño del efecto de Cohen con la desviación residual del ANOVA; $p_{\text{ajustada}} \le 0.0002$ en todos los casos.
+\end{minipage}
+\end{table}
+
+Se congeló la arquitectura de mayor $\bar\rho$ (GAT) y, dentro de ella, la semilla de mayor $\rho$ (semilla 3, época 75; identificador \texttt{final\_GAT\_s3}): $\rho = 0.5843$, MAE = 0.4112. Frente a CURV en las mismas piezas, la diferencia media de $\rho$ fue $+0.043$ por pieza y $+0.033$ por grupo. Sin embargo, la GNN superó a CURV en el 49.4\,\% de las piezas y en 9 de 19 grupos; la prueba de Wilcoxon al nivel de grupo no detectó diferencia ($p = 0.57$).
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.55\textwidth]{figuras/busqueda.pdf}
+\caption{Búsqueda de hiperparámetros (40 épocas, semilla 100). En las cuatro arquitecturas, la mejor combinación está en el extremo superior de la rejilla.}
+\label{fig:busqueda}
+\end{figure}
+
+\subsection{Ilustración cualitativa}
+
+La figura~\ref{fig:renders} muestra dos de seis piezas de validación elegidas al azar, remalladas a 5\,000 quads sin mapa (equivalente a UNI) y con el mapa de la GNN congelada. Es material ilustrativo: seis piezas no constituyen una muestra y la comparación confirmatoria será contra CURV en \tp. En el hidrante, la GNN concentra polígonos en las piezas pequeñas y en los bordes y los reduce en el cilindro liso ($\Ecf$ de 0.0014 a 0.0010). En la cáscara delgada, el remallado sin mapa genera una tira espuria que une dos franjas ($\Ecf$ = 0.0362), ausente con el mapa de la GNN ($\Ecf$ = 0.0012); esta diferencia refleja un artefacto del remallador más que un mejor reparto.
+
+\begin{figure}[ht]
+\centering
+\begin{subfigure}[b]{0.32\textwidth}\centering\includegraphics[width=\linewidth]{figuras/render_hidrante_1.jpg}\caption{Malla densa}\end{subfigure}\hfill
+\begin{subfigure}[b]{0.32\textwidth}\centering\includegraphics[width=\linewidth]{figuras/render_hidrante_2.jpg}\caption{Sin mapa, 4\,924 quads}\end{subfigure}\hfill
+\begin{subfigure}[b]{0.32\textwidth}\centering\includegraphics[width=\linewidth]{figuras/render_hidrante_4.jpg}\caption{Mapa GNN, 5\,025 quads}\end{subfigure}
+\par\medskip
+\begin{subfigure}[b]{0.32\textwidth}\centering\includegraphics[width=\linewidth]{figuras/render_cascara_1.jpg}\caption{Malla densa}\end{subfigure}\hfill
+\begin{subfigure}[b]{0.32\textwidth}\centering\includegraphics[width=\linewidth]{figuras/render_cascara_2.jpg}\caption{Sin mapa, 5\,113 quads}\end{subfigure}\hfill
+\begin{subfigure}[b]{0.32\textwidth}\centering\includegraphics[width=\linewidth]{figuras/render_cascara_4.jpg}\caption{Mapa GNN, 4\,756 quads}\end{subfigure}
+\caption{Mallas de alambre de dos piezas de validación. Fila superior: hidrante (\texttt{ph\_fire\_hydrant}). Fila inferior: cáscara delgada (\texttt{xl\_3a0c\ldots p0148}).}
+\label{fig:renders}
+\end{figure}
+
+\subsection{Estado frente a los criterios}
+
+La tabla~\ref{tab:estado} resume la situación de cada criterio con los datos disponibles.
+
+\begin{table}[H]
+\centering
+\caption{Evaluación provisional en validación. La evaluación formal corresponde a la fase 5 y los criterios de la Etapa B se medirán en \tp.}
+\label{tab:estado}
+\small
+\begin{tabularx}{\textwidth}{@{}l l L l@{}}
+\toprule
+Criterio & Umbral & Observado & Estado \\
+\midrule
+$\rho_{\mathrm{GNN}} - \rho_{\mathrm{CURV}}$ & $\ge 0.10$ & 0.040 [0.037, 0.043] & No se cumple \\
+GNN frente a MLP & significativa & las tres GNN $>$ MLP; Tukey $p < 0.0001$ & Se cumple \\
+ORÁCULO sobre CURV en $\Ecf$ & $\ge 10\,\%$ & ORÁCULO 23--45\,\% peor & No se cumple \\
+Fracción del techo & $\ge 30\,\%$ & no definida si el techo está bajo la referencia & Pendiente \\
+Rechazo de mapas & $< 10\,\%$ & 0\,\% & Se cumple \\
+Tiempo por corrida & $< 2$\,h & máximo 39.6 min & Se cumple \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Discusión}
+
+\subsection{Lectura de la Etapa A}
+
+La comparación con el MLP muestra que la conectividad de la malla aporta información: con las mismas entradas por vértice, las tres GNN superan claramente al modelo que las procesa por separado. La ventaja sobre la curvatura, en cambio, es pequeña e inconsistente. La GAT supera a CURV en promedio por 0.040, la cuarta parte del umbral, y esa media se debe a piezas donde la mejora es grande, mientras que la GNN pierde en la mitad de las piezas y de los grupos. Con los datos de validación, H0a no puede rechazarse al nivel de la unidad independiente.
+
+El ANOVA requiere una lectura cuidadosa. Su unidad es la corrida y la variación entre semillas es muy pequeña ($s$ de 0.001 a 0.005), por lo que detecta diferencias mínimas con tamaños de efecto muy grandes ($d$ hasta 46). Esa variación cuantifica el ruido del entrenamiento sobre un mismo conjunto de validación, no la variabilidad entre objetos; los intervalos de la tabla~\ref{tab:etapaA} no son intervalos de generalización a piezas nuevas. La pregunta de generalización la responde la comparación por grupos.
+
+Finalmente, el óptimo en el borde de la rejilla y la mejor época de GraphSAGE entre la 70 y la 80 en cuatro de cinco semillas sugieren margen de mejora con una búsqueda más amplia o más épocas, aunque no es probable que cierre por sí solo una brecha de 0.06 respecto al umbral.
+
+\subsection{La métrica principal de la Etapa B}
+\label{sec:metrica}
+
+El hallazgo más relevante para el diseño es que el mapa del artista no reduce el error geométrico. Es coherente con la práctica: un artista distribuye los polígonos atendiendo a la deformación, al flujo de aristas y a la facilidad de edición, no a minimizar la distancia a la superficie original. Dos criterios de la Etapa B (mejora del ORÁCULO $\ge 10\,\%$ y fracción del techo $\ge 30\,\%$) suponen lo contrario, y con $\Ecf$ el «techo» queda por debajo de la referencia. La decisión registrada es mantener el protocolo y dejar abierta la posibilidad de sustituir o complementar la métrica principal con una medida de parecido entre la densidad obtenida y la del artista, o con una métrica funcional de deformación. Si se adopta, debe registrarse como enmienda antes de abrir \tp. La evaluación de H1a no depende de esta decisión.
+
+\subsection{Limitaciones}
+
+\begin{itemize}
+\item \textbf{Tamaño de muestra:} 19 grupos útiles en \vl\ y 20 en \tp\ limitan la potencia de cualquier contraste a nivel de grupo.
+\item \textbf{Seguimiento parcial del mapa:} con una pendiente de 0.69 a 0.78, el remallador atenúa las diferencias entre mapas en la Etapa B.
+\item \textbf{Cobertura del conjunto:} se excluyeron 259 piezas abiertas; las cáscaras delgadas producen artefactos; un grupo de \tr\ reúne 229 piezas; el criterio de casi-duplicados marca 269 de 569, posiblemente en exceso; 230 piezas tienen licencias de software distintas a las previstas.
+\item \textbf{Naturaleza de la referencia:} las mallas de las fuentes no son retopologías para animación y una retopología manual no es una verdad única. El conjunto propio para \texttt{test\_real} aún no existe.
+\item \textbf{Calibración con patrones sintéticos:} la exactitud de $\Ecf$ se comprobó con mallas procedurales; con piezas reales solo se comprobó la repetibilidad.
+\end{itemize}
+
+\subsection{Decisiones abiertas}
+
+\begin{enumerate}
+\item Métrica principal de la Etapa B, a registrar antes de abrir \tp.
+\item Ampliar la búsqueda de hiperparámetros o el número de épocas, usando solo \vl.
+\item Tratamiento analítico de mallas no válidas y fallos de presupuesto (exclusión, peor valor imputado o análisis separado).
+\item Ampliación de Objaverse-XL para aumentar los grupos de \vl\ y \tp.
+\item Confirmación de las licencias permisivas con la dirección de tesis.
+\item Construcción de los pares propios del conjunto real.
+\end{enumerate}
+
+\section{Conclusiones}
+
+Los instrumentos de medición están calibrados, con incertidumbres inferiores al 1\,\%; el conjunto de datos está construido sin fuga entre particiones; el remallador de quads completa el 99.7\,\% de las corridas, y la GNN está entrenada y congelada. La Etapa A indica que la estructura de grafo aporta información relevante para predecir la densidad del artista, pero que la ventaja sobre la curvatura es pequeña y no se generaliza entre grupos en validación. A su vez, la Fase 2 muestra que imitar la densidad del artista no reduce el error geométrico, lo que cuestiona $\Ecf$ como métrica principal de la Etapa B. Los siguientes pasos son decidir y registrar esa métrica, abrir \tp\ una única vez para ejecutar el factorial $4 \times 3$, y redactar la evaluación formal de la fase 5.
+
+\appendix
+\section{Desviaciones del protocolo}
+
+Cada desviación se registró como enmienda, con motivo, fecha y aprobación, antes de usar los datos afectados para la pregunta central.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}l L l@{}}
+\toprule
+Enmienda & Cambio & Estado \\
+\midrule
+E-001 & $N = 100\,000$ muestras para $\Ecf$ en lugar del mínimo de 10\,000 & Adoptada \\
+E-002 & Reportes en la carpeta \texttt{reportes/} & Adoptada \\
+E-003 & Exclusión del estilo «scanned» & Sin efecto tras E-006 \\
+E-004 & Componente principal en lugar de una sola componente & Sustituida por E-007 \\
+E-005 & Reconstrucción de quads con Blender & No adoptada \\
+E-006 & Fuentes con quads conservados en lugar de Objaverse 1.0/++ & Aprobada para pruebas \\
+E-007 & La pieza (componente conexa) como unidad & Adoptada \\
+E-008 & QuadriFlow modificado en lugar de remallado en triángulos & Adoptada \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Otras desviaciones registradas: grafo por QEM a 40\,000 triángulos; presupuesto contado en quads; presupuesto sorteado como entrada durante el entrenamiento; selección de época por $\rho$ en \vl\ cada 5 épocas; curvaturas recortadas y comprimidas con $\operatorname{asinh}$; entrenamiento en CPU; dos grafos de \tr\ excluidos por etiqueta rechazada.
+
+\section{Entorno y trazabilidad}
+
+Equipo: MacBook Pro M4 Max, 128 GB, macOS arm64. Software: Python 3.11.15, PyTorch 2.14.1, PyTorch Geometric 2.8.0, CGAL 6.2.1, Blender 5.2.0 LTS, libigl 2.6.3, pymeshlab 2025.7, trimesh 5.1.1, QuadriFlow (\textit{commit} \texttt{810b7a0} con parche propio). Cada cifra se rastrea a un archivo del repositorio inventariado con su huella SHA-256 en \texttt{reporte\_datos.md}. Las versiones del código y los datos se identifican por su \textit{commit} de git: fase 0, \texttt{d5ca94a}; fase 1, \texttt{f0d1bbd}; fase 2, \texttt{a62510d}; fase 3, \texttt{2b484b9}; material de este reporte, \texttt{6ecafb2}. Pesos del modelo congelado: SHA-256 \texttt{f8b74f79\ldots d56}.
+
+\section{Glosario}
+
+\begin{small}
+\noindent\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.3cm} L@{}}
+\toprule
+Término & \textbf{Significado} \\
+\midrule
+Bisección & Búsqueda por tanteo que reduce a la mitad el ajuste en cada iteración. \\
+Chamfer & Distancia promedio entre dos superficies, medida en ambos sentidos. \\
+CURV, UNI, ORÁCULO & Mapas de densidad basados en curvatura, uniforme y derivado de la malla del artista. \\
+CV & Coeficiente de variación: desviación estándar dividida entre la media. \\
+$\Ecf$ & Percentil 95 de las distancias entre dos superficies, dividido entre la diagonal del objeto. \\
+Época & Pasada completa por los datos de entrenamiento. \\
+Fuga de datos & Presencia de ejemplos casi idénticos en entrenamiento y evaluación, que infla los resultados. \\
+GNN & Red neuronal de grafos; combina la información de cada vértice con la de sus vecinos. \\
+GCN, GraphSAGE, GAT & Variantes de GNN que difieren en cómo ponderan a los vecinos (sección~\ref{sec:conceptos}). \\
+Grupo de identidad & Conjunto de piezas no independientes entre sí; unidad estadística del análisis. \\
+Hausdorff & Distancia máxima entre dos superficies. \\
+Manifold & Malla en la que cada arista pertenece como máximo a dos caras. \\
+MLP & Perceptrón multicapa; procesa cada vértice sin usar la conectividad. \\
+QEM & Método estándar de simplificación de mallas por métrica de error cuadrático. \\
+Quad & Cara de cuatro lados. \\
+Retopología & Construcción de una malla ligera que conserve la forma de una malla densa. \\
+$\rho$ de Spearman & Correlación de rangos; vale 1 si dos mapas ordenan las zonas de igual manera. \\
+Semilla & Número que fija el azar de un procedimiento para hacerlo reproducible. \\
+Valencia & Número de aristas que inciden en un vértice; un vértice de valencia 4 es regular en una malla de quads. \\
+\bottomrule
+\end{tabularx}
+\end{small}
+
+\end{document}

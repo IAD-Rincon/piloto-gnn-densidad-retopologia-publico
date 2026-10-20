@@ -319,6 +319,17 @@
 - **Duración:** n/a
 - **Operador:** Claude Code (sesión)
 
+### [2026-10-20 10:18-06:00] Fase 0–3: Unión de reporte/ en reportes/
+- **Acción:** `git rm` de 9 copias .md duplicadas; `git mv` de `reporte/{figuras,imagenes,tablas,LEEME.md}` a `reportes/`; `mv` de los entregables sin versionar de `reporte/documentos/` a `reportes/documentos/`; `reporte/` eliminada; índice reescrito en `reportes/LEEME.md`
+- **Unidades/tratamientos:** n/a
+- **Equipo y calibración:** n/a
+- **Condiciones:** n/a
+- **Procedimiento y desviaciones:** Pedido por Iván (2026-10-20): había dos carpetas de reportes duplicadas. Se conservó `reportes/` porque es donde el código escribe (`src/piloto/reporte.py`) y la que fija la enmienda E-002. ⚠️ Se eliminaron las copias de `reporte/documentos/` de fase0–3_reporte.md, reporte_datos.md (versión anterior, sin las 2 últimas adiciones), enmiendas.md, diccionario_datos.md, protocolo_original.md y exitos_y_problemas.md: las primeras eran idénticas a los originales salvo la ruta de las figuras y las otras siguen en `documentacion/` y `resultados/`. Siguen en el historial de git (commit 52fdff2). ⚠️ Los entregables de Iván (docx, pdf, pptx, LaTeX) se movieron sin modificar y ahora se versionan. ⚠️ `remallado_hibrido/reporte/` es de otro proyecto y no se tocó. ⚠️ Las entradas anteriores que citan `reporte/` se refieren a lo que ahora está en `reportes/`.
+- **Resultados crudos:** `reportes/` única: 5 reportes .md, `LEEME.md`, `documentos/`, `figuras/`, `imagenes/`, `tablas/`
+- **Fallos y exclusiones:** ninguno
+- **Duración:** n/a
+- **Operador:** Iván (decisión) / Claude Code
+
 <!-- fin:bitacora -->
 
 ## 2. Datos por fase
@@ -1064,6 +1075,7 @@ Figuras: `analisis/figuras/fase3_rho_por_arquitectura.png`, `analisis/figuras/fa
 | `metricas/comparacion_remalladores.csv` | CSV | 3 | métricas de la comparación | `2e217bd6e10fff6024224ae87bcd416ad51468a504b9d6e744b441b5523fc9b3` |
 | `scripts/comparacion_remalladores.py` | Python | 3 | genera las imágenes | `21cb2cf28057ec3e2996843195c952a2e3416ae2eda532fe6dc815e032ddab9c` |
 | `reporte/LEEME.md` | Markdown | 0–3 | índice del material para el reporte | `708491f3efbe291370414f0fd1415d97b456bed064c4cf8c6ee7045a03b67a25` |
+| `reportes/LEEME.md` | Markdown | 0–3 | índice de la carpeta de reportes unificada (sustituye a `reporte/LEEME.md`) | `dae280847a9a46a6231b0ee7a083596aa03faf623e2c9d9c77434fd8a4da948b` |
 <!-- fin:inventario -->
 
 ## 4. Pendientes y preguntas abiertas
