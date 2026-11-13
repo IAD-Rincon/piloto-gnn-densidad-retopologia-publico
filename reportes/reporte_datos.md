@@ -330,6 +330,17 @@
 - **Duración:** n/a
 - **Operador:** Iván (decisión) / Claude Code
 
+### [2026-11-12 18:57-06:00] Fase 2 (aclaración): Respuesta a preguntas de revisión sobre la calibración en val
+- **Acción:** Verificación sobre `metricas/fase2_calibracion_val.csv`, `metricas/fase2_grafos.csv` y `grupos/identidad.csv`; análisis de sensibilidad excluyendo mallas no válidas
+- **Unidades/tratamientos:** val: 86 piezas en 20 grupos según la partición; 85 piezas en 19 grupos en Fase 2 y Fase 3
+- **Equipo y calibración:** n/a (cálculo sobre resultados existentes)
+- **Condiciones:** solo val; test_proxy sigue sin abrirse
+- **Procedimiento y desviaciones:** Aclaraciones a la entrada '[Fase 2] Calibración del presupuesto y seguimiento del mapa en val': (1) las 765 corridas son 85 × 3 × 3: la pieza de val `xl_d4442aecf262f890__p0000` se excluyó al construir el grafo (malla del grafo no válida tras QEM; ver `metricas/fase2_grafos.csv`) y era la única de su grupo, por eso los grupos de val pasan de 20 a 19. (2) ⚠️ Las 46 mallas no válidas (más de una componente, aristas no manifold o caras degeneradas) SÍ entraron al cálculo de E95, de las medianas y de los contrastes; la entrada original no lo decía. Se añade un análisis de sensibilidad que las excluye (post hoc, en val). (3) Los contrastes de E95 entre mapas usan Wilcoxon de rangos con signo (bilateral) sobre la mediana del log-cociente de E95 por grupo de identidad; la comparación GNN–CURV de la Fase 3 usa Wilcoxon sobre la diferencia media de ρ por grupo. Los 19 grupos son los mismos en las dos fases. Ninguna de las dos pruebas estaba prescrita por el protocolo (que fija ANOVA + Tukey en la Fase 3 y Friedman + Holm en la Fase 4); se añadieron para respetar el grupo como unidad independiente. (4) Los valores p mostrados como 0.0000 en la tabla original son < 0.0001.
+- **Resultados crudos:** Excluyendo las no válidas: E95 mediana CURV 0.00195/0.00087/0.00043, ORÁCULO 0.00291/0.00141/0.00067, UNI 0.00308/0.00130/0.00066 (2k/5k/10k). Cociente ORÁCULO/CURV por grupo 1.33/1.24/1.45 con p = 0.074/0.021/0.0001 (16, 18 y 16 grupos); CURV/UNI 0.78/0.68/0.73, p ≤ 0.008. La dirección de todos los contrastes no cambia; ORÁCULO vs CURV a 2,000 quads deja de ser significativo al 5 % → `metricas/fase2_val_contrastes_e95_sensibilidad.csv`
+- **Fallos y exclusiones:** ninguno
+- **Duración:** n/a
+- **Operador:** Claude Code (a pedido de Iván)
+
 <!-- fin:bitacora -->
 
 ## 2. Datos por fase
@@ -799,6 +810,29 @@ Fallos de ejecución: 2 de 765 ([{'id': 'ph_brass_candleholders__p0030', 'mapa':
 
 Renders de 5 piezas de val (semilla 3; `metricas/fase2_renders_ids.csv`): `analisis/figuras/fase2_mapas_y_quads.png`.
 
+**[2026-11-12T18:57-06:00] Entrada nueva (aclaración): sensibilidad de los contrastes de E95 a las mallas no válidas** (`metricas/fase2_val_contrastes_e95_sensibilidad.csv`). "todas" = las 763 corridas terminadas, como en la tabla original; "solo válidas" = excluye las 46 mallas no válidas (las piezas se emparejan solo si los dos mapas dieron malla válida).
+
+| conjunto     |     B | contraste    |   piezas |   grupos |   cociente_mediano_grupo | p_wilcoxon   |
+|:-------------|------:|:-------------|---------:|---------:|-------------------------:|:-------------|
+| todas        |  2000 | ORACULO/CURV |       85 |       19 |                    1.271 | 0.0141       |
+| todas        |  2000 | CURV/UNI     |       85 |       19 |                    0.75  | 0.0046       |
+| todas        |  2000 | ORACULO/UNI  |       85 |       19 |                    0.891 | 0.5678       |
+| todas        |  5000 | ORACULO/CURV |       83 |       19 |                    1.226 | 0.0494       |
+| todas        |  5000 | CURV/UNI     |       83 |       19 |                    0.679 | 0.0010       |
+| todas        |  5000 | ORACULO/UNI  |       83 |       19 |                    0.952 | 0.3321       |
+| todas        | 10000 | ORACULO/CURV |       85 |       19 |                    1.449 | < 0.0001     |
+| todas        | 10000 | CURV/UNI     |       85 |       19 |                    0.729 | < 0.0001     |
+| todas        | 10000 | ORACULO/UNI  |       85 |       19 |                    0.97  | 0.3525       |
+| solo válidas |  2000 | ORACULO/CURV |       72 |       16 |                    1.325 | 0.0739       |
+| solo válidas |  2000 | CURV/UNI     |       72 |       16 |                    0.779 | 0.0076       |
+| solo válidas |  2000 | ORACULO/UNI  |       72 |       16 |                    0.909 | 0.7057       |
+| solo válidas |  5000 | ORACULO/CURV |       74 |       18 |                    1.24  | 0.0208       |
+| solo válidas |  5000 | CURV/UNI     |       74 |       18 |                    0.675 | < 0.0001     |
+| solo válidas |  5000 | ORACULO/UNI  |       74 |       18 |                    0.955 | 0.2837       |
+| solo válidas | 10000 | ORACULO/CURV |       77 |       16 |                    1.447 | 0.0001       |
+| solo válidas | 10000 | CURV/UNI     |       77 |       16 |                    0.732 | 0.0001       |
+| solo válidas | 10000 | ORACULO/UNI  |       77 |       16 |                    0.993 | 0.7820       |
+
 <!-- fin:fase2 -->
 
 ### Fase 3: Etapa A
@@ -1076,6 +1110,7 @@ Figuras: `analisis/figuras/fase3_rho_por_arquitectura.png`, `analisis/figuras/fa
 | `scripts/comparacion_remalladores.py` | Python | 3 | genera las imágenes | `21cb2cf28057ec3e2996843195c952a2e3416ae2eda532fe6dc815e032ddab9c` |
 | `reporte/LEEME.md` | Markdown | 0–3 | índice del material para el reporte | `708491f3efbe291370414f0fd1415d97b456bed064c4cf8c6ee7045a03b67a25` |
 | `reportes/LEEME.md` | Markdown | 0–3 | índice de la carpeta de reportes unificada (sustituye a `reporte/LEEME.md`) | `dae280847a9a46a6231b0ee7a083596aa03faf623e2c9d9c77434fd8a4da948b` |
+| `metricas/fase2_val_contrastes_e95_sensibilidad.csv` | CSV | 2 (aclaración) | contrastes de E95 con y sin mallas no válidas | `bed7cb4772523680c59856397a8bbd76c3fcdfb7c92a81b9cc054d8dbb395a37` |
 <!-- fin:inventario -->
 
 ## 4. Pendientes y preguntas abiertas
