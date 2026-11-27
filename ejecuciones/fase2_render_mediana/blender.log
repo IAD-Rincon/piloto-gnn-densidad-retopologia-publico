@@ -1,0 +1,10 @@
+00:01.437  render           | Saved: '~/Documents/Experimentos Tesis/piloto_gnn/ejecuciones/fase2_render_mediana/xl_60fa4aa572f1ec49__p0008_UNI.png'
+00:01.848  render           | Saved: '~/Documents/Experimentos Tesis/piloto_gnn/ejecuciones/fase2_render_mediana/xl_60fa4aa572f1ec49__p0008_CURV.png'
+00:02.164  render           | Saved: '~/Documents/Experimentos Tesis/piloto_gnn/ejecuciones/fase2_render_mediana/xl_60fa4aa572f1ec49__p0008_ORACULO.png'
+camara (0.8757738471031189, -1.1387755870819092, 0.7006509304046631) centro (-0.0001285076141357422, -0.00010249018669128418, -7.099658250808716e-05) radio 0.49949117564209766
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:20)
+OBJ import of 'xl_60fa4aa572f1ec49__p0008.obj' took 5.55 ms
+OBJ import of 'xl_60fa4aa572f1ec49__p0008.obj' took 5.07 ms
+OBJ import of 'xl_60fa4aa572f1ec49__p0008.obj' took 5.08 ms
+
+Blender quit

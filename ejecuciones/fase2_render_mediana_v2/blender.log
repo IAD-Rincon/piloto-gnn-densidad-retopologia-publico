@@ -1,0 +1,10 @@
+00:00.678  render           | Saved: '~/Documents/Experimentos Tesis/piloto_gnn/ejecuciones/fase2_render_mediana_v2/ph_fire_hydrant__p0044_UNI.png'
+00:00.832  render           | Saved: '~/Documents/Experimentos Tesis/piloto_gnn/ejecuciones/fase2_render_mediana_v2/ph_fire_hydrant__p0044_CURV.png'
+00:00.975  render           | Saved: '~/Documents/Experimentos Tesis/piloto_gnn/ejecuciones/fase2_render_mediana_v2/ph_fire_hydrant__p0044_ORACULO.png'
+camara (0.8649822473526001, -1.1275746822357178, 0.6944788098335266) centro (-0.0016525089740753174, -0.0009495019912719727, 0.0011709928512573242) radio 0.4942062620815807
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:20)
+OBJ import of 'ph_fire_hydrant__p0044.obj' took 4.46 ms
+OBJ import of 'ph_fire_hydrant__p0044.obj' took 4.14 ms
+OBJ import of 'ph_fire_hydrant__p0044.obj' took 4.63 ms
+
+Blender quit

@@ -1,0 +1,18 @@
+{
+ "lado": 1800,
+ "grosor": 0.0011,
+ "mallas": [
+  {
+   "entrada": "~/Documents/Experimentos Tesis/piloto_gnn/salidas/fase2_val/UNI/10000/xl_60fa4aa572f1ec49__p0008.obj",
+   "salida": "~/Documents/Experimentos Tesis/piloto_gnn/ejecuciones/fase2_render_mediana/xl_60fa4aa572f1ec49__p0008_UNI.png"
+  },
+  {
+   "entrada": "~/Documents/Experimentos Tesis/piloto_gnn/salidas/fase2_val/CURV/10000/xl_60fa4aa572f1ec49__p0008.obj",
+   "salida": "~/Documents/Experimentos Tesis/piloto_gnn/ejecuciones/fase2_render_mediana/xl_60fa4aa572f1ec49__p0008_CURV.png"
+  },
+  {
+   "entrada": "~/Documents/Experimentos Tesis/piloto_gnn/salidas/fase2_val/ORACULO/10000/xl_60fa4aa572f1ec49__p0008.obj",
+   "salida": "~/Documents/Experimentos Tesis/piloto_gnn/ejecuciones/fase2_render_mediana/xl_60fa4aa572f1ec49__p0008_ORACULO.png"
+  }
+ ]
+}

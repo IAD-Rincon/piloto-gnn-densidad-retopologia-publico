@@ -341,6 +341,39 @@
 - **Duración:** n/a
 - **Operador:** Claude Code (a pedido de Iván)
 
+### [2026-11-24 16:49-06:00] Fase 2 (aclaración): Corrección de Holm, tabla descriptiva de E95 y figura de la pieza mediana en val
+- **Acción:** `python scripts/fase2_contrastes_holm.py`; `python scripts/fase2_render_mediana.py` (Blender sin interfaz, `src/blender/render_tripanel.py`; log `ejecuciones/fase2_render_mediana/blender.log`); verificación de cifras pedida por Iván
+- **Unidades/tratamientos:** val: 85 piezas, 19 grupos, 765 corridas (85 × 3 mapas × 3 presupuestos), 763 terminadas
+- **Equipo y calibración:** n/a (cálculo sobre resultados existentes; render Workbench)
+- **Condiciones:** solo val; test_proxy sigue sin abrirse. Commit base `e10ddf1`; los archivos nuevos quedan sin commit
+- **Procedimiento y desviaciones:** Se reconstruyó el cálculo de los contrastes (no había script guardado) y se comprobó que reproduce `metricas/fase2_val_contrastes_e95.csv` sin redondeo y `metricas/fase2_val_contrastes_e95_sensibilidad.csv` a su redondeo; el script se detiene si no coinciden. Holm se aplica sobre los nueve contrastes de cada conjunto por separado. ⚠️ Corrección post hoc, no prevista por el protocolo. ⚠️ Regla de emparejamiento encontrada al reproducir: los dos CSV usan tríos completos por presupuesto (la pieza entra solo si las tres corridas terminaron y, en 'solo válidas', si las tres mallas son válidas). Por eso a 5,000 caras los tres contrastes tienen 83 piezas (con pares, ORÁCULO/CURV y ORÁCULO/UNI tendrían 84, con el mismo cociente y el mismo p). La entrada del 2026-11-12 dice que en 'solo válidas' 'las piezas se emparejan solo si los dos mapas dieron malla válida' (pares); con pares, ORÁCULO/CURV a 5,000 da 1.25 con p = 0.087 (80 piezas, 19 grupos) en vez de 1.24 con p = 0.021. Esa entrada no se modificó. La pieza de la figura se eligió por regla: de las piezas con las tres mallas válidas a 10,000 caras, la de cociente ORÁCULO/CURV más cercano a la mediana por grupo (1.4488)
+- **Resultados crudos:** Holm (todas): CURV/UNI p_Holm = 0.027/0.0068/3.4 × 10⁻⁵; ORÁCULO/CURV 0.070/0.197/6.1 × 10⁻⁵; ORÁCULO/UNI 0.996 en los tres presupuestos (2k/5k/10k). Con Holm, ORÁCULO/CURV solo es significativo al 5 % a 10,000 caras, en los dos conjuntos. Pieza de la figura: `xl_60fa4aa572f1ec49__p0008` (grupo de una sola pieza), cociente 1.4488; E95 UNI 0.000139, CURV 0.000112, ORÁCULO 0.000162 → `metricas/fase2_val_contrastes_e95_holm.csv`, `metricas/fase2_val_e95_descriptiva.csv`, `analisis/figuras/fase2_mediana_oraculo_curv_10k.png`
+- **Fallos y exclusiones:** ninguno
+- **Duración:** < 1 min (cálculo y render)
+- **Operador:** Claude Code (a pedido de Iván)
+
+### [2026-11-25 23:48-06:00] Fase 2: Revisión del experimento de val y repetición corregida (v2)
+- **Acción:** Revisión de fallos y sesgos de la calibración de val; repetición con 3 semillas del remallador y calibrador de presupuesto nuevo; análisis con Holm.
+- **Unidades/tratamientos:** 85 piezas de val × 3 mapas × 3 presupuestos × 3 semillas = 2,295 corridas
+- **Equipo y calibración:** 14 procesos, QuadriFlow modificado (terceros/quadriflow/build/quadriflow, opción -seed)
+- **Condiciones:** config/fase2_v2.yaml: tolerancia ±5 %, máx. 8 iteraciones, calibrador v2, semillas 0, 1, 2. Solo val; test_proxy no se abrió.
+- **Procedimiento y desviaciones:** scripts/fase2_calibracion_val_v2.py y scripts/fase2_analisis_v2.py. Principal: mallas válidas, media del log E95 entre semillas, tríos, mediana por grupo, Wilcoxon exacto, Holm sobre 9. Sensibilidades a–d fijadas antes de ver resultados; e–g post hoc.
+- **Resultados crudos:** 2,290 terminadas, 140 no válidas, 92.1 % dentro de ±5 % (original 84.8 %). Principal: CURV/UNI 0.75, 0.68, 0.64 (p Holm 0.22, 0.0013, 3.4e-5); ORÁCULO/CURV 1.18, 1.29, 1.32 (p Holm 0.039, 0.060, 6.1e-5); ORÁCULO/UNI 1.00, 0.95, 0.96 (sin diferencia). 151 de 2,139 corridas válidas con E95 > 3 × la mejor semilla de su condición. Detalle en reportes/fase2_repeticion_v2.md.
+- **Fallos y exclusiones:** 5 corridas con coordenadas no finitas en la salida de QuadriFlow.
+- **Duración:** 8,757 s de pared
+- **Operador:** Claude Code (sesión)
+
+### [2026-11-27 12:16-06:00] Fase 2: Intervalos de confianza de los contrastes de v2 y sensibilidad a la estructura de grupos
+- **Acción:** Cálculo de IC 95 % (bootstrap de grupos de identidad, 10,000 réplicas, semilla 20261127) y estimador de Hodges–Lehmann con IC exacto para los nueve contrastes de v2; tabla de piezas por grupo; ORÁCULO/CURV a 10,000 caras sin el grupo de 32 piezas. Sin remallar.
+- **Unidades/tratamientos:** 85 piezas de val, 19 grupos; datos de metricas/fase2_calibracion_val_v2.csv
+- **Equipo y calibración:** n/a
+- **Condiciones:** Solo val; test_proxy no se abrió. Análisis principal y sensibilidad 'todas las terminadas'.
+- **Procedimiento y desviaciones:** scripts/fase2_v2_intervalos.py; comprueba que cociente, grupos, p exacto y p de Holm reproducen metricas/fase2_val_v2_contrastes.csv.
+- **Resultados crudos:** Principal: ORÁCULO/CURV 10,000 = 1.32 (IC 1.13 a 1.44; HL 1.31, 1.19 a 1.46); CURV/UNI 10,000 = 0.64 (0.58 a 0.73). Sin el grupo de 32 piezas: ORÁCULO/CURV 10,000 = 1.29 (1.13 a 1.46), p = 1.5e-5, 18 grupos. Grupos: 10 de una pieza, uno de 32 (confirmado).
+- **Fallos y exclusiones:** Corrección: el denominador '2,139' de las corridas anómalas contaba 4 corridas fallidas; lo correcto es 151 de 2,135 válidas con al menos otra semilla válida (2,150 válidas en total). El 7.1 % no cambia.
+- **Duración:** < 1 min
+- **Operador:** Claude Code (sesión)
+
 <!-- fin:bitacora -->
 
 ## 2. Datos por fase
@@ -833,6 +866,108 @@ Renders de 5 piezas de val (semilla 3; `metricas/fase2_renders_ids.csv`): `anali
 | solo válidas | 10000 | CURV/UNI     |       77 |       16 |                    0.732 | 0.0001       |
 | solo válidas | 10000 | ORACULO/UNI  |       77 |       16 |                    0.993 | 0.7820       |
 
+**[2026-11-24T16:49-06:00] Entrada nueva (aclaración): contrastes de E95 con corrección de Holm** (`metricas/fase2_val_contrastes_e95_holm.csv`). Mismos cálculos que `metricas/fase2_val_contrastes_e95.csv` ("todas", 763 corridas terminadas) y que la parte "solo válidas" de `metricas/fase2_val_contrastes_e95_sensibilidad.csv`. Cociente = E95 del primer mapa / E95 del segundo, misma pieza y presupuesto; mediana del log-cociente por grupo de identidad; Wilcoxon de rangos con signo, bilateral y exacto, sobre las medianas de grupo; Holm sobre los nueve contrastes de cada conjunto. Emparejamiento por tríos completos (ver la entrada de bitácora de esta fecha). Post hoc, en val.
+
+| Contraste | Caras | Grupos | Cociente E95 (mediana por grupo) | p exacto | p Holm (9) | Grupos, solo válidas | Cociente, solo válidas | p exacto, solo válidas | p Holm (9), solo válidas |
+|:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| CURV/UNI | 2,000 | 19 | 0.750 | 0.0046 | 0.0275 | 16 | 0.779 | 0.0076 | 0.0458 |
+| CURV/UNI | 5,000 | 19 | 0.679 | 9.7 × 10⁻⁴ | 0.0068 | 18 | 0.675 | 1.5 × 10⁻⁵ | 1.4 × 10⁻⁴ |
+| CURV/UNI | 10,000 | 19 | 0.729 | 3.8 × 10⁻⁶ | 3.4 × 10⁻⁵ | 16 | 0.732 | 6.1 × 10⁻⁵ | 4.9 × 10⁻⁴ |
+| ORÁCULO/CURV | 2,000 | 19 | 1.271 | 0.0141 | 0.0703 | 16 | 1.325 | 0.0739 | 0.2957 |
+| ORÁCULO/CURV | 5,000 | 19 | 1.226 | 0.0494 | 0.1975 | 18 | 1.240 | 0.0208 | 0.1041 |
+| ORÁCULO/CURV | 10,000 | 19 | 1.449 | 7.6 × 10⁻⁶ | 6.1 × 10⁻⁵ | 16 | 1.447 | 6.1 × 10⁻⁵ | 4.9 × 10⁻⁴ |
+| ORÁCULO/UNI | 2,000 | 19 | 0.891 | 0.5678 | 0.9962 | 16 | 0.909 | 0.7057 | 1.0000 |
+| ORÁCULO/UNI | 5,000 | 19 | 0.952 | 0.3321 | 0.9962 | 18 | 0.955 | 0.2837 | 0.8512 |
+| ORÁCULO/UNI | 10,000 | 19 | 0.970 | 0.3525 | 0.9962 | 16 | 0.993 | 0.7820 | 1.0000 |
+
+**[2026-11-24T16:49-06:00] Entrada nueva (aclaración): E95 por mapa y presupuesto** (`metricas/fase2_val_e95_descriptiva.csv`). Una E95 por pieza (unidades de la diagonal = 1, mostradas × 10⁻³); mediana y cuartiles entre piezas sobre las corridas terminadas, incluidas las mallas no válidas como en `metricas/fase2_calibracion_val_resumen.csv`. "Dentro de ±5 %" = |error de presupuesto| ≤ 0.05 entre las terminadas (coincide con `dentro_tolerancia`).
+
+| Mapa | Caras | Terminadas / corridas | No válidas | E95 mediana (×10⁻³) | RIC (×10⁻³) | q25–q75 (×10⁻³) | Dentro de ±5 % |
+|:--|--:|--:|--:|--:|--:|--:|--:|
+| UNI | 2,000 | 85 / 85 | 4 | 3.090 | 5.493 | 2.174–7.667 | 91.8 % |
+| UNI | 5,000 | 84 / 85 | 8 | 1.419 | 2.294 | 0.889–3.183 | 95.2 % |
+| UNI | 10,000 | 85 / 85 | 3 | 0.679 | 0.630 | 0.438–1.068 | 94.1 % |
+| CURV | 2,000 | 85 / 85 | 7 | 1.995 | 5.351 | 1.408–6.759 | 72.9 % |
+| CURV | 5,000 | 84 / 85 | 2 | 0.880 | 0.821 | 0.581–1.402 | 83.3 % |
+| CURV | 10,000 | 85 / 85 | 4 | 0.446 | 0.440 | 0.310–0.751 | 78.8 % |
+| ORÁCULO | 2,000 | 85 / 85 | 10 | 3.155 | 5.775 | 1.939–7.713 | 84.7 % |
+| ORÁCULO | 5,000 | 85 / 85 | 4 | 1.413 | 2.151 | 0.753–2.905 | 81.2 % |
+| ORÁCULO | 10,000 | 85 / 85 | 4 | 0.683 | 0.805 | 0.375–1.180 | 81.2 % |
+
+Figura (`analisis/figuras/fase2_mediana_oraculo_curv_10k.png`, 5,400 × 2,025 px, 300 ppp): pieza `xl_60fa4aa572f1ec49__p0008`, cociente E95 ORÁCULO/CURV a 10,000 caras = 1.4488 (mediana por grupo 1.4488); sus tres mallas de quads con la misma cámara y luz, alambre sobre sólido.
+
+### Repetición corregida de la calibración de val (v2, 2026-11-25)
+
+Tres semillas del remallador por condición (2,295 corridas) y calibrador de presupuesto nuevo. La corrida original no se modificó. Detalle, sensibilidades y rutas en `reportes/fase2_repeticion_v2.md`.
+
+Contrastes de E95, solo mallas válidas (original: una semilla; v2: media de tres semillas):
+
+| Contraste | Caras | Original: cociente | grupos | p | p Holm | v2: cociente | grupos | p | p Holm |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| CURV/UNI | 2,000 | 0.78 | 16 | 0.0076 | 0.0458 | 0.75 | 18 | 0.0539 | 0.2154 |
+| CURV/UNI | 5,000 | 0.67 | 18 | 1.5e-05 | 1.4e-04 | 0.68 | 18 | 1.9e-04 | 0.0013 |
+| CURV/UNI | 10,000 | 0.73 | 16 | 6.1e-05 | 4.9e-04 | 0.64 | 19 | 3.8e-06 | 3.4e-05 |
+| ORÁCULO/CURV | 2,000 | 1.33 | 16 | 0.0739 | 0.2957 | 1.18 | 18 | 0.0066 | 0.0395 |
+| ORÁCULO/CURV | 5,000 | 1.24 | 18 | 0.0208 | 0.1041 | 1.29 | 18 | 0.0120 | 0.0602 |
+| ORÁCULO/CURV | 10,000 | 1.45 | 16 | 6.1e-05 | 4.9e-04 | 1.32 | 19 | 7.6e-06 | 6.1e-05 |
+| ORÁCULO/UNI | 2,000 | 0.91 | 16 | 0.7057 | 1.0000 | 1.00 | 18 | 0.8986 | 0.8986 |
+| ORÁCULO/UNI | 5,000 | 0.96 | 18 | 0.2837 | 0.8512 | 0.95 | 18 | 0.3038 | 0.6076 |
+| ORÁCULO/UNI | 10,000 | 0.99 | 16 | 0.7820 | 1.0000 | 0.96 | 19 | 0.1819 | 0.5456 |
+
+Descriptiva de v2 por mapa y presupuesto:
+
+| Mapa | Caras | Corridas | Terminadas | No válidas | Anómalas | Dentro de ±5 % (original → v2) | Iteraciones medias | E95 mediana por pieza | Q25 | Q75 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| UNI | 2,000 | 255 | 254 | 18 | 11 | 91.8 % → 93.7 % | 2.95 | 0.003268 | 0.002295 | 0.006585 |
+| UNI | 5,000 | 255 | 255 | 18 | 16 | 95.2 % → 98.8 % | 2.20 | 0.001282 | 0.000894 | 0.002863 |
+| UNI | 10,000 | 255 | 254 | 11 | 14 | 94.1 % → 96.9 % | 2.54 | 0.000723 | 0.000443 | 0.001459 |
+| CURV | 2,000 | 255 | 254 | 20 | 25 | 72.9 % → 90.9 % | 3.84 | 0.001933 | 0.001342 | 0.004954 |
+| CURV | 5,000 | 255 | 255 | 11 | 21 | 83.3 % → 91.4 % | 3.49 | 0.000905 | 0.000620 | 0.001557 |
+| CURV | 10,000 | 255 | 254 | 11 | 14 | 78.8 % → 87.0 % | 3.73 | 0.000410 | 0.000297 | 0.000786 |
+| ORÁCULO | 2,000 | 255 | 255 | 27 | 16 | 84.7 % → 91.0 % | 3.68 | 0.003714 | 0.001734 | 0.006998 |
+| ORÁCULO | 5,000 | 255 | 254 | 12 | 17 | 81.2 % → 88.2 % | 3.75 | 0.001487 | 0.000735 | 0.002872 |
+| ORÁCULO | 10,000 | 255 | 255 | 12 | 17 | 81.2 % → 91.0 % | 3.33 | 0.000738 | 0.000376 | 0.001190 |
+
+Entre semillas, 151 de 2,139 corridas válidas tienen E95 mayor a 3 veces la mejor semilla de su condición; son mallas cerradas que dejan zonas del original sin cubrir y pasan el verificador.
+
+Figura de v2 (2026-11-26): `analisis/figuras/fase2_mediana_oraculo_curv_10k_v2.png`, pieza `ph_fire_hydrant__p0044`, semilla 2, 10,000 caras, misma cámara e iluminación, alambre sobre sólido, 300 ppp. E95: UNI 0.000920, CURV 0.000576, ORÁCULO 0.000762; ORÁCULO/CURV 1.32 en esa semilla, 1.30 en la media de tres semillas (mediana por grupo 1.32). Elegida entre 48 piezas con las tres semillas válidas y no anómalas en los tres mapas (`scripts/fase2_render_mediana_v2.py`). Sustituye a la figura de la corrida original para ilustrar el cociente.
+
+### Intervalos de confianza de los contrastes de v2 (2026-11-27)
+
+IC 95 % de la mediana por grupo por bootstrap de grupos de identidad (percentil, 10,000 réplicas, semilla 20261127); Hodges–Lehmann del log-cociente convertido a cociente, con IC exacto de Wilcoxon (cobertura real 95.1 a 95.2 %). Datos en `metricas/fase2_val_v2_contrastes_ic.csv`.
+
+Análisis principal (válidas, media de tres semillas):
+
+| Contraste | Caras | Grupos | Cociente (mediana por grupo) | IC 95 % bootstrap | Hodges–Lehmann | IC 95 % exacto | p exacto | p Holm |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| CURV/UNI | 2,000 | 18 | 0.75 | 0.66 a 0.89 | 0.76 | 0.62 a 1.01 | 0.0539 | 0.2154 |
+| CURV/UNI | 5,000 | 18 | 0.68 | 0.60 a 0.83 | 0.68 | 0.54 a 0.78 | 1.9e-04 | 0.0013 |
+| CURV/UNI | 10,000 | 19 | 0.64 | 0.58 a 0.73 | 0.63 | 0.47 a 0.71 | 3.8e-06 | 3.4e-05 |
+| ORÁCULO/CURV | 2,000 | 18 | 1.18 | 1.09 a 1.37 | 1.21 | 1.07 a 1.37 | 0.0066 | 0.0395 |
+| ORÁCULO/CURV | 5,000 | 18 | 1.29 | 1.14 a 1.66 | 1.34 | 1.11 a 1.66 | 0.0120 | 0.0602 |
+| ORÁCULO/CURV | 10,000 | 19 | 1.32 | 1.13 a 1.44 | 1.31 | 1.19 a 1.46 | 7.6e-06 | 6.1e-05 |
+| ORÁCULO/UNI | 2,000 | 18 | 1.00 | 0.87 a 1.21 | 0.97 | 0.77 a 1.21 | 0.8986 | 0.8986 |
+| ORÁCULO/UNI | 5,000 | 18 | 0.95 | 0.70 a 1.13 | 0.91 | 0.65 a 1.09 | 0.3038 | 0.6076 |
+| ORÁCULO/UNI | 10,000 | 19 | 0.96 | 0.65 a 1.07 | 0.86 | 0.58 a 1.04 | 0.1819 | 0.5456 |
+
+Todas las terminadas:
+
+| Contraste | Caras | Grupos | Cociente (mediana por grupo) | IC 95 % bootstrap | Hodges–Lehmann | IC 95 % exacto | p exacto | p Holm |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| CURV/UNI | 2,000 | 19 | 0.74 | 0.65 a 0.88 | 0.75 | 0.62 a 0.90 | 0.0095 | 0.0473 |
+| CURV/UNI | 5,000 | 19 | 0.72 | 0.60 a 0.83 | 0.68 | 0.44 a 0.80 | 1.3e-04 | 8.8e-04 |
+| CURV/UNI | 10,000 | 19 | 0.64 | 0.58 a 0.73 | 0.63 | 0.45 a 0.72 | 3.8e-06 | 3.4e-05 |
+| ORÁCULO/CURV | 2,000 | 19 | 1.19 | 1.08 a 1.46 | 1.22 | 1.06 a 1.40 | 0.0124 | 0.0494 |
+| ORÁCULO/CURV | 5,000 | 19 | 1.30 | 1.19 a 1.66 | 1.35 | 1.15 a 1.63 | 0.0062 | 0.0371 |
+| ORÁCULO/CURV | 10,000 | 19 | 1.33 | 1.13 a 1.45 | 1.32 | 1.19 a 1.47 | 3.8e-05 | 3.1e-04 |
+| ORÁCULO/UNI | 2,000 | 19 | 1.03 | 0.88 a 1.16 | 0.98 | 0.71 a 1.20 | 0.9217 | 0.9217 |
+| ORÁCULO/UNI | 5,000 | 19 | 0.97 | 0.61 a 1.15 | 0.91 | 0.64 a 1.11 | 0.3525 | 0.7049 |
+| ORÁCULO/UNI | 10,000 | 19 | 0.93 | 0.64 a 1.07 | 0.87 | 0.56 a 1.07 | 0.2253 | 0.6760 |
+
+ORÁCULO/CURV a 10,000 caras sin el grupo `xl_056e48c4fb14d290__p0002` (32 piezas): principal 1.29 (IC 1.13 a 1.46), 18 grupos, 52 piezas, p = 1.5e-5; todas las terminadas 1.33 (1.13 a 1.47), p = 7.6e-5 (`metricas/fase2_val_v2_sensibilidad_grupo_grande.csv`). Piezas por grupo en `metricas/fase2_val_v2_grupos.csv`.
+
+Corrección de una cifra anexada el 2026-11-25: las corridas anómalas son 151 de 2,135 válidas con al menos otra semilla válida (no de 2,139; ese conteo incluía 4 corridas fallidas sin E95).
+
 <!-- fin:fase2 -->
 
 ### Fase 3: Etapa A
@@ -1111,6 +1246,28 @@ Figuras: `analisis/figuras/fase3_rho_por_arquitectura.png`, `analisis/figuras/fa
 | `reporte/LEEME.md` | Markdown | 0–3 | índice del material para el reporte | `708491f3efbe291370414f0fd1415d97b456bed064c4cf8c6ee7045a03b67a25` |
 | `reportes/LEEME.md` | Markdown | 0–3 | índice de la carpeta de reportes unificada (sustituye a `reporte/LEEME.md`) | `dae280847a9a46a6231b0ee7a083596aa03faf623e2c9d9c77434fd8a4da948b` |
 | `metricas/fase2_val_contrastes_e95_sensibilidad.csv` | CSV | 2 (aclaración) | contrastes de E95 con y sin mallas no válidas | `bed7cb4772523680c59856397a8bbd76c3fcdfb7c92a81b9cc054d8dbb395a37` |
+| `scripts/fase2_contrastes_holm.py` | Python | 2 (aclaración) | contrastes de E95 con Holm y tabla descriptiva | `43c733b9e03a89d292d588fbe50eeda45b0926652aaa1b7343d8f697e0ac5c4e` |
+| `metricas/fase2_val_contrastes_e95_holm.csv` | CSV | 2 (aclaración) | nueve contrastes de E95 × {todas, solo válidas}: p exacto y p de Holm | `35c2deca2797e94a982e5f4cc46a826c7981315364927f6bc13cfad827606b2b` |
+| `metricas/fase2_val_e95_descriptiva.csv` | CSV | 2 (aclaración) | E95 por mapa y presupuesto: mediana, cuartiles, corridas, no válidas, ±5 % | `7ee7c26f52b36a5636fec7a08703eb9796e8b95f0d91e1544fab216ed94099f7` |
+| `src/blender/render_tripanel.py` | Python | 2 (aclaración) | render de varias mallas con una sola cámara, alambre sobre sólido | `994efcb9a7de5bbbd09e450d23703cb0fa4c5a1709efd6dc8041f076e87525a2` |
+| `scripts/fase2_render_mediana.py` | Python | 2 (aclaración) | elige la pieza mediana ORÁCULO/CURV a 10k y arma la figura | `ac54b258c03f27cda793ca16b53dc22f38a87c6db864b99f3adb2a0411640e14` |
+| `analisis/figuras/fase2_mediana_oraculo_curv_10k.png` | figura | 2 (aclaración) | pieza xl_60fa4aa572f1ec49__p0008: UNI, CURV y ORÁCULO a 10,000 caras, 300 ppp | `53137107889bbf79dd9c1f6b81929768d85ad3e56652244f3bc499cbf61ae73b` |
+| `metricas/fase2_calibracion_val_v2.csv` | métricas | 2 | Corridas de la repetición v2 de val (2,295; 3 semillas) | `a3cd788498ae4e2685621381bfbb53f788a98d470c78d29bd893b4427938c9f6` |
+| `metricas/fase2_val_v2_contrastes.csv` | métricas | 2 | Contrastes de E95 de v2: 9 contrastes × 8 análisis, con Holm | `42820834c161ac3e6d55620fba200e1abd718f87006c622c66818d731a594877` |
+| `metricas/fase2_val_v2_descriptiva.csv` | métricas | 2 | Descriptiva de v2 por mapa × presupuesto | `08d17000b1b13b17b5499d69e219edb2ddc7526c31e95bd9cbc7ed4f800860d3` |
+| `metricas/fase2_val_v2_ruido_semilla.csv` | métricas | 2 | Ruido del log E95 entre semillas | `f8cba91dc6241c908f7291b2d995a13ccdf36ace402333ba0252e70c68f685fd` |
+| `metricas/fase2_val_v2_ruido_cociente.csv` | métricas | 2 | Ruido del cociente por pieza con una semilla | `fa19f3ab028522f665b71108214f9889b185093138d240df758db7e7d631d76c` |
+| `config/fase2_v2.yaml` | configuración | 2 | Parámetros de la repetición v2 | `1d119f76b498ab42cef8ce60824a5f579a39971b460dbb00c9df5ac714087ad7` |
+| `scripts/fase2_calibracion_val_v2.py` | código | 2 | Lanza la repetición v2 | `4dac72b19613b0947a350dbbc3c3e81ce64ec027962463ab3fd5ec1fb9c6240f` |
+| `scripts/fase2_analisis_v2.py` | código | 2 | Análisis de la repetición v2 | `29394b5273cebf8e51fe8e61be38a201284d3a2fda4192c4b9588de1a4ccc9b3` |
+| `reportes/fase2_repeticion_v2.md` | reporte | 2 | Revisión, cambios y resultados de v2 | `13af8c37d8a0152e345601e13debbb28f77beb1410120094984ae695c76f5b10` |
+| `salidas/fase2_val_v2/` | mallas | 2 | Mallas remalladas de v2 por mapa/presupuesto/semilla (949 MB) | `n/a` |
+| `analisis/figuras/fase2_mediana_oraculo_curv_10k_v2.png` | figura | 2 | Tres paneles UNI/CURV/ORÁCULO de ph_fire_hydrant__p0044 (v2, semilla 2, 10,000 caras) | `54db5ce6693ce67cd793202e81e63d9a55342a749e02b48ea4215850c7043715` |
+| `scripts/fase2_render_mediana_v2.py` | código | 2 | Elige pieza y semilla con v2 y genera la figura | `ec914a92b9e90c57a117b0c6c05a99bb040051c51f7645e034515bb7ac85d9d6` |
+| `metricas/fase2_val_v2_contrastes_ic.csv` | métricas | 2 | IC 95 % bootstrap y Hodges–Lehmann de los 9 contrastes de v2 (principal y todas las terminadas) | `7e48af1bddc6dfcb21927de3387dc8090a2ef17428b8a6881a9a48b8b23d6288` |
+| `metricas/fase2_val_v2_grupos.csv` | métricas | 2 | Piezas por grupo de identidad en val | `ce65656cbec7977a9b657755fe683d0bfecb53632ecfca0483a60f71e5fbe81f` |
+| `metricas/fase2_val_v2_sensibilidad_grupo_grande.csv` | métricas | 2 | ORÁCULO/CURV a 10,000 caras con y sin el grupo de 32 piezas | `06c39b0d7332b2044e2f8a34d1a0d20122ec4b3e711d361cfb10c019d9869124` |
+| `scripts/fase2_v2_intervalos.py` | código | 2 | Genera los tres CSV anteriores | `6b387584355ce1050e1d19376929335ff577e1bef47d475650709a01d2d99f7f` |
 <!-- fin:inventario -->
 
 ## 4. Pendientes y preguntas abiertas
@@ -1165,5 +1322,14 @@ Figuras: `analisis/figuras/fase3_rho_por_arquitectura.png`, `analisis/figuras/fa
 - [2026-10-09T02:30-06:00] **Nuevo:** a nivel de grupo de identidad, la GNN congelada supera a CURV en 47 % de los grupos de val (Wilcoxon p = 0.57).
 - [2026-10-09T02:30-06:00] **Nuevo:** el mejor ajuste quedó en el borde de la rejilla (lr 0.003, ancho 128) para las 4 arquitecturas; no se amplió la búsqueda.
 - [2026-10-09T02:30-06:00] **Sigue abierto:** posible cambio de la métrica principal de la Etapa B (ver `resultados/exitos_y_problemas.md`); debe decidirse antes de abrir test_proxy.
+
+- [2026-11-24T16:49-06:00] **Nuevo:** la entrada de bitácora del 2026-11-12 describe el conjunto 'solo válidas' con emparejamiento por pares, pero `metricas/fase2_val_contrastes_e95_sensibilidad.csv` usa tríos completos. Con pares, ORÁCULO/CURV a 5,000 caras da 1.25, p = 0.087 (no 1.24, p = 0.021). Iván debe decidir qué regla se reporta.
+- [2026-11-24T16:49-06:00] **Nuevo:** con Holm sobre los nueve contrastes, ORÁCULO/CURV deja de ser significativo al 5 % a 2,000 (p_Holm = 0.070) y 5,000 caras (0.197); sigue siéndolo a 10,000 (6.1 × 10⁻⁵). CURV/UNI sigue significativo en los tres presupuestos (en 'solo válidas' a 2,000 queda en 0.046).
+
+- (2026-11-25) Fase 2 v2: el verificador `valida` no detecta mallas cerradas que dejan zonas del original sin cubrir (151 de 2,139 corridas válidas con E95 > 3 × la mejor semilla). Falta un criterio de cobertura y revisar visualmente algunos casos.
+- (2026-11-25) Fase 2 v2: la figura `analisis/figuras/fase2_mediana_oraculo_curv_10k.png` se eligió con el cociente 1.45 de la corrida original; con v2 el cociente a 10,000 caras es 1.32.
+- (2026-11-25) Fase 2 v2: ORÁCULO/CURV a 2,000 y 5,000 caras queda en el límite tras Holm (0.039 y 0.060 en el principal); no reportarlo como significativo sin advertencia.
+
+- (2026-11-26) Resuelto el pendiente de la figura de Fase 2: existe `analisis/figuras/fase2_mediana_oraculo_curv_10k_v2.png` elegida con v2 (cociente 1.32).
 
 <!-- fin:pendientes -->

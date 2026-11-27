@@ -1,0 +1,11 @@
+# Fase 2, repetición corregida de la calibración en val (2026-11-25). No sustituye a config/fase2.yaml:
+# mapas, etiquetas, límites de escala y verificador son los mismos; solo cambia lo que sigue.
+semillas_remallador: [0, 1, 2]   # opción -seed de QuadriFlow; la corrida original usó solo la 0 (valor por defecto)
+tamano:
+  tolerancia_presupuesto: 0.05
+  max_iter: 8                    # antes 6
+  calibrador: v2                 # interpolación/secante log-log (src/piloto/tamano.py: calibrar_presupuesto_v2)
+analisis:
+  beta_caras: 1.0                # ajuste de sensibilidad: E95 ∝ caras^-beta
+calibracion_val:
+  procesos: 14

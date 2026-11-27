@@ -1,0 +1,18 @@
+{
+ "lado": 1800,
+ "grosor": 0.0011,
+ "mallas": [
+  {
+   "entrada": "~/Documents/Experimentos Tesis/piloto_gnn/salidas/fase2_val_v2/UNI/10000/s2/ph_fire_hydrant__p0044.obj",
+   "salida": "~/Documents/Experimentos Tesis/piloto_gnn/ejecuciones/fase2_render_mediana_v2/ph_fire_hydrant__p0044_UNI.png"
+  },
+  {
+   "entrada": "~/Documents/Experimentos Tesis/piloto_gnn/salidas/fase2_val_v2/CURV/10000/s2/ph_fire_hydrant__p0044.obj",
+   "salida": "~/Documents/Experimentos Tesis/piloto_gnn/ejecuciones/fase2_render_mediana_v2/ph_fire_hydrant__p0044_CURV.png"
+  },
+  {
+   "entrada": "~/Documents/Experimentos Tesis/piloto_gnn/salidas/fase2_val_v2/ORACULO/10000/s2/ph_fire_hydrant__p0044.obj",
+   "salida": "~/Documents/Experimentos Tesis/piloto_gnn/ejecuciones/fase2_render_mediana_v2/ph_fire_hydrant__p0044_ORACULO.png"
+  }
+ ]
+}
