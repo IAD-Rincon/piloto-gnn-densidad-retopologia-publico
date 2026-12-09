@@ -89,7 +89,7 @@ El código, la configuración, las métricas, las figuras y los reportes se publ
 
 Rincón, I. (2026). *Piloto de factibilidad: GNN de densidad para retopología híbrida en quads* [Software y datos]. GitHub. https://github.com/IAD-Rincon/piloto-gnn-densidad-retopologia-publico
 
-Versión citada en el artículo: [PENDIENTE: etiqueta o commit].
+Versión citada en el artículo: etiqueta `articulo-v1` (commit `aaa1a3a84811c50e0bd70167f1b7501a58899dea`), https://github.com/IAD-Rincon/piloto-gnn-densidad-retopologia-publico/tree/articulo-v1
 
 ## Nota sobre el historial
 
